@@ -10,7 +10,9 @@ Either way, by building these small learnings along the way to a final product, 
 
 And note that we are driving towards **outcomes**, not things. For example, an outcome might be "We want to increase the number of visitors to XYZ Science Center." We might have been hired to create a website to do this, but through the course of our building and testing find out that the most effective way to meet this outcome is not to build a website at all, but to hire a communications manager who can run social media campaigns. Did we "deliver a website?" No, not at all. By that measure we "failed." However, through iterative, learning-based development, we accomplished the more important goal: delivering on a desired outcome.
 
-## Okay, okay, I believe you — gimme the documents already
+## Roadmap
 
-- [Roadmap](https://github.com/18F/doi-extractives-data/wiki/Roadmap/)
+- [Problem Statement](https://github.com/18F/doi-extractives-data/wiki/Problem-Statement/)
+- [Hypotheses](https://github.com/18F/doi-extractives-data/wiki/Hypotheses/)
+- [Major Hypotheses](#)
 - _what else?_
