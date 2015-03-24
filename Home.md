@@ -4,7 +4,7 @@
 
 ### Why is this important?
 
-When we set out to build something (in this case, a website), we don't really know when it will look like in the end. The most important thing, then, is to articulate what we think we know, build a little thing to test if we were right, test the thing, and then learn from it. Maybe the results of this test show that we need to change our approach a little (or a lot). Maybe the results show we were right on target and we can move forward confidently.
+When we set out to build something (in this case, a website), we have a vision for what we need, but we also know that we need to actively learn from the people who need the solution as we are creating it.  To build a solution that works, we must acknowledge that we don't really know what it will look like in the end. The most important thing, then, is to articulate what we think we know, build a little thing to validate those assumptions. Maybe the results of this test show that we need to change our approach a little (or a lot). Maybe the results show we were right on target and we can move forward confidently.
 
 Either way, by building these small learnings along the way to a final product, we've replaced our **massive** risk (ie, building the entire project and finding out at the end that we got it wrong) with many smaller risks, ever-adjusting towards our goal outcomes along the way.
 
