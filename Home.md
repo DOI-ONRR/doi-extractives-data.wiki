@@ -27,7 +27,7 @@ You can track our progress in the following issues:
 
 #### Previous Sprints
 
-We archive learnings from sprints under [Sprint Learnings].
+We archive learnings from sprints under [Learnings](https://github.com/18F/doi-extractives-data/wiki/Learnings/).
 
 ***
 
