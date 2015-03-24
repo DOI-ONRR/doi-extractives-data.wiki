@@ -57,7 +57,7 @@ We archive learnings from sprints under [Learnings](https://github.com/18F/doi-e
 
 ### Participating in USEITI development
 
-Issues should be logged for the following:
+You can [add a new issue](https://github.com/18F/doi-extractives-data/issues/new) to bring a bug or suggestion to the attention of the development team. Issues should be logged as per the following:
 * Bugs: coded elements do not function as required
 * Enhancements: product backlog elements, ideas for functionality or improvements
 * Design: questions about design alternatives and threads to build consensus on design directions
