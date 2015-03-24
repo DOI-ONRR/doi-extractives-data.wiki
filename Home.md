@@ -38,7 +38,7 @@ requests for information
 You can track our progress in the following issues:
 
 - [As a visitor to the home page, I need to be able to understand what resources (data) are available #463](https://github.com/18F/doi-extractives-data/issues/463)
-- [Explore options for incorporating geo content into site #467](https://github.com/18F/doi-extractives-data/issues/467)
+- [As a community leader, I want to see resources near the location of my community #467](https://github.com/18F/doi-extractives-data/issues/467)
 - [Draft initial contextual narrative content #466](https://github.com/18F/doi-extractives-data/issues/466)
 - [As a user, I want to know who is responsible for what (Fed offices) #450](https://github.com/18F/doi-extractives-data/issues/450)
 - [As a project stakeholder, I want to know about project progress at a high level #470](https://github.com/18F/doi-extractives-data/issues/470) 
