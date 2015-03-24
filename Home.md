@@ -42,7 +42,7 @@ You can track our progress in the following issues:
 - [Draft initial contextual narrative content #466](https://github.com/18F/doi-extractives-data/issues/466)
 - [As a user, I want to know who is responsible for what (Fed offices) #450](https://github.com/18F/doi-extractives-data/issues/450)
 - [As a project stakeholder, I want to know about project progress at a high level #470](https://github.com/18F/doi-extractives-data/issues/470) 
-- [Switch data on live site #469](https://github.com/18F/doi-extractives-data/issues/469)
+- [As a user, I should see updated CY13/FY13 data with correct documentation #469](https://github.com/18F/doi-extractives-data/issues/469)
 
 Research
 - [Understand the ONRR stats page #475](https://github.com/18F/doi-extractives-data/issues/475)
