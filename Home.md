@@ -63,4 +63,4 @@ You can [add a new issue](https://github.com/18F/doi-extractives-data/issues/new
 * Design: questions about design alternatives and threads to build consensus on design directions
 * Question: general catch-all for questions
 
-If you're not a GitHub kind of person, you can also email the team at useiti@ois.doi.gov.
+You can also email the team at useiti@ois.doi.gov.
