@@ -23,7 +23,7 @@ We are working on the following hypotheses in the current sprint:
 
 You can track our progress in the following issues:
 
--  [Maintain project progress tracking at a high level #470](https://github.com/18F/doi-extractives-data/issues/470) 
+-  [As a project stakeholder, I want to know about project progress at a high level #470](https://github.com/18F/doi-extractives-data/issues/470) 
 
 #### Previous Sprints
 
