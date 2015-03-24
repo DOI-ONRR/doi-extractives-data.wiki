@@ -47,7 +47,7 @@ You can track our progress in the following issues:
 Research
 - [Understand the ONRR stats page #475](https://github.com/18F/doi-extractives-data/issues/475)
 - [Understand the DOI Energy Page #474](https://github.com/18F/doi-extractives-data/issues/474)
-- [Plan next round of user interviews #454](https://github.com/18F/doi-extractives-data/issues/469)
+- [Plan next round of user interviews #454](https://github.com/18F/doi-extractives-data/issues/454)
 
 #### Previous Sprints
 
