@@ -37,3 +37,4 @@ Issues should be logged for the following:
 * Bugs: coded elements do not function as required
 * Enhancements: product backlog elements, ideas for functionality or improvements
 * Design: questions about design alternatives and threads to build consensus on design directions
+* Question: general catch-all for questions
