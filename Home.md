@@ -37,7 +37,7 @@ requests for information
 
 You can track our progress in the following issues:
 
-- [As a user, I need clear site architecture #463](https://github.com/18F/doi-extractives-data/issues/463)
+- [As a visitor to the home page, I need to be able to understand what resources (data) are available #463](https://github.com/18F/doi-extractives-data/issues/463)
 - [Explore options for incorporating geo content into site #467](https://github.com/18F/doi-extractives-data/issues/467)
 - [Draft initial contextual narrative content #466](https://github.com/18F/doi-extractives-data/issues/466)
 - [As a user, I want to know who is responsible for what (Fed offices) #450](https://github.com/18F/doi-extractives-data/issues/450)
