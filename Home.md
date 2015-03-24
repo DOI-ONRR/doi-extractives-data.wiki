@@ -1,6 +1,6 @@
-# Planning and Roadmap for the USEITI website
+# Roadmap for the USEITI website
 
-This wiki is home to planning and roadmap documents for the [USEITI website](https://useiti.doi.gov). This website team follows [user-centered development practices](http://en.wikipedia.org/wiki/User-centered_design) as best it can. As such, it follows a [hypothesis-driven cycle](http://www.slideshare.net/jseiden/2012-feb-25-agile-ux-nyc-seiden-requirements-to-hypotheses?from=ss_embed).
+**This wiki is home to planning and roadmap documents for the [USEITI website](https://useiti.doi.gov). This website team follows [user-centered development practices](http://en.wikipedia.org/wiki/User-centered_design) as best it can. As such, it follows a [hypothesis-driven cycle](http://www.slideshare.net/jseiden/2012-feb-25-agile-ux-nyc-seiden-requirements-to-hypotheses?from=ss_embed).**
 
 ### Why is this important?
 
