@@ -17,7 +17,7 @@ And note that we are driving towards **outcomes**, not things. For example, an o
 
 #### Current Sprint
 
-We are testing the following hypotheses in the current sprint:
+We are working on the following hypotheses in the current sprint:
 
 [insert hypotheses]
 
