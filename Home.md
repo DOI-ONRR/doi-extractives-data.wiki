@@ -19,11 +19,32 @@ And note that we are driving towards **outcomes**, not things. For example, an o
 
 We are working on the following hypotheses in the current sprint:
 
-[insert hypotheses]
+```
+We believe that: providing more location-based information
+Will: meet a user need for the concerned citizen who wants to know what’s happening in his/her neighborhood
+We will know we are right when we see increased interest from non-sector-specific civil society groups 
+(local groups instead) pending more comms outreach
+```
+```
+We believe that: providing more explanation of the government structure in natural resource revenues
+Will result in: more clarity around who-does-what, and provide a resource for people to find the 
+right office for their needs
+We will know we are right when: ONRR sees a decrease in misdirected requests for information
+```
 
 You can track our progress in the following issues:
 
--  [As a project stakeholder, I want to know about project progress at a high level #470](https://github.com/18F/doi-extractives-data/issues/470) 
+- [As a user, I need clear site architecture #463](https://github.com/18F/doi-extractives-data/issues/463)
+- [Explore options for incorporating geo content into site #467](https://github.com/18F/doi-extractives-data/issues/467)
+- [Draft initial contextual narrative content #466](https://github.com/18F/doi-extractives-data/issues/466)
+- [As a user, I want to know who is responsible for what (Fed offices) #450](https://github.com/18F/doi-extractives-data/issues/450)
+- [As a project stakeholder, I want to know about project progress at a high level #470](https://github.com/18F/doi-extractives-data/issues/470) 
+- [Switch data on live site #469](https://github.com/18F/doi-extractives-data/issues/469)
+
+Research
+- [Understand the ONRR stats page #475](https://github.com/18F/doi-extractives-data/issues/475)
+- [Understand the DOI Energy Page #474](https://github.com/18F/doi-extractives-data/issues/474)
+- [Plan next round of user interviews #454](https://github.com/18F/doi-extractives-data/issues/469)
 
 #### Previous Sprints
 
