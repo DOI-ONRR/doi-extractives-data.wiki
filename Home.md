@@ -21,15 +21,18 @@ We are working on the following hypotheses in the current sprint:
 
 ```
 We believe that: providing more location-based information
-Will: meet a user need for the concerned citizen who wants to know what’s happening in his/her neighborhood
-We will know we are right when we see increased interest from non-sector-specific civil society groups 
-(local groups instead) pending more comms outreach
+Will: meet a user need for the concerned citizen who wants to know what’s 
+happening in his/her neighborhood
+We will know we are right when we see increased interest from non-sector-specific 
+civil society groups (local groups instead) pending more comms outreach
 ```
 ```
-We believe that: providing more explanation of the government structure in natural resource revenues
-Will result in: more clarity around who-does-what, and provide a resource for people to find the 
-right office for their needs
-We will know we are right when: ONRR sees a decrease in misdirected requests for information
+We believe that: providing more explanation of the government 
+structure in natural resource revenues
+Will result in: more clarity around who-does-what, and provide a 
+resource for people to find the right office for their needs
+We will know we are right when: ONRR sees a decrease in misdirected 
+requests for information
 ```
 
 You can track our progress in the following issues:
