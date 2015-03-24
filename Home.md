@@ -23,7 +23,7 @@ We are working on the following hypotheses in the current sprint:
 
 You can track our progress in the following issues:
 
-[insert issues]
+-  Maintain project progress tracking at a high level #470 
 
 #### Previous Sprints
 
