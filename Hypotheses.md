@@ -29,6 +29,12 @@
 
 ***
 
+* We believe that: providing a clear site architecture
+* Will allow all types of users to understand the scope of what useiti.doi.gov contains, and allow them to find the information they're looking for
+* We will know we are right when: we watch different types of people use our site and they are able to easily find what they're looking for
+
+***
+
 * We believe that: providing more location-based information
 * Will: meet a user need for the concerned citizen who wants to know what’s happening in his/her neighborhood
 * We will know we are right when we see increased interest from non-sector-specific civil society groups (local groups instead) pending more comms outreach
