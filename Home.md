@@ -35,19 +35,8 @@ We will know we are right when: ONRR sees a decrease in misdirected
 requests for information
 ```
 
-You can track our progress in the following issues:
+You can track our progress this sprint [here](https://github.com/18F/doi-extractives-data/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+17%22).
 
-- [As a visitor to the home page, I need to be able to understand what resources (data) are available #463](https://github.com/18F/doi-extractives-data/issues/463)
-- [As a community leader, I want to see resources near the location of my community #467](https://github.com/18F/doi-extractives-data/issues/467)
-- [Draft initial contextual narrative content #466](https://github.com/18F/doi-extractives-data/issues/466)
-- [As a user, I want to know who is responsible for what (Fed offices) #450](https://github.com/18F/doi-extractives-data/issues/450)
-- [As a project stakeholder, I want to know about project progress at a high level #470](https://github.com/18F/doi-extractives-data/issues/470) 
-- [As a user, I should see updated CY13/FY13 data with correct documentation #469](https://github.com/18F/doi-extractives-data/issues/469)
-
-Research
-- [Understand the ONRR stats page #475](https://github.com/18F/doi-extractives-data/issues/475)
-- [Understand the DOI Energy Page #474](https://github.com/18F/doi-extractives-data/issues/474)
-- [Plan next round of user interviews #454](https://github.com/18F/doi-extractives-data/issues/454)
 
 #### Previous Sprints
 
