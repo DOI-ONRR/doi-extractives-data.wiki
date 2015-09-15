@@ -11,7 +11,7 @@
 3. Overwrite the corresponding file in the [data/input/onrr directory](https://github.com/18F/doi-extractives-data/tree/master/data/input/onrr):
 
   * "Federal **Offshore** Accounting Year CYXX-CYXX [...].xlsx" goes to `offshore-revenues.tsv`
-  * "Federal **Onshore** Accounting Year CYXX-CYXX [...].xlsx" goes to `onshore-revenues.tsv`
+  * "Federal **Onshore** Accounting Year CYXX-CYXX [...].xlsx" goes to `county-revenues.tsv`
 
 4. Rebuild the data with:
 
