@@ -31,11 +31,11 @@ This proposed structure is based on the cards listed on [this story board](https
     * Maps & Charts
   * Gross Domestic Product
     * Maps & Charts
-* Disbursements
-  * Charts and graphs?
-* Companies
-  * Charts
-  * Reconciliation info
+  * Disbursements
+    * Charts and graphs?
+  * Companies
+    * Charts
+    * Reconciliation info
 * **Local Impact**
   * Narratives (12)
 * **Governance**
