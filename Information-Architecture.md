@@ -12,6 +12,7 @@ This proposed structure is based on the cards listed on [this story board](https
   * Overview from the written report
   * Sustainability
   * **Federal Revenue**
+    * Maps & Charts
     * Royalties
     * Rents
     * Bonus
@@ -24,9 +25,13 @@ This proposed structure is based on the cards listed on [this story board](https
       * Renewables
       * Where can the public learn about specific leases?
   * **Production**
+    * Maps & Charts
   * **Exports**
+    * Maps & Charts
   * **Jobs**
+    * Maps & Charts
   * **Gross Domestic Product**
+    * Maps & Charts
 * **Governance**
   * Who owns land and natural resources in the US?
   * What are the federal laws governing natural resource extraction in the US?
