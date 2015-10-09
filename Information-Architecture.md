@@ -19,22 +19,15 @@ This proposed structure is based on the cards listed on [this story board](https
       * Where can the public learn about specific leases?
 * **Interactive Data(?)**
   * Federal Revenue
-    * Maps & Charts
     * Royalties
     * Rents
     * Bonus
   * Production
-    * Maps & Charts
   * Exports
-    * Maps & Charts
   * Jobs
-    * Maps & Charts
   * Gross Domestic Product
-    * Maps & Charts
   * Disbursements
-    * Charts and graphs?
   * Companies
-    * Charts
     * Reconciliation info
 * **Local Impact**
   * Narratives (12)
