@@ -38,14 +38,6 @@ This proposed structure is based on the cards listed on [this story board](https
   * Reconciliation info
 * **Local Impact**
   * Narratives (12)
-* **Downloads**
-  * Report
-    * Executive Summary (PDF)
-    * 2015 USEITI Report (PDF)
-  * Download Data
-    * Resources
-    * Companies
-    * Disbursements
 * **Governance**
   * Who owns land and natural resources in the US?
   * What are the federal laws governing natural resource extraction in the US?
@@ -54,3 +46,11 @@ This proposed structure is based on the cards listed on [this story board](https
     * Jerry’s work?
     * Maps
     * 34 tribes that have extraction
+* **Downloads**
+  * Report
+    * Executive Summary (PDF)
+    * 2015 USEITI Report (PDF)
+  * Download Data
+    * Resources
+    * Companies
+    * Disbursements
