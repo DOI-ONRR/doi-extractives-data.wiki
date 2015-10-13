@@ -36,7 +36,7 @@ This proposed structure is based on the cards listed on [this story board](https
   * What are the federal laws governing natural resource extraction in the US?
   * State laws, regulations, and info from the written report
   * Tribal Areas
-    * Jerry’s work?
+    * Content from Jerry on extraction on Indian lands (long-ish written piece, no interaction)
     * Maps
     * 34 tribes that have extraction
 * **Downloads**
