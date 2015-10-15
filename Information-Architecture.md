@@ -41,9 +41,10 @@ This proposed structure is based on the cards listed on [this story board](https
     * 34 tribes that have extraction
 * **Downloads**
   * Report
-    * Executive Summary (PDF)
-    * 2015 USEITI Report (PDF)
-  * Download Data
+    * 2015 Executive Summary (PDF)
+      * Reconciliation
+  * Download Data + Documentation
     * Resources
     * Companies
     * Disbursements
+    * _Any other data we provide. Links to other gov source data._
