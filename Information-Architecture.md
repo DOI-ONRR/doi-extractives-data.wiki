@@ -23,12 +23,19 @@ This proposed structure is based on the cards listed on [this story board](https
     * Rents
     * Bonus
   * Production
+    * _By product_
   * Exports
-  * Jobs
+    * Percentage of total
+    * Absolute value
   * Gross Domestic Product
+    * Percentage of total
+    * Absolute value
+  * Jobs
+    * Wage and Salaried
+    * Self-Employed
   * Disbursements
   * Companies
-    * Reconciliation info
+    * Reconciliation info (reported revenues by gov and industry with notes on any discrepancies)
 * **Local Impact**
   * Narratives (12)
 * **Governance**
