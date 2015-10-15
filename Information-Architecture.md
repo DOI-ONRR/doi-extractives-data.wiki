@@ -7,7 +7,8 @@ This proposed structure is based on the cards listed on [this story board](https
   * What is the 2015 USEITI Report?
 * **Natural Resources**
   * Overview from the written report
-  * Sustainability
+    * Pie charts (interactive)
+  * Revenue sustainability
   * Infographics
     * Resources to Revenues
       * Coal
