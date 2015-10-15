@@ -9,7 +9,7 @@ This proposed structure is based on the cards listed on [this story board](https
   * Overview from the written report
   * Sustainability
   * Infographics
-   * Resources to Revenues
+    * Resources to Revenues
       * Coal
       * Oil & Gas
         * Onshore
