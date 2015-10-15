@@ -42,6 +42,7 @@ This proposed structure is based on the cards listed on [this story board](https
 * **Governance**
   * Who owns land and natural resources in the US?
   * What are the federal laws governing natural resource extraction in the US?
+  * Corporate tax overview
   * State laws, regulations, and info from the written report
   * Tribal Areas
     * Content from Jerry on extraction on Indian lands (long-ish written piece, no interaction)
