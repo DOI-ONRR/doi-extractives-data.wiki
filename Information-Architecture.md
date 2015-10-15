@@ -8,7 +8,7 @@ This proposed structure is based on the cards listed on [this story board](https
 * **Natural Resources**
   * Overview from the written report
   * Sustainability
-  * Charts
+  * Infographics
    * Resources to Revenues
       * Coal
       * Oil & Gas
@@ -23,7 +23,7 @@ This proposed structure is based on the cards listed on [this story board](https
     * Rents
     * Bonus
   * Production
-    * _By product_
+    * (split out by product)
   * Exports
     * Percentage of total
     * Absolute value
