@@ -6,6 +6,7 @@ This is where we're organizing information about the data. When we're done, ther
 1. Any geographical hierarchy contained in the data;
 1. Any gotchas or other weirdnesses with the data.
 
+
 ## Revenue
 1. Revenue data describes federal revenue from natural resource extraction.
   * Revenues are measured in US dollars, and are collected on a calendar year basis.
@@ -14,16 +15,39 @@ This is where we're organizing information about the data. When we're done, ther
   * County revenues (from which we can derive state revenues)
   * Offshore revenues (by region and planning area)
 1. Source columns include:
-  * Land category (onshore or offshore)
-  * Geographic area (for onshore: state and county; for offshore: region, planning area and protraction)
+  * Calendar year (2004-2013)
+  * Geographic area
   * Commodity
   * Revenue type
   * Product
   * Revenue total ($)
+1. Revenue is organized geographically:
+  * Onshore by state and county
+  * Offshore by region, planning area, and protraction
 1. Gotchas:
   * Revenue numbers are formatted in the source CSV with the dollar sign and commas, e.g. `$ 9,480,892.00`.
   * Revenues may be negative! ONRR refers to these as "adjustments", and they account for revenues from overpayment in previous years.
   * Negative revenues are formatted with parentheses, e.g.: `$ (2,165.80)`
+
+
+## Production
+
+1. Production data details the actual commodity volumes *produced* by the companies that extract natural resources on federal land and waters.
+1. Like [revenue](#revenue), production figures come from [ONRR] in two CSV files:
+  * One for onshore production (counties)
+  * Another for offshore production ([offshore areas](#offshore-areas))
+1. Source files include the following columns:
+  * Calendar year (2004-2013)
+  * Geographic area
+  * Commodity
+  * Volume type
+  * Product (typically with units in parentheses, e.g. `Fuel Gas (mcf)` or `Oil (bbl)`)
+  * Sales volume (in product-specific units)
+1. Revenue is organized geographically:
+  * Onshore by state and county
+  * Offshore by region, planning area, and protraction
+1. Gotchas:
+  * Production volumes can't be summed up across products because they're each measured in different units and have different uses.
 
 ### Other Useful Information
 
