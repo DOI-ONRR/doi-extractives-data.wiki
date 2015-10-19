@@ -1,7 +1,7 @@
 This proposed structure is based on the cards listed on [this story board](https://michelle.storiesonboard.com/m/eiti-version-next).
 
 (HOME)
-* **About** _(Footer link, & possibly incorporate w/How it works)_
+* About _(Footer link, & possibly incorporate w/How it works)_
   * What is EITI?
   * What does EITI look like in the US?
   * What is the 2015 USEITI Report?
