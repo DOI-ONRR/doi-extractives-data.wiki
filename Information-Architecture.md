@@ -5,15 +5,14 @@ This proposed structure is based on the cards listed on [this story board](https
   * Overview from the written report
     * Pie charts (interactive)
   * Revenue sustainability
-  * Infographics
-    * Resources to Revenues
-      * Coal
-      * Oil & Gas
-        * Onshore
-        * Offshore
-      * Hardrock Minerals
-      * Renewables
-      * Where can the public learn about specific leases?
+  * Resources to Revenues
+    * Coal
+    * Oil & Gas
+      * Onshore
+      * Offshore
+    * Hardrock Minerals
+    * Renewables
+    * Where can the public learn about specific leases?
 * **Explore Data**
   * Federal Revenue
     * Royalties
