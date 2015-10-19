@@ -18,7 +18,7 @@ This proposed structure is based on the cards listed on [this story board](https
       * Hardrock Minerals
       * Renewables
       * Where can the public learn about specific leases?
-* **Explore Data / Interactive Data(?)**
+* **Explore Data**
   * Federal Revenue
     * Royalties
     * Rents
@@ -39,7 +39,7 @@ This proposed structure is based on the cards listed on [this story board](https
     * Reconciliation info (reported revenues by gov and industry with notes on any discrepancies)
 * **Local Impact**
   * Narratives (12)
-* **Governance**
+* Governance _(Footer link, & possibly incorporate w/How it works)_
   * Who owns land and natural resources in the US?
   * What are the federal laws governing natural resource extraction in the US?
   * Corporate tax overview
