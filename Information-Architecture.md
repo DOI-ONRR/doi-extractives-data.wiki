@@ -34,7 +34,8 @@ This proposed structure is based on the cards listed on [this story board](https
   * Companies
     * Reconciliation info (reported revenues by gov and industry with notes on any discrepancies)
 * **Local Impact**
-  * Narratives (12)
+  * County Narratives (12)
+  * State and County pages?
 * **Downloads**
   * Report
     * 2015 Executive Summary (PDF)
