@@ -31,7 +31,6 @@ This is where we're organizing information about the data. When we're done, ther
 
 
 ## Production
-
 1. Production data details the actual commodity volumes *produced* by the companies that extract natural resources on federal land and waters.
 1. Like [revenue](#revenue), production figures come from [ONRR] in two CSV files:
   * One for onshore production (counties)
@@ -48,6 +47,22 @@ This is where we're organizing information about the data. When we're done, ther
   * Offshore by region, planning area, and protraction
 1. Gotchas:
   * Production volumes can't be summed up across products because they're each measured in different units and have different uses.
+
+
+## Exports
+1. Exports data describes the amount of money earned in each state, expressed in terms of US dollars and each state's share of economic exports. 
+1. The data comes from [US Census](https://www.census.gov/foreign-trade/statistics/state/data/index.html) in Excel format, and lists the top 25 exports for each state from 2011-2014 by [HS6 code][HS6].
+1. The source data has one row per state and "rank" (0-25), each with:
+  * The [HS6] code
+  * An abbreviation describing the commodity
+  * The value ($) and share (%) of state exports for each year from 2011-2014, each expressed as a separate column (e.g. `val2011`, `share14`)
+  * A column labeled "change", which *appears* to be the percent difference between the 2011 and 2014 numbers, but isn't.
+1. This data is only organized by state (no counties, no offshore areas.)
+1. Gotchas:
+  * We've had to determine which [HS6] codes map to the commodities that we care about, which is difficult, and probably means that we've got gaps in our data.
+  * The data is only available from 2011 to 2014.
+  * Because the data only lists the top 25 commodities, it's very likely that there is *some* data for many natural resources in most states, but most of it will appear as zero.
+
 
 ### Other Useful Information
 
@@ -95,3 +110,4 @@ Planning areas are further subdivided into **protraction areas**, listed [on BOE
 [Department of Interior]: https://www.doi.gov/
 [ONRR]: http://onrr.gov/
 [BOEM]: http://www.boem.gov/
+[HS6]: http://unstats.un.org/unsd/tradekb/Knowledgebase/Harmonized-Commodity-Description-and-Coding-Systems-HS
