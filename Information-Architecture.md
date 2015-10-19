@@ -18,7 +18,7 @@ This proposed structure is based on the cards listed on [this story board](https
       * Hardrock Minerals
       * Renewables
       * Where can the public learn about specific leases?
-* **Interactive Data(?)**
+* **Explore Data / Interactive Data(?)**
   * Federal Revenue
     * Royalties
     * Rents
