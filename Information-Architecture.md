@@ -1,11 +1,11 @@
 This proposed structure is based on the cards listed on [this story board](https://michelle.storiesonboard.com/m/eiti-version-next).
 
 (HOME)
-* **About**
+* **About** Footer link _(possibly incorporate w/How it works)_
   * What is EITI?
   * What does EITI look like in the US?
   * What is the 2015 USEITI Report?
-* **Natural Resources**
+* **How it works** _(Nee Natural Resources)_
   * Overview from the written report
     * Pie charts (interactive)
   * Revenue sustainability
