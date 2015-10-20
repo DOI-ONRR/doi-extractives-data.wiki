@@ -8,7 +8,7 @@ This is where we're organizing information about the data. When we're done, ther
 
 
 ## Revenue
-1. Revenue data describes federal revenue from natural resource extraction.
+1. Revenue data describes federal revenue from natural resource extraction on federal land.
   * Revenues are measured in US dollars, and are collected on a calendar year basis.
   * They relate to both onshore (counties) and [offshore areas](#offshore-areas).
 1. They come from the [Department of Interior]'s Office of Natural Resource Revenue, or [ONRR]. There are two files in CSV format:
@@ -47,6 +47,7 @@ This is where we're organizing information about the data. When we're done, ther
   * Offshore by region, planning area, and protraction
 1. Gotchas:
   * Production volumes can't be summed up across products because they're each measured in different units and have different uses.
+  * Some data is withheld at the county level (for example, where there is only one mine per county)
 
 
 ## Exports
@@ -92,6 +93,14 @@ This is where we're organizing information about the data. When we're done, ther
 1. National data is accessed in one API call, and state data in another.
 1. The API does have some quirks:
   * The `IndustryDescription` JSON key is misspelled as `IndustrYDescription`. Our JavaScript [accounts for this](https://github.com/18F/doi-extractives-data/blob/037ba8dca98b6cc35769328f5da1f1ead6c91bfd/data/bin/get-bea-data.js#L102) and should continue working if they fix the typo.
+
+
+## All-lands Production
+1. EIA provides historical production data by state and offshore area for coal, oil, gas and renewables for all lands. We have datasets for 2004 - 2013.
+1. It come from the Energy Information Agency (EIA).
+1. **TODO** A list of source columns;
+1. **TODO** Any geographical hierarchy contained in the data;
+1. **TODO** Any gotchas or other weirdnesses with the data.
 
 
 ### Other Useful Information
