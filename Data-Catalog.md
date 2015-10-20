@@ -64,6 +64,36 @@ This is where we're organizing information about the data. When we're done, ther
   * Because the data only lists the top 25 commodities, it's very likely that there is *some* data for many natural resources in most states, but most of it will appear as zero.
 
 
+## Jobs
+1. What the data is: a brief description, units, etc.;
+1. Its source (either one or more URLs or the name and email address of whoever sent it to us);
+1. A list of source columns;
+1. Any geographical hierarchy contained in the data;
+1. Any gotchas or other weirdnesses with the data.
+
+
+## GDP
+1. This data describes the contribution of natural resource extraction activities to national and state-level economic "size", or [gross domestic product][GDP], measured in US dollars.
+1. The data comes from the US Bureau of Economic Analysis, or [BEA], and is accessed via [their API](http://www.bea.gov/API/signup/index.cfm).
+  * For both national and state-level figures, we pass `Industry=21,211,212,327,331` to capture all of the industry codes relevant to EITI. See [industries.json](https://github.com/18F/doi-extractives-data/blob/master/data/_input/bea/industries.json) for a listing of available industry codes.
+  * To access national figures, we provide the following parameters:
+    * `DataSetName=GDPbyIndustry`
+    * `TableID=5` (see [tables.json](https://github.com/18F/doi-extractives-data/blob/master/data/_input/bea/tables.json) for a listing of available tables)
+    * `Frequency=A` (annual)
+  * For state figures, we pass the following parameters:
+    * `DataSetName=RegionalData`
+    * `GeoFips=STATE`
+    * `KeyCode=GDP_SP` ("GDP in current dollars (state annual product)"; see [key-codes.json](https://github.com/18F/doi-extractives-data/blob/master/data/_input/bea/key-codes.json) for possible values)
+1. Source columns include:
+  * Year
+  * Industry code and description
+  * GDP contribution ($)
+  * For states, region name and FIPS code
+1. National data is accessed in one API call, and state data in another.
+1. The API does have some quirks:
+  * The `IndustryDescription` JSON key is misspelled as `IndustrYDescription`. Our JavaScript [accounts for this](https://github.com/18F/doi-extractives-data/blob/037ba8dca98b6cc35769328f5da1f1ead6c91bfd/data/bin/get-bea-data.js#L102) and should continue working if they fix the typo.
+
+
 ### Other Useful Information
 
 ##### Offshore Areas
@@ -111,3 +141,5 @@ Planning areas are further subdivided into **protraction areas**, listed [on BOE
 [ONRR]: http://onrr.gov/
 [BOEM]: http://www.boem.gov/
 [HS6]: http://unstats.un.org/unsd/tradekb/Knowledgebase/Harmonized-Commodity-Description-and-Coding-Systems-HS
+[GDP]: https://en.wikipedia.org/wiki/Gross_domestic_product
+[BEA]: http://www.bea.gov/
