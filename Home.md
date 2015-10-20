@@ -20,22 +20,14 @@ And note that we are driving towards **outcomes**, not things. For example, an o
 We are working on the following hypotheses in the current sprint:
 
 ```
-We believe that: providing more location-based information
-Will: meet a user need for the concerned citizen who wants to know what’s 
-happening in his/her neighborhood
-We will know we are right when we see increased interest from non-sector-specific 
-civil society groups (local groups instead) pending more comms outreach
-```
-```
-We believe that: providing more explanation of the government 
-structure in natural resource revenues
-Will result in: more clarity around who-does-what, and provide a 
-resource for people to find the right office for their needs
-We will know we are right when: ONRR sees a decrease in misdirected 
-requests for information
+We believe that: providing a clear site architecture
+Will allow all types of users to understand the scope of what useiti.doi.gov contains, and allow them to find the information they're looking for
+We will know we are right when: we watch different types of people use our site and they are able to easily find what they're looking for
 ```
 
-You can track our progress this sprint [here](https://github.com/18F/doi-extractives-data/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+17%22).
+Our usability testing for this sprint is [here](https://github.com/18F/doi-extractives-data/tree/research/research/sprint-mightymoose).
+
+You can track our progress this sprint [here](https://github.com/18F/doi-extractives-data/issues?q=is%3Aopen+is%3Aissue+milestone%3ASprint-MightyMoose).
 
 
 #### Previous Sprints
