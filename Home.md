@@ -27,7 +27,7 @@ We will know we are right when: we watch different types of people use our site 
 
 Our usability testing for this sprint is [here](https://github.com/18F/doi-extractives-data/tree/research/research/sprint-mightymoose).
 
-You can track our progress this sprint [here](https://github.com/18F/doi-extractives-data/issues?q=is%3Aopen+is%3Aissue+milestone%3ASprint-MightyMoose).
+You can track our overall development and design progress in this sprint [here](https://github.com/18F/doi-extractives-data/issues?q=is%3Aopen+is%3Aissue+milestone%3ASprint-MightyMoose).
 
 
 #### Previous Sprints
