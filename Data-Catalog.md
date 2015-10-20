@@ -96,19 +96,25 @@ This is where we're organizing information about the data. When we're done, ther
 
 
 ## All-lands Production
-1. EIA provides historical production data by state and offshore area for coal, oil, gas and renewables for all lands. We have datasets for 2004 - 2013.
-1. It comes from the Energy Information Agency (EIA).
+1. This is historical production data by state and offshore area for coal, oil, gas and renewables. We have datase for (calendar? fiscal?) years 2004 through 2013.
+1. It comes from the Energy Information Agency, or [EIA].
 1. **TODO** A list of source columns;
 1. **TODO** Any geographical hierarchy contained in the data;
 1. **TODO** Any gotchas or other weirdnesses with the data.
 
 
 ## Revenues by company
-1. **TODO** Description.
-1. We get this data from ONRR and the Independent Administrator.
-1. **TODO** A list of source columns;
-1. **TODO** Any geographical hierarchy contained in the data;
-1. **TODO** Any gotchas or other weirdnesses with the data.
+1. This is revenue data by company, and may include revenue figures reported by both the federal government and the companies themselves.
+1. We get this data from [ONRR] and the USEITI Independent Administrator.
+1. The data on the beta site contained:
+  * Company name
+  * Revenue type
+  * Commodity
+  * Revenue ($)
+1. **TODO**: confirm that the data contains no geographical areas.
+1. Gotchas:
+  * As with [federal revenue](#revenue), this data contains some negative values or "adjustments".
+  * **TODO**: clarify which of the revenue figures (from the government or the companies) to display, and whether/how to illustrate the discrepancies.
 
 
 ### Other Useful Information
@@ -161,3 +167,4 @@ Planning areas are further subdivided into **protraction areas**, listed [on BOE
 [GDP]: https://en.wikipedia.org/wiki/Gross_domestic_product
 [BEA]: http://www.bea.gov/
 [BLS]: http://www.bls.gov/
+[EIA]: http://www.eia.gov/
