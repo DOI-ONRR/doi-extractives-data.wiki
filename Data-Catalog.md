@@ -65,11 +65,11 @@ This is where we're organizing information about the data. When we're done, ther
 
 
 ## Jobs
-1. What the data is: a brief description, units, etc.;
-1. Its source (either one or more URLs or the name and email address of whoever sent it to us);
-1. A list of source columns;
-1. Any geographical hierarchy contained in the data;
-1. Any gotchas or other weirdnesses with the data.
+1. This data describes the number of jobs related to natural resource extraction. **TODO: explain difference in two job types**.
+1. It will come from the Bureau of Labor Statistics, or [BLS].
+1. **TODO** A list of source columns;
+1. **TODO** Any geographical hierarchy contained in the data;
+1. **TODO** Any gotchas or other weirdnesses with the data.
 
 
 ## GDP
@@ -143,3 +143,4 @@ Planning areas are further subdivided into **protraction areas**, listed [on BOE
 [HS6]: http://unstats.un.org/unsd/tradekb/Knowledgebase/Harmonized-Commodity-Description-and-Coding-Systems-HS
 [GDP]: https://en.wikipedia.org/wiki/Gross_domestic_product
 [BEA]: http://www.bea.gov/
+[BLS]: http://www.bls.gov/
