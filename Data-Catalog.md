@@ -75,7 +75,7 @@ This is where we're organizing information about the data. When we're done, ther
 
 ## GDP
 1. This data describes the contribution of natural resource extraction activities to national and state-level economic "size", or [gross domestic product][GDP], measured in US dollars.
-1. The data comes from the US Bureau of Economic Analysis, or [BEA], and is accessed via [their API](http://www.bea.gov/API/signup/index.cfm).
+1. The data comes from the US Bureau of Economic Analysis, or [BEA], and is accessed via [their API](http://www.bea.gov/API/signup/index.cfm) ([user guide](http://www.bea.gov/API/bea_web_service_api_user_guide.htm)).
   * For both national and state-level figures, we pass `Industry=21,211,212,327,331` to capture all of the industry codes relevant to EITI. See [industries.json](https://github.com/18F/doi-extractives-data/blob/master/data/_input/bea/industries.json) for a listing of available industry codes.
   * To access national figures, we provide the following parameters:
     * `DataSetName=GDPbyIndustry`
