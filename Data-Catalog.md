@@ -97,7 +97,15 @@ This is where we're organizing information about the data. When we're done, ther
 
 ## All-lands Production
 1. EIA provides historical production data by state and offshore area for coal, oil, gas and renewables for all lands. We have datasets for 2004 - 2013.
-1. It come from the Energy Information Agency (EIA).
+1. It comes from the Energy Information Agency (EIA).
+1. **TODO** A list of source columns;
+1. **TODO** Any geographical hierarchy contained in the data;
+1. **TODO** Any gotchas or other weirdnesses with the data.
+
+
+## Revenues by company
+1. **TODO** Description.
+1. We get this data from ONRR and the Independent Administrator.
 1. **TODO** A list of source columns;
 1. **TODO** Any geographical hierarchy contained in the data;
 1. **TODO** Any gotchas or other weirdnesses with the data.
