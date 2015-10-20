@@ -40,7 +40,9 @@ You can track our progress this sprint [here](https://github.com/18F/doi-extract
 
 #### Previous Sprints
 
-We archive learnings from sprints under [Learnings](https://github.com/18F/doi-extractives-data/wiki/Learnings/).
+We archive learnings from sprints in the [research branch of this repo](https://github.com/18F/doi-extractives-data/tree/research/research/sprint-mightymoose). Each usability test cycle has its own folder with its research plan, test assets and results.
+
+Any memos on broader user experience research will be in that research folder as well.
 
 ***
 
