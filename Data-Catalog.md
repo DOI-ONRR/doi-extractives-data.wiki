@@ -117,9 +117,15 @@ This is where we're organizing information about the data. When we're done, ther
 1. We get this data from [ONRR] and the USEITI Independent Administrator.
 1. The data on the beta site contained:
   * Company name
-  * Revenue type
+  * Revenue type (rent, bonus, royalty, other revenues)
   * Commodity
   * Revenue ($)
+1. The data on version next will have:
+  * Company name
+  * Revenue type (rent, bonus, royalty, other revenues, offshore inspection fees, civil penalties, renewable energy collections, permit fees, aml fees, federal corporate income taxes **TODO** Confirm this with ONRR)
+  * Commodity
+  * Government-reported Revenue ($)
+  * Company-reported Revenue ($)
 1. **TODO**: confirm that the data contains no geographical areas
 1. Gotchas:
   * As with [federal revenue](#revenue), this data contains some negative values or "adjustments".
