@@ -126,6 +126,12 @@ This is where we're organizing information about the data. When we're done, ther
   * **TODO**: clarify which of the revenue figures (from the government or the companies) to display, and whether/how to illustrate the discrepancies. (there will be approximately 15 discrepancies, all of which are "explained")
   * revenue data will include federal corporate income tax payments, in addition to DOI revenue (royalties, rents, bonuses)
 
+## Disbursements
+1. **TODO** Description
+1. **TODO**
+1. **TODO**
+1. **TODO**
+1. **TODO**
 
 ### Other Useful Information
 
