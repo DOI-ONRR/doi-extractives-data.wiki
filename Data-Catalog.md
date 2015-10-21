@@ -80,14 +80,14 @@ This is where we're organizing information about the data. When we're done, ther
 1. At the state level, break out by natural resource type, while at the county level, provide a total for extractive industries
 1. At the county level, we will not provide a measure of self-employment.
 1. Gotchas:
-* To get renewables, you have to look in a different NAICS sector, 22 for Utilities instead of 21 for Mining. Renewable codes are: Solar 221114, Wind 221115, Geothermal 221116.
+  * To get renewables, you have to look in a different NAICS sector, 22 for Utilities instead of 21 for Mining. Renewable codes are: Solar 221114, Wind 221115, Geothermal 221116.
 
 ## Self-Employment
 1. This data describes the number of people (full-time and part-time) that are self-employed in natural resource extraction. Self-employed people don't receive wages/salary from a company because they own the company, either as a sole proprietor, in a partnership, or in a small business.
 1. It comes from the Bureau of Economic Analysis, or [BEA], but must be calculated, by subtracting SA27N Full- and Part-Time Wage and Salary Employment by NAICS Industry from SA25N Full- and Part-Time Employment by NAICS Industry
 1. At the state level provide a total for NAICS 21, Mining, the equivalent of extractive industries, do not break out by sub-category/natural resource type, because it won't align neatly with categories. At the county level, do not provide self-employment data, because one of the tables is not available.
 1. Gotchas:
-* This data includes some double counting because people appear on multiple tax forms and the county for partnerships is a sample-based calculation. We should note that on the site.
+  * This data includes some double counting because people appear on multiple tax forms and the county for partnerships is a sample-based calculation. We should note that on the site.
 
 ## GDP
 1. This data describes the contribution of natural resource extraction activities to national and state-level economic "size", or [gross domestic product][GDP], measured in US dollars.
@@ -110,7 +110,7 @@ This is where we're organizing information about the data. When we're done, ther
 1. The API does have some quirks:
   * The `IndustryDescription` JSON key is misspelled as `IndustrYDescription`. Our JavaScript [accounts for this](https://github.com/18F/doi-extractives-data/blob/037ba8dca98b6cc35769328f5da1f1ead6c91bfd/data/bin/get-bea-data.js#L102) and should continue working if they fix the typo.
 
-## Revenues by company
+## Revenues by Company
 1. This is revenue data by company, and may include revenue figures reported by both the federal government and the companies themselves.
 1. We get this data from [ONRR] and the USEITI Independent Administrator.
 1. The data on the beta site contained:
@@ -118,11 +118,11 @@ This is where we're organizing information about the data. When we're done, ther
   * Revenue type
   * Commodity
   * Revenue ($)
-1. **TODO**: confirm that the data contains no geographical areas.
-1. **TODO**: revenue data will include federal corporate income tax payments, in addition to DOI revenue (royalties, rents, bonuses)
+1. **TODO**: confirm that the data contains no geographical areas
 1. Gotchas:
   * As with [federal revenue](#revenue), this data contains some negative values or "adjustments".
-  * **TODO**: clarify which of the revenue figures (from the government or the companies) to display, and whether/how to illustrate the discrepancies.
+  * **TODO**: clarify which of the revenue figures (from the government or the companies) to display, and whether/how to illustrate the discrepancies. (there will be approximately 15 discrepancies, all of which are "explained")
+  * revenue data will include federal corporate income tax payments, in addition to DOI revenue (royalties, rents, bonuses)
 
 
 ### Other Useful Information
