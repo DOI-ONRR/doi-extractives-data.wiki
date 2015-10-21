@@ -7,7 +7,7 @@ This is where we're organizing information about the data. When we're done, ther
 1. Any gotchas or other weirdnesses with the data.
 
 
-## DOI Revenue
+## DOI Revenue for Production on Federal Lands and Waters
 1. DOI Revenue data describes federal revenue from natural resource extraction on federal land and waters.
   * Revenues are measured in US dollars, and are collected on a calendar year basis.
   * They relate to both onshore (counties) and [offshore areas](#offshore-areas).
