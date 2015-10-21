@@ -7,11 +7,11 @@ This is where we're organizing information about the data. When we're done, ther
 1. Any gotchas or other weirdnesses with the data.
 
 
-## Revenue
-1. Revenue data describes federal revenue from natural resource extraction on federal land.
+## DOI Revenue
+1. DOI Revenue data describes federal revenue from natural resource extraction on federal land and waters.
   * Revenues are measured in US dollars, and are collected on a calendar year basis.
   * They relate to both onshore (counties) and [offshore areas](#offshore-areas).
-1. They come from the [Department of Interior]'s Office of Natural Resource Revenue, or [ONRR]. There are two files in CSV format:
+1. They come from the [Department of Interior]'s Office of Natural Resources Revenue, or [ONRR]. There are two files in CSV format:
   * County revenues (from which we can derive state revenues)
   * Offshore revenues (by region and planning area)
 1. Source columns include:
@@ -30,7 +30,7 @@ This is where we're organizing information about the data. When we're done, ther
   * Negative revenues are formatted with parentheses, e.g.: `$ (2,165.80)`
 
 
-## Production
+## Production on federal lands and waters
 1. Production data details the actual commodity volumes *produced* by the companies that extract natural resources on federal land and waters.
 1. Like [revenue](#revenue), production figures come from [ONRR] in two CSV files:
   * One for onshore production (counties)
@@ -65,9 +65,12 @@ This is where we're organizing information about the data. When we're done, ther
   * Because the data only lists the top 25 commodities, it's very likely that there is *some* data for many natural resources in most states, but most of it will appear as zero.
 
 
-## Jobs
-1. This data describes the number of jobs related to natural resource extraction. **TODO: explain difference in two job types**.
-1. It will come from the Bureau of Labor Statistics, or [BLS].
+## Employment
+1. This data describes the number of people employed in natural resource extraction. There are two types of employment: (1) wage and salary employment, where a person receives wages/salary from a company and (2) self-employment, where the person doesn't receive wages/salary from a company because they own the company (sole proprietors and partnerships)
+1. At the national and state levels, wage and salary employment will come from the Bureau of Labor Statistics and be broken out by natural resource type
+1. At the national and state levels, self-employment will come from the Bureau of Economic Analysis and will include sole proprietors, partners, and self-employed (the BEA has two calculations for self-employment, we will use the larger one), and will be for the entire extractive industries, not broken out by natural resource type
+1. At the county level, wage and salary employment will come from the Bureau of Labor Statistics and will not be broken out by natural resource type, but rather presented for all extractive industries
+1. At the county level, we will not provide a measure of self-employment.
 1. **TODO** A list of source columns;
 1. **TODO** Any geographical hierarchy contained in the data;
 1. **TODO** Any gotchas or other weirdnesses with the data.
@@ -96,7 +99,7 @@ This is where we're organizing information about the data. When we're done, ther
 
 
 ## All-lands Production
-1. This is historical production data by state and offshore area for coal, oil, gas and renewables. We have datase for (calendar? fiscal?) years 2004 through 2013.
+1. This is historical production data by state (and county for coal) and offshore area for coal, oil, gas and renewables. We have datase for calendar years 2004 through 2013.
 1. It comes from the Energy Information Agency, or [EIA].
 1. **TODO** A list of source columns;
 1. **TODO** Any geographical hierarchy contained in the data;
