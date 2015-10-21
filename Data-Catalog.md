@@ -123,7 +123,7 @@ This is where we're organizing information about the data. When we're done, ther
 1. The data on version next will have:
   * Company name
   * Revenue type (rent, bonus, royalty, other revenues, offshore inspection fees, civil penalties, renewable energy collections, permit fees, aml fees, federal corporate income taxes **TODO** Confirm this with ONRR)
-  * Commodity
+  * Commodity **TODO** This was not reported by companies to the IA. Review with Judy.
   * Government-reported Revenue ($)
   * Company-reported Revenue ($)
 1. **TODO**: confirm that the data contains no geographical areas
