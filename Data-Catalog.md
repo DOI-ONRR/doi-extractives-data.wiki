@@ -77,10 +77,12 @@ This is where we're organizing information about the data. When we're done, ther
 1. This data describes the number of people (full-time and part-time) employed in natural resource extraction that receive wages or salaries from companies.
 1. It comes from the Bureau of Labor Statistics, or [BLS], specifically the Quarterly Census of Employment and Wages. 
 1. Use Annual Average Employment, not Quarterly numbers
-1. At the state level, break out by natural resource type, while at the county level, provide a total for extractive industries
-1. At the county level, we will not provide a measure of self-employment.
+1. Geographic considerations:
+  * At the state level, break out by natural resource type, while at the county level, provide a total for extractive industries
+  * At the county level, do not break out by natural resource type because there are too many anomalies to get a 10 year trend. Instead, just provide one extractive industry wide number. 
 1. Gotchas:
   * To get renewables, you have to look in a different NAICS sector, 22 for Utilities instead of 21 for Mining. Renewable codes are: Solar 221114, Wind 221115, Geothermal 221116.
+  * In the county level extractive industry wide number, need to decide whether to include renewables, which won't be included in self-employment and some other data sources. Given that renewables are only a few thousand people nationally, may not be worth it to try and figure it out at the county level.
 
 ## Self-Employment
 1. This data describes the number of people (full-time and part-time) that are self-employed in natural resource extraction. Self-employed people don't receive wages/salary from a company because they own the company, either as a sole proprietor, in a partnership, or in a small business.
