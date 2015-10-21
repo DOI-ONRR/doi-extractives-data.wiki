@@ -115,6 +115,7 @@ This is where we're organizing information about the data. When we're done, ther
   * Commodity
   * Revenue ($)
 1. **TODO**: confirm that the data contains no geographical areas.
+1. **TODO**: revenue data will include federal corporate income tax payments, in addition to DOI revenue (royalties, rents, bonuses)
 1. Gotchas:
   * As with [federal revenue](#revenue), this data contains some negative values or "adjustments".
   * **TODO**: clarify which of the revenue figures (from the government or the companies) to display, and whether/how to illustrate the discrepancies.
