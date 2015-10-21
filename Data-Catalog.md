@@ -54,7 +54,9 @@ This is where we're organizing information about the data. When we're done, ther
 1. It comes from the Energy Information Agency, or [EIA].
 1. **TODO** A list of source columns;
 1. **TODO** Any geographical hierarchy contained in the data;
-1. **TODO** Any gotchas or other weirdnesses with the data.
+1. Gotchas:
+  * Production volumes can't be summed up across products because they're each measured in different units and have different uses.
+  * Renewables breaks down by natural resource type, but we don't have clear guidance from the MSG level of detail to show here
 
 ## Exports
 1. Exports data describes the amount of money earned in each state, expressed in terms of US dollars and each state's share of economic exports. 
@@ -71,16 +73,21 @@ This is where we're organizing information about the data. When we're done, ther
   * Because the data only lists the top 25 commodities, it's very likely that there is *some* data for many natural resources in most states, but most of it will appear as zero.
 
 
-## Employment
-1. This data describes the number of people employed in natural resource extraction. There are two types of employment: (1) wage and salary employment, where a person receives wages/salary from a company and (2) self-employment, where the person doesn't receive wages/salary from a company because they own the company (sole proprietors and partnerships)
-1. At the national and state levels, wage and salary employment will come from the Bureau of Labor Statistics and be broken out by natural resource type
-1. At the national and state levels, self-employment will come from the Bureau of Economic Analysis and will include sole proprietors, partners, and self-employed (the BEA has two calculations for self-employment, we will use the larger one), and will be for the entire extractive industries, not broken out by natural resource type
-1. At the county level, wage and salary employment will come from the Bureau of Labor Statistics and will not be broken out by natural resource type, but rather presented for all extractive industries
+## Wage and Salary Employment
+1. This data describes the number of people (full-time and part-time) employed in natural resource extraction that receive wages or salaries from companies.
+1. It comes from the Bureau of Labor Statistics, or [BLS], specifically the Quarterly Census of Employment and Wages. 
+1. Use Annual Average Employment, not Quarterly numbers
+1. At the state level, break out by natural resource type, while at the county level, provide a total for extractive industries
 1. At the county level, we will not provide a measure of self-employment.
-1. **TODO** A list of source columns;
-1. **TODO** Any geographical hierarchy contained in the data;
-1. **TODO** Any gotchas or other weirdnesses with the data.
+1. Gotchas:
+* To get renewables, you have to look in a different NAICS sector, 22 for Utilities instead of 21 for Mining. Renewable codes are: Solar 221114, Wind 221115, Geothermal 221116.
 
+## Self-Employment
+1. This data describes the number of people (full-time and part-time) that are self-employed in natural resource extraction. Self-employed people don't receive wages/salary from a company because they own the company, either as a sole proprietor, in a partnership, or in a small business.
+1. It comes from the Bureau of Economic Analysis, or [BEA], but must be calculated, by subtracting SA27N Full- and Part-Time Wage and Salary Employment by NAICS Industry from SA25N Full- and Part-Time Employment by NAICS Industry
+1. At the state level provide a total for NAICS 21, Mining, the equivalent of extractive industries, do not break out by sub-category/natural resource type, because it won't align neatly with categories. At the county level, do not provide self-employment data, because one of the tables is not available.
+1. Gotchas:
+* This data includes some double counting because people appear on multiple tax forms and the county for partnerships is a sample-based calculation. We should note that on the site.
 
 ## GDP
 1. This data describes the contribution of natural resource extraction activities to national and state-level economic "size", or [gross domestic product][GDP], measured in US dollars.
