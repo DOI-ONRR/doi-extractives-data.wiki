@@ -30,7 +30,7 @@ This is where we're organizing information about the data. When we're done, ther
   * Negative revenues are formatted with parentheses, e.g.: `$ (2,165.80)`
 
 
-## Production on federal lands and waters
+## Production on Federal Lands and Waters
 1. Production data details the actual commodity volumes *produced* by the companies that extract natural resources on federal land and waters.
 1. Like [revenue](#revenue), production figures come from [ONRR] in two CSV files:
   * One for onshore production (counties)
@@ -49,6 +49,12 @@ This is where we're organizing information about the data. When we're done, ther
   * Production volumes can't be summed up across products because they're each measured in different units and have different uses.
   * Some data is withheld at the county level (for example, where there is only one mine per county)
 
+## Production on All Lands and Waters
+1. This is historical production data by state (and county for coal) and offshore area for coal, oil, gas and renewables. We have data for calendar years 2004 through 2013. This data is different than the previous category in that it doesn't matter who owns the land/water/resources. This data includes the previous category, Production on Federal Lands and Waters.
+1. It comes from the Energy Information Agency, or [EIA].
+1. **TODO** A list of source columns;
+1. **TODO** Any geographical hierarchy contained in the data;
+1. **TODO** Any gotchas or other weirdnesses with the data.
 
 ## Exports
 1. Exports data describes the amount of money earned in each state, expressed in terms of US dollars and each state's share of economic exports. 
@@ -96,15 +102,6 @@ This is where we're organizing information about the data. When we're done, ther
 1. National data is accessed in one API call, and state data in another.
 1. The API does have some quirks:
   * The `IndustryDescription` JSON key is misspelled as `IndustrYDescription`. Our JavaScript [accounts for this](https://github.com/18F/doi-extractives-data/blob/037ba8dca98b6cc35769328f5da1f1ead6c91bfd/data/bin/get-bea-data.js#L102) and should continue working if they fix the typo.
-
-
-## All-lands Production
-1. This is historical production data by state (and county for coal) and offshore area for coal, oil, gas and renewables. We have datase for calendar years 2004 through 2013.
-1. It comes from the Energy Information Agency, or [EIA].
-1. **TODO** A list of source columns;
-1. **TODO** Any geographical hierarchy contained in the data;
-1. **TODO** Any gotchas or other weirdnesses with the data.
-
 
 ## Revenues by company
 1. This is revenue data by company, and may include revenue figures reported by both the federal government and the companies themselves.
