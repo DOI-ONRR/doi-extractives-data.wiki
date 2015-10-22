@@ -1,7 +1,7 @@
 Type | Source | Commodities | Geography | Years
 :--- | :----- | :---------- | :-------- | :----
 [All Production](Data-Catalog#all-production) | EIA | oil, gas, coal, renewables | states, counties, offshore | ???
-[Company Revenue](Data-Catalog#company-revenue) | ONRR & IA | ??? | ??? | ???
+[Company Revenue](Data-Catalog#company-revenue) | ONRR & IA | ??? | none | ???
 [Exports](Data-Catalog#exports) | Census | _some_ | states | 2011-2014
 [Federal Production](Data-Catalog#federal-production) | ONRR | _all_ | states, counties, offshore | 2003-2013
 [Federal Revenue](Data-Catalog#federal-revenue) | ONRR | _all_ | states, counties, offshore | 2003-2013
