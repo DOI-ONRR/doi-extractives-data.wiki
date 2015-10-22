@@ -8,4 +8,6 @@
   * [GDP](Data-Catalog#gdp)
   * [Self-Employment](Data-Catalog#self-employment)
   * [Wage & Salary Employment](Data-Catalog#salary-employment)
-
+* [Hypotheses](Hypotheses)
+* [Information Architecture](Information-Architecture)
+* [Problem Statement](Problem-Statement)
