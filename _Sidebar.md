@@ -1,4 +1,4 @@
-* [Data Catalog](Data-Catalog) / [Data Types](Data-Types)
+* [Data Catalog](Data-Catalog) ([types](Data-Types))
   * [All Production](Data-Catalog#all-production)
   * [Company Revenue](Data-Catalog#company-revenue)
   * [Disbursements](Data-Catalog#disbursements)
