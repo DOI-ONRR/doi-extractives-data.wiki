@@ -7,7 +7,7 @@ This is where we're organizing information about the data. When we're done, ther
 1. Any gotchas or other weirdnesses with the data.
 
 
-## DOI Revenue for Production on Federal Lands and Waters
+## <a name="federal-revenue"></a> DOI Revenue for Production on Federal Lands and Waters
 1. DOI Revenue data describes federal revenue from natural resource extraction on federal land and waters.
   * Revenues are measured in US dollars, and are collected on a calendar year basis.
   * They relate to both onshore (counties) and [offshore areas](#offshore-areas).
@@ -30,7 +30,7 @@ This is where we're organizing information about the data. When we're done, ther
   * Negative revenues are formatted with parentheses, e.g.: `$ (2,165.80)`
 
 
-## Production on Federal Lands and Waters
+## <a name="federal-production"></a> Production on Federal Lands and Waters
 1. Production data details the actual commodity volumes *produced* by the companies that extract natural resources on federal land and waters.
 1. Like [revenue](#revenue), production figures come from [ONRR] in two CSV files:
   * One for onshore production (counties)
@@ -49,7 +49,7 @@ This is where we're organizing information about the data. When we're done, ther
   * Production volumes can't be summed up across products because they're each measured in different units and have different uses.
   * Some data is withheld at the county level (for example, where there is only one mine per county)
 
-## Production on All Lands and Waters
+## <a name="all-production"></a> Production on All Lands and Waters
 1. This is historical production data by state (and county for coal) and offshore area for coal, oil, gas and renewables. We have data for calendar years 2004 through 2013. This data is different than the previous category in that it doesn't matter who owns the land/water/resources. This data includes the previous category, Production on Federal Lands and Waters.
 1. It comes from the Energy Information Agency, or [EIA].
 1. **TODO** A list of source columns;
@@ -58,7 +58,7 @@ This is where we're organizing information about the data. When we're done, ther
   * Production volumes can't be summed up across products because they're each measured in different units and have different uses.
   * Renewables breaks down by natural resource type, but we don't have clear guidance from the MSG level of detail to show here
 
-## Exports
+## <a name="exports"></a> Exports
 1. Exports data describes the amount of money earned in each state, expressed in terms of US dollars and each state's share of economic exports. 
 1. The data comes from [US Census](https://www.census.gov/foreign-trade/statistics/state/data/index.html) in Excel format, and lists the top 25 exports for each state from 2011-2014 by [HS6 code][HS6].
 1. The source data has one row per state and "rank" (0-25), each with:
@@ -73,7 +73,7 @@ This is where we're organizing information about the data. When we're done, ther
   * Because the data only lists the top 25 commodities, it's very likely that there is *some* data for many natural resources in most states, but most of it will appear as zero.
 
 
-## Wage and Salary Employment
+## <a name="salary-employment"></a> Wage and Salary Employment
 1. This data describes the number of people (full-time and part-time) employed in natural resource extraction that receive wages or salaries from companies.
 1. It comes from the Bureau of Labor Statistics, or [BLS], specifically the Quarterly Census of Employment and Wages. 
 1. Use Annual Average Employment, not Quarterly numbers
@@ -84,14 +84,14 @@ This is where we're organizing information about the data. When we're done, ther
   * To get renewables, you have to look in a different NAICS sector, 22 for Utilities instead of 21 for Mining. Renewable codes are: Solar 221114, Wind 221115, Geothermal 221116.
   * In the county level extractive industry wide number, need to decide whether to include renewables, which won't be included in self-employment and some other data sources. Given that renewables are only a few thousand people nationally, may not be worth it to try and figure it out at the county level.
 
-## Self-Employment
+## <a name="self-employment"></a> Self-Employment
 1. This data describes the number of people (full-time and part-time) that are self-employed in natural resource extraction. Self-employed people don't receive wages/salary from a company because they own the company, either as a sole proprietor, in a partnership, or in a small business.
 1. It comes from the Bureau of Economic Analysis, or [BEA], but must be calculated, by subtracting SA27N Full- and Part-Time Wage and Salary Employment by NAICS Industry from SA25N Full- and Part-Time Employment by NAICS Industry
 1. At the state level provide a total for NAICS 21, Mining, the equivalent of extractive industries, do not break out by sub-category/natural resource type, because it won't align neatly with categories. At the county level, do not provide self-employment data, because one of the tables is not available.
 1. Gotchas:
   * This data includes some double counting because people appear on multiple tax forms and the county for partnerships is a sample-based calculation. We should note that on the site.
 
-## GDP
+## <a name="gdp"></a> GDP
 1. This data describes the contribution of natural resource extraction activities to national and state-level economic "size", or [gross domestic product][GDP], measured in US dollars.
 1. The data comes from the US Bureau of Economic Analysis, or [BEA], and is accessed via [their API](http://www.bea.gov/API/signup/index.cfm) ([user guide](http://www.bea.gov/API/bea_web_service_api_user_guide.htm)).
   * For both national and state-level figures, we pass `Industry=21,211,212,327,331` to capture all of the industry codes relevant to EITI. See [industries.json](https://github.com/18F/doi-extractives-data/blob/master/data/_input/bea/industries.json) for a listing of available industry codes.
@@ -112,7 +112,7 @@ This is where we're organizing information about the data. When we're done, ther
 1. The API does have some quirks:
   * The `IndustryDescription` JSON key is misspelled as `IndustrYDescription`. Our JavaScript [accounts for this](https://github.com/18F/doi-extractives-data/blob/037ba8dca98b6cc35769328f5da1f1ead6c91bfd/data/bin/get-bea-data.js#L102) and should continue working if they fix the typo.
 
-## Revenues by Company
+## <a name="company-revenue"></a> Revenues by Company
 1. This is revenue data by company, and may include revenue figures reported by both the federal government and the companies themselves.
 1. We get this data from [ONRR] and the USEITI Independent Administrator.
 1. The data on the beta site contained:
@@ -132,7 +132,7 @@ This is where we're organizing information about the data. When we're done, ther
   * **TODO**: clarify which of the revenue figures (from the government or the companies) to display, and whether/how to illustrate the discrepancies. (there will be approximately 15 discrepancies, all of which are "explained")
   * revenue data will include federal corporate income tax payments, in addition to DOI revenue (royalties, rents, bonuses)
 
-## Disbursements
+## <a name="disbursements"></a> Disbursements
 1. **TODO** Description
 1. **TODO**
 1. **TODO**
