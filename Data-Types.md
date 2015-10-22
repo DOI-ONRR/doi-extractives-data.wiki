@@ -1,10 +1,10 @@
 Type | Source | Commodities | Geography | Years
 :--- | :----- | :---------- | :-------- | :----
-[Revenue (federal)](Data-Catalog#doi-revenue-for-production-on-federal-lands-and-waters) | ONRR | _all_ | states, counties, offshore | 2003-2013
-[Production (federal)](Data-Catalog#production-on-federal-lands-and-waters) | ONRR | _all_ | states, counties, offshore | 2003-2013
-[Production (all)](Data-Catalog#production-on-all-lands-and-waters) | EIA | oil, gas, coal, renewables | states, counties, offshore | ???
+[All Production](Data-Catalog#all-production) | EIA | oil, gas, coal, renewables | states, counties, offshore | ???
+[Company Revenue](Data-Catalog#company-revenue) | ONRR & IA | ??? | ??? | ???
 [Exports](Data-Catalog#exports) | Census | _some_ | states | 2011-2014
-[Wage & Salary Employment](Data-Catalog#wage-and-salary-employment) | BLS | _some_ | states, counties | ???
-[Self-Employment](Data-Catalog#self-employment) | BEA | _some_ | states, counties | ???
+[Federal Production](Data-Catalog#federal-production) | ONRR | _all_ | states, counties, offshore | 2003-2013
+[Federal Revenue](Data-Catalog#federal-revenue) | ONRR | _all_ | states, counties, offshore | 2003-2013
 [GDP](Data-Catalog#gdp) | BEA | _some_ | states, counties (?) | ???
-[Company Revenue](Data-Catalog#revenues-by-company) | ONRR & IA | ??? | ??? | ???
+[Self-Employment](Data-Catalog#self-employment) | BEA | _some_ | states, counties | ???
+[Wage & Salary Employment](Data-Catalog#salary-employment) | BLS | _some_ | states, counties | ???
