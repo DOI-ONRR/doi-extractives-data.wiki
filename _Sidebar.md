@@ -1,4 +1,4 @@
-### Process Documentation
+### Process
 * [Data](Data-Catalog) and [types](Data-Types)
   * [All Production](Data-Catalog#all-production)
   * [Company Revenue](Data-Catalog#company-revenue)
@@ -13,6 +13,6 @@
 * [Information Architecture](Information-Architecture)
 * [Problem Statement](Problem-Statement)
 
-### Development Documentation
+### Development
 * [Preview URLs](Preview-urls)
 * [Updating the data](Updating-the-Data)
