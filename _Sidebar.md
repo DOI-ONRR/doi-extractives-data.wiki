@@ -4,6 +4,7 @@
 * [Information Architecture](Information-Architecture)
 
 ### Development
+* [Preview URLs](Preview-urls)
 * [Data](Data-Catalog) and [types](Data-Types)
   * [All Production](Data-Catalog#all-production)
   * [Company Revenue](Data-Catalog#company-revenue)
@@ -14,5 +15,4 @@
   * [GDP](Data-Catalog#gdp)
   * [Self-Employment](Data-Catalog#self-employment)
   * [Wage & Salary Employment](Data-Catalog#salary-employment)
-* [Preview URLs](Preview-urls)
 * [Updating the data](Updating-the-Data)
