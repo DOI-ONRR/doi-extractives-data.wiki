@@ -7,4 +7,4 @@ Type | Source | Commodities | Geography | Years
 [Federal Revenue](Data-Catalog#federal-revenue) | ONRR | _all_ | states, counties, offshore | 2003-2013
 [GDP](Data-Catalog#gdp) | BEA | _some_ | states | ???
 [Self-Employment](Data-Catalog#self-employment) | BEA | one category called 'extractive industries' that includes our oil, gas and coal categories | states | ???
-[Wage & Salary Employment](Data-Catalog#salary-employment) | BLS | one category called 'extractive industries' that includes our oil, gas and coal categories | states, counties | ???
+[Wage & Salary Employment](Data-Catalog#salary-employment) | BLS | **State.** Oil, gas, coal (?). **County.** one category called 'extractive industries' that includes our oil, gas and coal categories | states, counties | ???
