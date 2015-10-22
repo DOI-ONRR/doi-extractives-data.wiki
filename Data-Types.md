@@ -5,7 +5,7 @@ Type | Source | Commodities | Geography | Years
 [Exports](Data-Catalog#exports) | Census | _some_ | states | 2011-2013
 [Federal Production](Data-Catalog#federal-production) | ONRR | _all_ | states, counties, offshore | 2004-2013
 [Federal Revenue](Data-Catalog#federal-revenue) | ONRR | _all_ | states, counties, offshore | 2004-2013
-[GDP](Data-Catalog#gdp) | BEA | _some_ | states | 2004-2013
-[Self-Employment](Data-Catalog#self-employment) | BEA | one category called 'extractive industries' that includes our oil, gas and coal categories | states | 2004-2013
-[Wage & Salary Employment](Data-Catalog#salary-employment) | BLS | **State.** Oil, gas, coal (?). **County.** one category called 'extractive industries' that includes our oil, gas and coal categories | states, counties | 2004-2013
+[GDP](Data-Catalog#gdp) | BEA | one category called 'extractive industries' that includes everything but renewables | states | 2004-2013
+[Self-Employment](Data-Catalog#self-employment) | BEA | one category called 'extractive industries' that includes everything but renewables | states | 2004-2013
+[Wage & Salary Employment](Data-Catalog#salary-employment) | BLS | **State.** Oil, gas, coal (?). **County.** one category called 'extractive industries' that includes everything but renewables, though you could add renewables mannually | states, counties | 2004-2013
 [Disbersements](Data-Catalog#-disbursements) | ONRR | _n/a_ | states, other funds | 2012-2013
