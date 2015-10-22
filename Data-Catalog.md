@@ -133,11 +133,22 @@ This is where we're organizing information about the data. When we're done, ther
   * revenue data will include federal corporate income tax payments, in addition to DOI revenue (royalties, rents, bonuses)
 
 ## <a name="disbursements"></a> Disbursements
-1. **TODO** Description
-1. **TODO**
-1. **TODO**
-1. **TODO**
-1. **TODO**
+1. This is the amount of money earned from extraction on federal lands disbursed to various legislated funds.
+1. This is provided by ONRR.
+1. Source columns include: 
+  * Year (by government fiscal year)
+  * Fund (historic preservation act, land and water conservation act, u.s. treasury, states, indian tribes, bureau of reclamation, other)
+  * Source (onshore or offshore)
+  * State (where `fund` === `state`)
+  * Total ($)
+1. We have 2012 and 2013 data.
+1. Gotchas
+  * Since the buckets of money are mostly legislated amounts, the difference between years is negligible and comparisons across years does not add much value.
+  * One tricky point of policy is that for the Land and Water Conservation Act, the bucket amount is legislated, but must be approved for spend by Congress every year. It does not always get approved to their bucket is not a true representation of $$s-to-conservation.
+1. Notes
+  * We have a more detailed breakdown of data for the Land and Water Conservation Act (amounts granted to specific projects in specific states from 2011 - 2014). The Excel file is on the share drive. It is from DOI.
+  * We have a request out for a similar breakdown for Historic Preservation Act data, but we don't expect it in time for December launch.
+
 
 ### Other Useful Information
 
