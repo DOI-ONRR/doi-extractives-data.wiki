@@ -126,7 +126,7 @@ This is where we're organizing information about the data. When we're done, ther
   * Commodity **TODO** This was not reported by companies to the IA. Review with Judy.
   * Government-reported Revenue ($)
   * Company-reported Revenue ($)
-1. **TODO**: confirm that the data contains no geographical areas
+1. This data does not have geography.
 1. Gotchas:
   * As with [federal revenue](#revenue), this data contains some negative values or "adjustments".
   * **TODO**: clarify which of the revenue figures (from the government or the companies) to display, and whether/how to illustrate the discrepancies. (there will be approximately 15 discrepancies, all of which are "explained")
