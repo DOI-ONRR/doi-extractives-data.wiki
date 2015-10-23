@@ -91,13 +91,14 @@ This is where we're organizing information about the data. When we're done, ther
 1. Gotchas:
   * This data includes some double counting because people appear on multiple tax forms and the county for partnerships is a sample-based calculation. We should note that on the site.
 
-## <a name="gdp"></a> GDP
+## <a name="gdp"></a>GDP
 1. This data describes the contribution of natural resource extraction activities to national and state-level economic "size", or [gross domestic product][GDP], measured in US dollars.
 1. The data comes from the US Bureau of Economic Analysis, or [BEA], and is accessed via [their API](http://www.bea.gov/API/signup/index.cfm) ([user guide](http://www.bea.gov/API/bea_web_service_api_user_guide.htm)).
-  * For both national and state-level figures, we pass `Industry=21,211,212,327,331` to capture all of the industry codes relevant to EITI. See [industries.json](https://github.com/18F/doi-extractives-data/blob/master/data/_input/bea/industries.json) for a listing of available industry codes.
+  * For both national and state-level figures, we pass `Industry=21` ([NAICS code 21](https://www.census.gov/econ/isp/sampler.php?naicscode=21&naicslevel=2) describes "Mining, quarrying, and oil and gas extraction").
+    * :warning: The USEITI Report breaks NAICS code 21 down into its three constituent codes: [211](https://www.census.gov/econ/isp/sampler.php?naicscode=211&naicslevel=3), [212](https://www.census.gov/econ/isp/sampler.php?naicscode=212&naicslevel=3) and [213](https://www.census.gov/econ/isp/sampler.php?naicscode=213&naicslevel=3). We can do the same by passing `Industry=211,212,213` and summing up the numbers to get the overall total.
   * To access national figures, we provide the following parameters:
     * `DataSetName=GDPbyIndustry`
-    * `TableID=5` (see [tables.json](https://github.com/18F/doi-extractives-data/blob/master/data/_input/bea/tables.json) for a listing of available tables)
+    * `TableID=5` (5 is "Value Added by Industry as a Percentage of Gross Domestic Product"; see [tables.json](https://github.com/18F/doi-extractives-data/blob/master/data/_input/bea/tables.json) for a listing of available tables)
     * `Frequency=A` (annual)
   * For state figures, we pass the following parameters:
     * `DataSetName=RegionalData`
