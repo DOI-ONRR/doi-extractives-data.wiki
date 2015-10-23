@@ -75,7 +75,7 @@ This is where we're organizing information about the data. When we're done, ther
 
 ## <a name="salary-employment"></a> Wage and Salary Employment
 1. This data describes the number of people (full-time and part-time) employed in natural resource extraction that receive wages or salaries from companies.
-1. It comes from the Bureau of Labor Statistics, or [BLS], specifically the Quarterly Census of Employment and Wages. The best way to get this data is from this page: http://www.bls.gov/cew/datatoc.htm and to download CSVs single files annual averages (you will need to load titles. 
+1. It comes from the Bureau of Labor Statistics, or [BLS], specifically the Quarterly Census of Employment and Wages. The best way to get this data is from this page: http://www.bls.gov/cew/datatoc.htm and to download CSVs single files annual averages (you will need to load titles). 
 1. Use Annual Average Employment, not Quarterly numbers
 1. Geographic considerations:
   * At the state level, break out by natural resource type, while at the county level, provide a total for extractive industries
