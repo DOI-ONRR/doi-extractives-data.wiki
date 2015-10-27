@@ -114,8 +114,8 @@ This is where we're organizing information about the data. When we're done, ther
   * The `IndustryDescription` JSON key is misspelled as `IndustrYDescription`. Our JavaScript [accounts for this](https://github.com/18F/doi-extractives-data/blob/037ba8dca98b6cc35769328f5da1f1ead6c91bfd/data/bin/get-bea-data.js#L102) and should continue working if they fix the typo.
 
 ## <a name="company-revenue"></a> Revenues by Company
-1. This is revenue data by company, and may include revenue figures reported by both the federal government and the companies themselves.
-1. We get this data from [ONRR] and the USEITI Independent Administrator.
+1. This is revenue data by company as received by the US government
+1. We get this data from [ONRR]
 1. The data on the beta site contained:
   * Company name
   * Revenue type (rent, bonus, royalty, other revenues)
@@ -123,15 +123,15 @@ This is where we're organizing information about the data. When we're done, ther
   * Revenue ($)
 1. The data on version next will have:
   * Company name
-  * Revenue type (rent, bonus, royalty, other revenues, offshore inspection fees, civil penalties, renewable energy collections, permit fees, aml fees, federal corporate income taxes **TODO** Confirm this with ONRR)
-  * Commodity **TODO** This was not reported by companies to the IA. Review with Judy.
+  * Revenue type (rent, bonus, royalty, other revenues, offshore inspection fees, civil penalties, permit fees, aml fees)
+  * Commodity
   * Government-reported Revenue ($)
-  * Company-reported Revenue ($)
 1. This data does not have geography.
 1. Gotchas:
   * As with [federal revenue](#revenue), this data contains some negative values or "adjustments".
-  * **TODO**: clarify which of the revenue figures (from the government or the companies) to display, and whether/how to illustrate the discrepancies. (there will be approximately 15 discrepancies, all of which are "explained")
-  * revenue data will include federal corporate income tax payments, in addition to DOI revenue (royalties, rents, bonuses)
+  * ONRR expects to have another revenue type in updates to this dataset in the January/February timeframe: renewable energy collections from BLM. This will be in "megawatt capacity fees".
+  * We originally had hoped to display company-reported revenues in this same interaction, but it turns out that we didn't ask for the same columns/types of information in the company-reported data so we can't combine the datasets. The company-reported information will be available as a download.
+  * Federal corporate income tax payments will be shown elsewhere on the site.
 
 ## <a name="disbursements"></a> Disbursements
 1. This is the amount of money earned from extraction on federal lands disbursed to various legislated funds.
