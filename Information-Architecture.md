@@ -41,7 +41,7 @@ This proposed structure is based on the cards listed on [this story board](https
   * Disbursements
   * Companies
     * Reconciliation info (reported revenues by gov and industry with notes on any discrepancies)
-* **Case Studies**
+* **Case Studies** (Nee Local Impact)
   * County Narratives (12)
   * State and County pages?
 * **Downloads**
