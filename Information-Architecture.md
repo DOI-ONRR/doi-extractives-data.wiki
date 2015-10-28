@@ -39,8 +39,7 @@ This proposed structure is based on the cards listed on [this story board](https
     * Wage and Salaried
     * Self-Employed
   * Disbursements
-  * Companies
-    * Reconciliation info (reported revenues by gov and industry with notes on any discrepancies)
+  * By company
 * **Case Studies** (Nee Local Impact)
   * County Narratives (12)
   * State and County pages?
