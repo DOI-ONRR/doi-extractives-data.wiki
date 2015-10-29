@@ -16,3 +16,4 @@
   * [Self-Employment](Data-Catalog#self-employment)
   * [Wage & Salary Employment](Data-Catalog#salary-employment)
 * [Updating the data](Updating-the-Data)
+* [Narrative content](Narrative-Content)
