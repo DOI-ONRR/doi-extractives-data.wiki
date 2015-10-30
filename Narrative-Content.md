@@ -1,6 +1,10 @@
 This proposed structure is from our draft information architecture. It links pages in the executive summary that will be pulled over.
 
-(HOME)
+* **Homepage**
+  * Intro block with words describing USEITI
+  * Summary explore data
+  * 'Article' cards
+  * Final link at bottom of page to a place to start
 * **About USEITI**
   * What is EITI?
   * What does EITI look like in the US?
