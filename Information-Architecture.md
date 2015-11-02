@@ -11,7 +11,6 @@ This proposed structure is based on the cards listed on [this story board](https
 * **How it works** _(Nee Natural Resources)_
   * Overview from the written report
     * Pie charts (interactive)
-  * Revenue sustainability
   * Resources Result in Revenues
     * Coal
     * Oil & Gas
@@ -42,6 +41,7 @@ This proposed structure is based on the cards listed on [this story board](https
   * By company
 * **Case Studies** (Nee Local Impact)
   * County Narratives (12)
+  * Intro with section on revenue sustainability
   * State and County pages?
 * **Downloads**
   * Download Data + Documentation
