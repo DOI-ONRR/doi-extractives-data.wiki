@@ -43,7 +43,11 @@ This proposed structure is based on the cards listed on [this story board](https
     * Wage and Salaried
     * Self-Employed
   * Disbursements
+    * Narrative overview (p 44 - 47)
+    * Charts (interactive)
   * By company
+    * Narrative overview (p 40 - 44)
+    * Charts (interactive)
 * **Case Studies** (Nee Local Impact)
   * County Narratives (12)
   * Intro with section on revenue sustainability
