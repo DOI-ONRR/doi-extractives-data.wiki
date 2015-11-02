@@ -42,6 +42,8 @@ This proposed structure is based on the cards listed on [this story board](https
   * Jobs
     * Wage and Salaried
     * Self-Employed
+  * _Corporate income tax?_
+    * _Link to something? (p 63)_
   * Disbursements
     * Narrative overview (p 44 - 47)
     * Charts (interactive)
