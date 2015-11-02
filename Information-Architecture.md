@@ -9,8 +9,12 @@ This proposed structure is based on the cards listed on [this story board](https
     * 2015 Executive Summary (PDF)
       * Reconciliation Appendix
 * **How it works** _(Nee Natural Resources)_
-  * Overview from the written report
-    * Pie charts (interactive)
+  * Governance
+    * Who owns land and natural resources in the US?
+    * Federal laws governing natural resource extraction
+      * Corporate tax overview (includes exemptions)
+    * State laws, regulations, and info
+    * Tribal laws, regulations, and info
   * Resources Result in Revenues
     * Coal
     * Oil & Gas
@@ -20,7 +24,7 @@ This proposed structure is based on the cards listed on [this story board](https
     * Renewables
       * Onshore
       * Offshore
-    * Where can the public learn about specific leases?
+  * Where can the public learn about specific leases?
 * **Explore Data**
   * Federal Revenue
     * Royalties
@@ -49,12 +53,7 @@ This proposed structure is based on the cards listed on [this story board](https
     * Companies
     * Disbursements
     * _Any other data we provide. Links to other gov source data._
-* Governance _(Footer link, & possibly incorporate w/How it works)_
-  * Who owns land and natural resources in the US?
-  * What are the federal laws governing natural resource extraction in the US?
-  * Corporate tax overview (includes exemptions)
-  * State laws, regulations, and info from the written report
-  * Tribal Areas
-    * Content from Jerry on extraction on Indian lands (long-ish written piece, no interaction)
-    * Maps
-    * 34 tribes that have extraction
+* Natural resources in the US
+  * Narrative overview (p 11-17)
+  * Pie charts (interactive)
+  
