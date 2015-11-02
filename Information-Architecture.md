@@ -26,6 +26,7 @@ This proposed structure is based on the cards listed on [this story board](https
       * Offshore
   * Where can the public learn about specific leases?
 * **Explore Data**
+  * Landing page with summary charts, such as those seen on pg 53 of exec summary
   * Federal Revenue
     * Royalties
     * Rents
