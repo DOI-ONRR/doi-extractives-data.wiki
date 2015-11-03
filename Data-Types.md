@@ -7,5 +7,5 @@ Type | Source | Commodities | Geography | Years
 [Federal Revenue](Data-Catalog#federal-revenue) | ONRR | _all_ | states, counties, offshore | 2004-2013
 [GDP](Data-Catalog#gdp) | BEA | one category called 'extractive industries' that includes everything but renewables | states | 2004-2013
 [Self-Employment](Data-Catalog#self-employment) | BEA | one category called 'extractive industries' (21) that includes everything but renewables | states | 2004-2013
-[Wage & Salary Employment](Data-Catalog#salary-employment) | BLS | **State.** Oil and gas (211), coal (2121), iron (21221), gold (212221), copper (212234), solar (221114), wind(221115), geothermal (221116) . _**County.** one category called 'extractive industries' (21) that includes everything but renewables, though you could add renewables mannually. Not in MVP_ | states, _counties_ | 2004-2013
-[Disbersements](Data-Catalog#-disbursements) | ONRR | _n/a_ | states, other funds | 2012-2013
+[Wage & Salary Employment](Data-Catalog#salary-employment) | BLS | **State.** Oil and gas (211), coal (2121), iron (21221), gold (212221), copper (212234), solar (221114), wind(221115), geothermal (221116) . _**County.** one category called 'extractive industries' (21) that includes everything but renewables, though you could add renewables manually. Not in MVP_ | states, _counties_ | 2004-2013
+[Disbursements](Data-Catalog#-disbursements) | ONRR | _n/a_ | states, other funds | 2012-2013
