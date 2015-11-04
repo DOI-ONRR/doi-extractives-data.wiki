@@ -65,7 +65,7 @@ This proposed structure is based on the cards listed on [this story board](https
     * Narrative overview (p 40 - 44)
     * Charts (interactive)
 
-### Case Studies (Nee Local Impact)
+### Case Studies _(Nee Local Impact)_
   * County Narratives (12)
   * Intro with section on revenue sustainability
 
