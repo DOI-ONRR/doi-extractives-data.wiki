@@ -78,5 +78,4 @@ This proposed structure is based on the cards listed on [this story board](https
 
 ### References
   * Glossary
-  * Help/FAQ?
   
