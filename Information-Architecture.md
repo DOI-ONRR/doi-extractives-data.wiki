@@ -4,7 +4,7 @@ This proposed structure is based on the cards listed on [this story board](https
 
 ### About USEITI
   * What is EITI?
-    * History + link to [principles](https://eiti.org/eiti/principles)
+    * History + [Principles](https://eiti.org/eiti/principles)
     * What does EITI look like in the US?
   * Report
     * What is the 2015 USEITI Report?
@@ -40,7 +40,7 @@ This proposed structure is based on the cards listed on [this story board](https
 
 ### Explore Data
   * Landing page with summary charts, such as those seen on pg 53 of exec summary
-  * Federal Revenue
+  * Federal revenue
     * Royalties
     * Rents
     * Bonus
@@ -54,15 +54,15 @@ This proposed structure is based on the cards listed on [this story board](https
     * Percentage of total
     * Absolute value
   * Jobs
-    * Wage and Salaried
-    * Self-Employed
+    * Wage and salaried
+    * Self-employed
   * _Corporate income tax?_
     * _Link to something? (p 63)_
   * Disbursements
-    * Narrative overview (p 44 - 47)
+    * Narrative overview (p 44-47)
     * Charts (interactive)
   * By company
-    * Narrative overview (p 40 - 44)
+    * Narrative overview (p 40-44)
     * Charts (interactive)
 
 ### Case Studies _(Nee Local Impact)_
