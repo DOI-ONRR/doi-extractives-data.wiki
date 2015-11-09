@@ -15,7 +15,7 @@ This proposed structure is based on the cards listed on [this story board](https
     * Data sets being added
     * Plans for the website, etc.
 
-### How It Works _(Nee Natural Resources)_
+### How It Works
   * Overview of natural resources in the US
     * Narrative overview (p 11-17)
     * Pie charts (interactive)
