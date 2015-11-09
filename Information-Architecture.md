@@ -63,7 +63,7 @@ This proposed structure is based on the cards listed on [this story board](https
     * Charts (interactive)
   * By company
     * Narrative overview (p 40-44)
-    * Charts (interactive)
+    * Charts (Unilateral disclosure will be interactive, company disclosure will be machine-readable download)
 
 ### Case Studies
   * County Narratives (12)
