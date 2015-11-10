@@ -23,6 +23,7 @@ This proposed structure is based on the cards listed on [this story board](https
     * Who owns land and natural resources in the US?
     * Federal laws governing natural resource extraction
       * Corporate tax overview (includes exemptions)
+      * Tax expenditures
     * State laws, regulations, and info
     * Tribal laws, regulations, and info
   * Resources Result in Revenues
