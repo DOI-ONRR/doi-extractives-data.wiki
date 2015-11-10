@@ -81,6 +81,7 @@ This proposed structure is based on the cards listed on [this story board](https
     * Tarrant and Johnson Counties, Texas
     * Campbell County, Wyoming
     * Boone, Logan, and Mingo Counties, West Virginia
+
 ### Downloads
   * Download Data + Documentation
     * Resources
