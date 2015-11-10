@@ -26,6 +26,7 @@ This proposed structure is based on the cards listed on [this story board](https
       * Tax expenditures
     * State laws, regulations, and info
     * Tribal laws, regulations, and info
+    * Legal contacts (Deputy Standards of Conduct Counselors)
   * Resources Result in Revenues
     * Coal
     * Oil & Gas
