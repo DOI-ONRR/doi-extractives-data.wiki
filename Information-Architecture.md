@@ -67,9 +67,20 @@ This proposed structure is based on the cards listed on [this story board](https
     * Charts (Unilateral disclosure will be interactive, company disclosure will be machine-readable download)
 
 ### Case Studies
-  * County Narratives (12)
   * Intro with section on revenue sustainability
-
+  * County Narratives
+    * North Slope Borough, Alaska
+    * Greenlee County, Arizona
+    * Pima County, Arizona
+    * Kern County, California
+    * DeSoto Parish, Louisiana
+    * Marquette County, Michigan
+    * St. Louis County, Minnesota
+    * Elko and Eureka Counties, Nevada
+    * Humboldt and Lander Counties, Nevada
+    * Tarrant and Johnson Counties, Texas
+    * Campbell County, Wyoming
+    * Boone, Logan, and Mingo Counties, West Virginia
 ### Downloads
   * Download Data + Documentation
     * Resources
