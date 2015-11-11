@@ -16,6 +16,7 @@ This proposed structure is based on the cards listed on [this story board](https
     * Plans for the website, etc.
 
 ### How It Works - Suggested new structure 11/10 pm
+See issue #728
 US Natural Resource...
   * Ownership
     * Who owns land, ocean waters, and natural resources in the US?
