@@ -15,7 +15,44 @@ This proposed structure is based on the cards listed on [this story board](https
     * Data sets being added
     * Plans for the website, etc.
 
-### How It Works
+### How It Works - Suggested new structure 11/10 pm
+US Natural Resource...
+  * Ownership
+    * Who owns land, ocean waters, and natural resources in the US?
+    * [image: from intro, % production on federal vs non-federal lands]
+  * Extraction
+    * Overview of natural resources in the US (p 11-17)
+    * [image: from intro, US rank in world in extractives]
+  * Revenues
+    * What revenues do companies pay for extracting natural resources?
+      * Federal revenue [chart: federal revenue streams]
+      * Revenue policy provisions
+      * Corporate income taxes
+      * Tax expenditures
+      * [image: interactive revenue pie charts]
+  * Process
+    * How does the US government award rights to extract natural resources from federal lands and waters?
+      * Coal
+      * Oil & Gas
+        * Onshore
+        * Offshore
+      * Hardrock Minerals
+      * Renewables
+        * Onshore
+        * Offshore
+    * Links to lease resources
+      * [Onshore](http://www.blm.gov/lr2000/)
+      * [Offshore](https://www.data.boem.gov/homepg/data_center/leasing/leasing.asp and https://www.data.bsee.gov/homepg/data_center/other/WebStore/pimaster.asp?appid=11)
+    * [image: extraction phases overview]
+  * Laws and regulations (governance?)
+    * Federal laws governing natural resource extraction
+    * State laws, regulations, and info
+    * Tribal laws, regulations, and info
+    * Legal contacts (Deputy Standards of Conduct Counselors)
+  
+
+
+### How It Works - 11/10 am
   * Overview of natural resources in the US
     * Narrative overview (p 11-17)
     * Pie charts (interactive)
