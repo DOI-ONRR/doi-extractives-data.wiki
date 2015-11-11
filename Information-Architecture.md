@@ -17,34 +17,35 @@ This proposed structure is based on the cards listed on [this story board](https
 
 ### How It Works - Suggested new structure 11/10 pm
 See issue #728
-  * US Natural Resource Ownership
-    * Who owns land, ocean waters, and natural resources in the US?
-    * [image: from intro, % production on federal vs non-federal lands]
-  * US Natural Resource Production
-    * Overview of natural resources in the US (p 11-17)
-    * [image: from intro, US rank in world in extractives]
-  * US Natural Resource Revenues
-    * What revenues do companies pay for extracting natural resources?
-      * Federal revenue [chart: federal revenue streams]
-      * Revenue policy provisions
-      * Corporate income taxes
-      * Tax expenditures
+  * Natural Resources in the US
+    * Ownership
+      * Who owns land, ocean waters, and natural resources in the US?
+      * [image: from intro, % production on federal vs non-federal lands]
+    * Production
+      * Overview of natural resources in the US (p 11-17)
+      * [image: from intro, US rank in world in extractives]
+    * Revenues
+      * What revenues do companies pay for extracting natural resources?
+        * Federal revenue [chart: federal revenue streams]
+        * Revenue policy provisions
+        * Corporate income taxes
+        * Tax expenditures
       * [image: interactive revenue pie charts]
-  * US Natural Resource Extraction Process
-    * How does the US government award rights to extract natural resources from federal lands and waters?
-      * Coal
-      * Oil & Gas
-        * Onshore
-        * Offshore
-      * Hardrock Minerals
-      * Renewables
-        * Onshore
-        * Offshore
-    * Links to lease resources
-      * [Onshore](http://www.blm.gov/lr2000/)
-      * [Offshore](https://www.data.boem.gov/homepg/data_center/leasing/leasing.asp and https://www.data.bsee.gov/homepg/data_center/other/WebStore/pimaster.asp?appid=11)
-    * [image: extraction phases overview]
-  * US Natural Resource Laws and Regulations (governance?)
+  * Extraction Process
+    * Overview
+      * Links to lease resources
+        * [Onshore](http://www.blm.gov/lr2000/)
+        * [Offshore](https://www.data.boem.gov/homepg/data_center/leasing/leasing.asp and https://www.data.bsee.gov/homepg/data_center/other/WebStore/pimaster.asp?appid=11)
+    * Coal
+    * Oil & Gas
+      * Onshore
+      * Offshore
+    * Hardrock Minerals
+    * Renewables
+      * Onshore
+      * Offshore
+    * [image: extraction phases overview?]
+  * Laws and Regulations (governance?)
     * Federal laws governing natural resource extraction
     * State laws, regulations, and info
     * Tribal laws, regulations, and info
