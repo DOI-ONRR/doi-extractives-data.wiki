@@ -22,7 +22,7 @@ See issue #728
       * Who owns land, ocean waters, and natural resources in the US?
       * [image: from intro, % production on federal vs non-federal lands]
     * Production
-      * Overview of natural resources in the US (p 11-17)
+      * Overview of natural resources in the US (p. 11-17)
       * [image: from intro, US rank in world in extractives]
     * Revenues
       * What revenues do companies pay for extracting natural resources?
@@ -51,21 +51,19 @@ See issue #728
     * Tribal laws, regulations, and info
   * [not sure where this goes] Legal contacts (Deputy Standards of Conduct Counselors)
   
-
-
 ### How It Works - 11/10 am
   * Overview of natural resources in the US
-    * Narrative overview (p 11-17)
+    * Narrative overview (p. 11-17)
     * Pie charts (interactive)
   * Governance
     * Who owns land and natural resources in the US?
     * Federal laws governing natural resource extraction
       * Corporate tax overview (includes exemptions)
-      * Tax expenditures
+      * Tax expenditures (pg. 27–33, Online Only doc)
     * State laws, regulations, and info
     * Tribal laws, regulations, and info
     * Legal contacts (Deputy Standards of Conduct Counselors)
-  * Resources Result in Revenues
+  * Resources Result in Revenues (p. 5–25, Online Only doc)
     * Coal
     * Oil & Gas
       * Onshore
@@ -79,7 +77,7 @@ See issue #728
     * [Offshore](https://www.data.boem.gov/homepg/data_center/leasing/leasing.asp and https://www.data.bsee.gov/homepg/data_center/other/WebStore/pimaster.asp?appid=11)
 
 ### Explore Data
-  * Landing page with summary charts, such as those seen on pg 53 of exec summary
+  * Landing page with summary charts (like p. 53, Exec Summary)
   * Federal revenue
     * Royalties
     * Rents
@@ -97,17 +95,17 @@ See issue #728
     * Wage and salaried
     * Self-employed
   * _Corporate income tax?_
-    * _Link to something? (p 63)_
+    * _Link to something? (p. 63)_
   * Disbursements
-    * Narrative overview (p 44-47)
+    * Narrative overview (p. 44-47)
     * Charts (interactive)
   * By company
-    * Narrative overview (p 40-44)
+    * Narrative overview (p. 40-44)
     * Charts (Unilateral disclosure will be interactive, company disclosure will be machine-readable download)
 
 ### Case Studies
-  * Intro with section on revenue sustainability
-  * County Narratives
+  * Intro with section on revenue sustainability (p. 78–84, Exec Summary)
+  * County narratives (individual docs)
     * North Slope Borough, Alaska
     * Greenlee County, Arizona
     * Pima County, Arizona
@@ -129,5 +127,4 @@ See issue #728
     * _Any other data we provide. Links to other gov source data._
 
 ### References
-  * Glossary
-  
+  * Glossary (p. 2-4, Online Only doc)
