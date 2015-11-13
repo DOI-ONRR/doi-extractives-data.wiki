@@ -39,9 +39,9 @@ Suggested new structure 11/10 pm, See issue #728
     * State laws, regulations, and info (pg. 34-43, Online Only doc; p. 55-64, Exec Summary)
     * Tribal laws, regulations, and info (pg. 65-67, Exec Summary)
     * Legal contacts (Deputy Standards of Conduct Counselors)
-  * The process
+  * The process (p. 5–25, Online Only doc)
     * Overview (p. 39-43, Exec Summary)
-    * Coal (p. 5–25, Online Only doc)
+    * Coal
     * Oil & gas
       * Onshore
       * Offshore
