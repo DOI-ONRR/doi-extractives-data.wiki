@@ -4,19 +4,19 @@ This proposed structure is based on the cards listed on [this story board](https
 
 ### About USEITI
   * What is EITI?
-    * History + [Principles](https://eiti.org/eiti/principles)
-    * What does EITI look like in the US?
+    * History and principles (p. 5-8, Exec Summary)
+    * What does EITI look like in the U.S.? (p. 9-11, Exec Summary)
   * Report
-    * What is the 2015 USEITI Report?
+    * What is the 2015 USEITI Report? (p. 11-14, Exec Summary)
     * 2015 Executive Summary (PDF)
-      * Reconciliation Appendix
+      * Reconciliation Appendix (p. 84-91, Exec Summary)
   * What’s Changing in 2015–2016
-    * MSG recommendations
+    * MSG recommendations (p. 13-14; 91-94, Exec Summary)
     * Data sets being added
     * Plans for the website, etc.
 
-### How It Works - Suggested new structure 11/10 pm
-See issue #728
+### How It Works
+Suggested new structure 11/10 pm, See issue #728
   * Natural Resources in the US
     * Ownership
       * Who owns land, ocean waters, and natural resources in the US?
@@ -51,7 +51,8 @@ See issue #728
     * Tribal laws, regulations, and info
   * [not sure where this goes] Legal contacts (Deputy Standards of Conduct Counselors)
   
-### How It Works - 11/10 am
+### How It Works
+11/10 am
   * Overview of natural resources in the US
     * Narrative overview (p. 11-17)
     * Pie charts (interactive)
