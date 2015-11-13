@@ -10,72 +10,46 @@ This proposed structure is based on the cards listed on [this story board](https
     * What is the 2015 USEITI Report? (p. 11-14, Exec Summary)
     * 2015 Executive Summary (PDF)
       * Reconciliation Appendix (p. 84-91, Exec Summary)
-  * What’s Changing in 2015–2016
+  * What’s changing in 2015–2016
     * MSG recommendations (p. 13-14; 91-94, Exec Summary)
     * Data sets being added
     * Plans for the website, etc.
 
 ### How It Works
 Suggested new structure 11/10 pm, See issue #728
-  * Natural Resources in the U.S. (p. 14-21, Exec Summary)
-    * Ownership
-      * Who owns land, ocean waters, and natural resources in the US?
+  * Natural resources in the U.S. (p. 14-21, Exec Summary)
+    * Ownership (p. 22-24, Exec Summary)
+      * Who owns land, ocean waters, and natural resources in the U.S.?
       * [image: from intro, % production on federal vs non-federal lands]
+      * Lease resources (p. 44-45, Exec Summary)
     * Production
-      * Overview of natural resources in the US (p. 11-17)
-      * [image: from intro, US rank in world in extractives]
+      * Overview of natural resources in the U.S.
+      * [image: from intro, U.S. rank in world in extractives]
     * Revenues
-      * What revenues do companies pay for extracting natural resources?
+      * What revenues do companies pay for extracting natural resources? (p. 46-48, Exec Summary)
         * Federal revenue [chart: federal revenue streams]
-        * Revenue policy provisions
-        * Corporate income taxes
-        * Tax expenditures
-      * [image: interactive revenue pie charts]
-  * The Process
-    * Overview
-      * Links to lease resources
-        * [Onshore](http://www.blm.gov/lr2000/)
-        * [Offshore](https://www.data.boem.gov/homepg/data_center/leasing/leasing.asp and https://www.data.bsee.gov/homepg/data_center/other/WebStore/pimaster.asp?appid=11)
-    * Coal
-    * Oil & Gas
+        * Revenue policy provisions (p. 49-50, Exec Summary)
+      * Where does federal revenue go? (p. 51-55, Exec Summary)
+      * Taxes
+        * Corporate income taxes (includes exemptions)
+        * Tax expenditures (pg. 27–33, Online Only doc)
+  * Laws and regulations (Governance)
+    * Federal laws and reforms (p. 24-35, Exec Summary)
+    * Federal agencies (p. 36-38, Exec Summary)
+    * State laws, regulations, and info (pg. 34-43, Online Only doc; p. 55-64, Exec Summary)
+    * Tribal laws, regulations, and info (pg. 65-67, Exec Summary)
+    * Legal contacts (Deputy Standards of Conduct Counselors)
+  * The process
+    * Overview (p. 39-43, Exec Summary)
+    * Coal (p. 5–25, Online Only doc)
+    * Oil & gas
       * Onshore
       * Offshore
-    * Hardrock Minerals
+    * Hardrock minerals
     * Renewables
       * Onshore
       * Offshore
     * [image: extraction phases overview?]
-  * Laws and Regulations (governance?)
-    * Federal laws governing natural resource extraction
-    * State laws, regulations, and info
-    * Tribal laws, regulations, and info
-  * [not sure where this goes] Legal contacts (Deputy Standards of Conduct Counselors)
-  
-### How It Works
-11/10 am
-  * Overview of natural resources in the US
-    * Narrative overview (p. 11-17)
-    * Pie charts (interactive)
-  * Governance
-    * Who owns land and natural resources in the US?
-    * Federal laws governing natural resource extraction
-      * Corporate tax overview (includes exemptions)
-      * Tax expenditures (pg. 27–33, Online Only doc)
-    * State laws, regulations, and info (pg. 34-43, Online Only doc)
-    * Tribal laws, regulations, and info
-    * Legal contacts (Deputy Standards of Conduct Counselors)
-  * Resources Result in Revenues (p. 5–25, Online Only doc)
-    * Coal
-    * Oil & Gas
-      * Onshore
-      * Offshore
-    * Hardrock Minerals
-    * Renewables
-      * Onshore
-      * Offshore
-  * Links to lease resources
-    * [Onshore](http://www.blm.gov/lr2000/)
-    * [Offshore](https://www.data.boem.gov/homepg/data_center/leasing/leasing.asp and https://www.data.bsee.gov/homepg/data_center/other/WebStore/pimaster.asp?appid=11)
 
 ### Explore Data
   * Landing page with summary charts (like p. 53, Exec Summary)
@@ -83,20 +57,19 @@ Suggested new structure 11/10 pm, See issue #728
     * Royalties
     * Rents
     * Bonus
-  * Production
+  * Production (p. 68-69, Exec Summary)
     * All lands and waters
     * Federal lands and waters
-  * Exports
+  * Exports (p. 77-78, Exec Summary)
     * Percentage of total
     * Absolute value
-  * Gross Domestic Product
+  * Gross Domestic Product (p. 67-68, Exec Summary)
     * Percentage of total
     * Absolute value
-  * Jobs
+  * Jobs (p. 73-75, Exec Summary)
     * Wage and salaried
     * Self-employed
-  * _Corporate income tax?_
-    * _Link to something? (p. 63)_
+  * Corporate income tax (p. 70-73, Exec Summary)
   * Disbursements
     * Narrative overview (p. 44-47)
     * Charts (interactive)
