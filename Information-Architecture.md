@@ -60,7 +60,7 @@ See issue #728
     * Federal laws governing natural resource extraction
       * Corporate tax overview (includes exemptions)
       * Tax expenditures (pg. 27–33, Online Only doc)
-    * State laws, regulations, and info
+    * State laws, regulations, and info (pg. 34-43, Online Only doc)
     * Tribal laws, regulations, and info
     * Legal contacts (Deputy Standards of Conduct Counselors)
   * Resources Result in Revenues (p. 5–25, Online Only doc)
