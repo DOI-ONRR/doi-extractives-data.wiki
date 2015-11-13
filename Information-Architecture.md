@@ -17,7 +17,7 @@ This proposed structure is based on the cards listed on [this story board](https
 
 ### How It Works
 Suggested new structure 11/10 pm, See issue #728
-  * Natural Resources in the US
+  * Natural Resources in the U.S. (p. 14-21, Exec Summary)
     * Ownership
       * Who owns land, ocean waters, and natural resources in the US?
       * [image: from intro, % production on federal vs non-federal lands]
@@ -31,7 +31,7 @@ Suggested new structure 11/10 pm, See issue #728
         * Corporate income taxes
         * Tax expenditures
       * [image: interactive revenue pie charts]
-  * Extraction Process
+  * The Process
     * Overview
       * Links to lease resources
         * [Onshore](http://www.blm.gov/lr2000/)
