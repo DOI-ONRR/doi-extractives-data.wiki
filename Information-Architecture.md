@@ -10,7 +10,7 @@ This proposed structure is based on the cards listed on [this story board](https
     * What is the 2015 USEITI Report? (p. 11-14, Exec Summary)
     * 2015 Executive Summary (PDF)
       * Reconciliation Appendix (p. 84-91, Exec Summary)
-  * What’s changing in 2015–2016
+  * What’s new
     * MSG recommendations (p. 13-14; 91-94, Exec Summary)
     * Data sets being added
     * Plans for the website, etc.
