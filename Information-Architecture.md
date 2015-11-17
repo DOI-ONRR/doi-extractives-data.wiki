@@ -15,8 +15,7 @@ This proposed structure is based on the cards listed on [this story board](https
     * Data sets being added
     * Plans for the website, etc.
 
-### How It Works
-Suggested new structure 11/10 pm, See issue #728
+### How It Works [how-it-works/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/)
   * Natural resources in the U.S. (p. 14-21, Exec Summary)
     * Ownership (p. 22-24, Exec Summary)
       * Who owns land, ocean waters, and natural resources in the U.S.?
