@@ -76,7 +76,7 @@ This proposed structure is based on the cards listed on [this story board](https
     * Charts (Unilateral disclosure will be interactive, company disclosure will be machine-readable download)
 
 ### Case Studies [case-studies/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/case-studies/)
-  * Intro with section on revenue sustainability (p. 78–84, Exec Summary)
+  * Intro with section on revenue sustainability (p. 78–84, Exec Summary) [case-studies/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/case-studies/)
   * County narratives (individual docs)
     * North Slope Borough, Alaska
     * Greenlee County, Arizona [/case-studies/greenlee/](https://federalist.18f.gov/preview/18F/doi-extractives-data/how-it-works-landing/case-studies/greenlee/)
