@@ -49,7 +49,7 @@ This proposed structure is based on the cards listed on [this story board](https
       * Offshore
     * [image: extraction phases overview?]
 
-### Explore Data
+### Explore Data [explore/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/)
   * Landing page with summary charts (like p. 53, Exec Summary)
   * Federal revenue
     * Royalties
@@ -75,21 +75,21 @@ This proposed structure is based on the cards listed on [this story board](https
     * Narrative overview (p. 40-44)
     * Charts (Unilateral disclosure will be interactive, company disclosure will be machine-readable download)
 
-### Case Studies
+### Case Studies [case-studies/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/case-studies/)
   * Intro with section on revenue sustainability (p. 78–84, Exec Summary)
   * County narratives (individual docs)
     * North Slope Borough, Alaska
-    * Greenlee County, Arizona
-    * Pima County, Arizona
-    * Kern County, California
-    * DeSoto Parish, Louisiana
-    * Marquette County, Michigan
-    * St. Louis County, Minnesota
-    * Elko and Eureka Counties, Nevada
-    * Humboldt and Lander Counties, Nevada
-    * Tarrant and Johnson Counties, Texas
-    * Campbell County, Wyoming
-    * Boone, Logan, and Mingo Counties, West Virginia
+    * Greenlee County, Arizona [/case-studies/greenlee/](https://federalist.18f.gov/preview/18F/doi-extractives-data/how-it-works-landing/case-studies/greenlee/)
+    * Pima County, Arizona [/case-studies/pima/](https://federalist.18f.gov/preview/18F/doi-extractives-data/how-it-works-landing/case-studies/pima/)
+    * Kern County, California [/case-studies/kern/](https://federalist.18f.gov/preview/18F/doi-extractives-data/how-it-works-landing/case-studies/kern/)
+    * DeSoto Parish, Louisiana [/case-studies/desoto/](https://federalist.18f.gov/preview/18F/doi-extractives-data/how-it-works-landing/case-studies/desoto/)
+    * Marquette County, Michigan [/case-studies/marquette/](https://federalist.18f.gov/preview/18F/doi-extractives-data/how-it-works-landing/case-studies/marquette/)
+    * St. Louis County, Minnesota [/case-studies/st-louis/](https://federalist.18f.gov/preview/18F/doi-extractives-data/how-it-works-landing/case-studies/st-louis/)
+    * Elko and Eureka Counties, Nevada [/case-studies/elko-and-eureka/](https://federalist.18f.gov/preview/18F/doi-extractives-data/how-it-works-landing/case-studies/elko-and-eureka/)
+    * Humboldt and Lander Counties, Nevada [/case-studies/humboldt-and-lander/](https://federalist.18f.gov/preview/18F/doi-extractives-data/how-it-works-landing/case-studies/humboldt-and-lander/)
+    * Tarrant and Johnson Counties, Texas [/case-studies/greenlee/](https://federalist.18f.gov/preview/18F/doi-extractives-data/how-it-works-landing/case-studies/greenlee/)
+    * Campbell County, Wyoming [/case-studies/campbell/](https://federalist.18f.gov/preview/18F/doi-extractives-data/how-it-works-landing/case-studies/campbell/)
+    * Boone, Logan, and Mingo Counties, West Virginia [/case-studies/boone-logan-and-mingo/](https://federalist.18f.gov/preview/18F/doi-extractives-data/how-it-works-landing/case-studies/boone-logan-and-mingo/)
 
 ### Downloads
   * Download Data + Documentation
