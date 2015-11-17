@@ -2,7 +2,7 @@ This proposed structure is based on the cards listed on [this story board](https
 
 ### Home
 
-### About USEITI
+### About USEITI [about/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/about/)
   * What is EITI?
     * History and principles (p. 5-8, Exec Summary)
     * What does EITI look like in the U.S.? (p. 9-11, Exec Summary)
@@ -93,7 +93,7 @@ This proposed structure is based on the cards listed on [this story board](https
     * Boone, Logan, and Mingo Counties, West Virginia [/case-studies/boone-logan-and-mingo/](https://federalist.18f.gov/preview/18F/doi-extractives-data/how-it-works-landing/case-studies/boone-logan-and-mingo/)
 
 ### Downloads
-  * Download Data + Documentation
+  * Download Data + Documentation [data/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/data/)
     * Resources
     * Companies
     * Disbursements
