@@ -51,10 +51,10 @@ This proposed structure is based on the cards listed on [this story board](https
 
 ### Explore Data [explore/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/)
   * Landing page with summary charts (like p. 53, Exec Summary) [explore/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/)
-  * Production (p. 68-69, Exec Summary)
-    * All lands and waters
-    * Federal lands and waters
-  * Revenue
+  * Production (p. 68-69, Exec Summary) _(section heading, no url)_
+    * All lands and waters [explore/all-lands-production/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/all-lands-production/)
+    * Federal lands and waters [explore/federal-production/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/federal-production/)
+  * Revenue _(section heading, no url)_
     * Federal revenue by location [explore/federal-revenue-by-location/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/federal-revenue-by-location/)
     * Federal revenue by company [explore/federal-revenue-by-company/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/federal-revenue-by-company/)
       * Narrative overview (p. 40-44)
@@ -65,7 +65,7 @@ This proposed structure is based on the cards listed on [this story board](https
     * Disbursements [explore/disbursements/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/disbursements/)
       * Narrative overview (p. 44-47)
       * Charts (interactive)
-  * Economic Impact
+  * Economic Impact _(section heading, no url)_
     * Exports (p. 77-78, Exec Summary) [explore/exports/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/exports/)
       * Percentage of total
       * Absolute value
