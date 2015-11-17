@@ -32,7 +32,7 @@ This proposed structure is based on the cards listed on [this story board](https
       * Taxes
         * Corporate income taxes (includes exemptions)
         * Tax expenditures (pg. 27–33, Online Only doc)
-  * **The process** (p. 5–25, Online Only doc)
+  * **The process** (p. 5–25, Online Only doc) _(section heading, no url)_
     * Overview (p. 39-43, Exec Summary) [how-it-works/process-overview/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/process-overview/)
     * Coal [how-it-works/coal/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/coal/)
     * Oil & gas [how-it-works/offshore-oil-gas/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/offshore-oil-gas/)
@@ -43,7 +43,7 @@ This proposed structure is based on the cards listed on [this story board](https
       * Onshore [how-it-works/onshore-renewables/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/onshore-renewables/)
       * Offshore [how-it-works/offshore-renewables/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/offshore-renewables/)
     * [image: extraction phases overview?]
-  * **Laws and regulations** (Governance)
+  * **Laws and regulations** (Governance) _(section heading, no url)_
     * Federal laws and reforms (p. 24-35, Exec Summary) [how-it-works/federal-laws-and-reforms/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/federal-laws-and-reforms/)
     * Federal agencies (p. 36-38, Exec Summary) [how-it-works/federal-agencies/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/federal-agencies/)
     * State laws, regulations, and info (pg. 34-43, Online Only doc; p. 55-64, Exec Summary) [how-it-works/state-laws-and-regulations/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/state-laws-and-regulations/)
