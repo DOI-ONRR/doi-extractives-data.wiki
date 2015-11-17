@@ -16,15 +16,15 @@ This proposed structure is based on the cards listed on [this story board](https
     * Plans for the website, etc.
 
 ### How It Works [how-it-works/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/)
-  * Natural resources in the U.S. (p. 14-21, Exec Summary)
-    * Ownership (p. 22-24, Exec Summary)
+  * **Natural resources in the U.S.** (p. 14-21, Exec Summary) _(section heading, no url)_
+    * Ownership (p. 22-24, Exec Summary) [how-it-works/ownership/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/ownership/)
       * Who owns land, ocean waters, and natural resources in the U.S.?
       * [image: from intro, % production on federal vs non-federal lands]
       * Lease resources (p. 44-45, Exec Summary)
-    * Production
+    * Production [how-it-works/production/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/production/)
       * Overview of natural resources in the U.S.
       * [image: from intro, U.S. rank in world in extractives]
-    * Revenues
+    * Revenues [how-it-works/revenues/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/revenues/)
       * What revenues do companies pay for extracting natural resources? (p. 46-48, Exec Summary)
         * Federal revenue [chart: federal revenue streams]
         * Revenue policy provisions (p. 49-50, Exec Summary)
@@ -32,29 +32,29 @@ This proposed structure is based on the cards listed on [this story board](https
       * Taxes
         * Corporate income taxes (includes exemptions)
         * Tax expenditures (pg. 27–33, Online Only doc)
-  * Laws and regulations (Governance)
-    * Federal laws and reforms (p. 24-35, Exec Summary)
-    * Federal agencies (p. 36-38, Exec Summary)
-    * State laws, regulations, and info (pg. 34-43, Online Only doc; p. 55-64, Exec Summary)
-    * Tribal laws, regulations, and info (pg. 65-67, Exec Summary)
-  * The process (p. 5–25, Online Only doc)
-    * Overview (p. 39-43, Exec Summary)
-    * Coal
-    * Oil & gas
-      * Onshore
-      * Offshore
-    * Hardrock minerals
-    * Renewables
-      * Onshore
-      * Offshore
+  * **The process** (p. 5–25, Online Only doc)
+    * Overview (p. 39-43, Exec Summary) [how-it-works/process-overview/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/process-overview/)
+    * Coal [how-it-works/coal/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/coal/)
+    * Oil & gas [how-it-works/offshore-oil-gas/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/offshore-oil-gas/)
+      * Onshore [how-it-works/onshore-oil-gas/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/onshore-oil-gas/)
+      * Offshore [how-it-works/offshore-oil-gas/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/offshore-oil-gas/)
+    * Hardrock minerals [how-it-works/minerals/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/minerals/)
+    * Renewables [how-it-works/onshore-renewables/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/onshore-renewables/)
+      * Onshore [how-it-works/onshore-renewables/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/onshore-renewables/)
+      * Offshore [how-it-works/offshore-renewables/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/offshore-renewables/)
     * [image: extraction phases overview?]
+  * **Laws and regulations** (Governance)
+    * Federal laws and reforms (p. 24-35, Exec Summary) [how-it-works/federal-laws-and-reforms/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/federal-laws-and-reforms/)
+    * Federal agencies (p. 36-38, Exec Summary) [how-it-works/federal-agencies/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/federal-agencies/)
+    * State laws, regulations, and info (pg. 34-43, Online Only doc; p. 55-64, Exec Summary) [how-it-works/state-laws-and-regulations/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/state-laws-and-regulations/)
+    * Tribal laws, regulations, and info (pg. 65-67, Exec Summary) [how-it-works/tribal-laws-and-regulations/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/tribal-laws-and-regulations/)
 
 ### Explore Data [explore/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/)
   * Landing page with summary charts (like p. 53, Exec Summary) [explore/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/)
-  * Production (p. 68-69, Exec Summary) _(section heading, no url)_
+  * **Production** (p. 68-69, Exec Summary) _(section heading, no url)_
     * All lands and waters [explore/all-lands-production/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/all-lands-production/)
     * Federal lands and waters [explore/federal-production/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/federal-production/)
-  * Revenue _(section heading, no url)_
+  * **Revenue** _(section heading, no url)_
     * Federal revenue by location [explore/federal-revenue-by-location/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/federal-revenue-by-location/)
     * Federal revenue by company [explore/federal-revenue-by-company/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/federal-revenue-by-company/)
       * Narrative overview (p. 40-44)
@@ -65,7 +65,7 @@ This proposed structure is based on the cards listed on [this story board](https
     * Disbursements [explore/disbursements/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/disbursements/)
       * Narrative overview (p. 44-47)
       * Charts (interactive)
-  * Economic Impact _(section heading, no url)_
+  * **Economic Impact** _(section heading, no url)_
     * Exports (p. 77-78, Exec Summary) [explore/exports/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/exports/)
       * Percentage of total
       * Absolute value
