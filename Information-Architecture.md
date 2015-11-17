@@ -50,30 +50,31 @@ This proposed structure is based on the cards listed on [this story board](https
     * [image: extraction phases overview?]
 
 ### Explore Data [explore/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/)
-  * Landing page with summary charts (like p. 53, Exec Summary)
-  * Federal revenue
-    * Royalties
-    * Rents
-    * Bonus
+  * Landing page with summary charts (like p. 53, Exec Summary) [explore/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/)
   * Production (p. 68-69, Exec Summary)
     * All lands and waters
     * Federal lands and waters
-  * Exports (p. 77-78, Exec Summary)
-    * Percentage of total
-    * Absolute value
-  * Gross Domestic Product (p. 67-68, Exec Summary)
-    * Percentage of total
-    * Absolute value
-  * Jobs (p. 73-75, Exec Summary)
-    * Wage and salaried
-    * Self-employed
-  * Corporate income tax (p. 70-73, Exec Summary)
-  * Disbursements
-    * Narrative overview (p. 44-47)
-    * Charts (interactive)
-  * By company
-    * Narrative overview (p. 40-44)
-    * Charts (Unilateral disclosure will be interactive, company disclosure will be machine-readable download)
+  * Revenue
+    * Federal revenue by location [explore/federal-revenue-by-location/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/federal-revenue-by-location/)
+    * Federal revenue by company [explore/federal-revenue-by-company/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/federal-revenue-by-company/)
+      * Narrative overview (p. 40-44)
+      * Charts (Unilateral disclosure will be interactive, company disclosure will be machine-readable download)
+    * Company-reported federal revenue [explore/company-reported-federal-revenue/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/company-reported-federal-revenue/)
+      * _This is a placeholder for a future interaction. Right now, it will have intro text and a link to download the data as excel._
+    * Corporate income tax (p. 70-73, Exec Summary) 
+    * Disbursements [explore/disbursements/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/disbursements/)
+      * Narrative overview (p. 44-47)
+      * Charts (interactive)
+  * Economic Impact
+    * Exports (p. 77-78, Exec Summary) [explore/exports/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/exports/)
+      * Percentage of total
+      * Absolute value
+    * Gross Domestic Product (p. 67-68, Exec Summary) [explore/gdp/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/gdp/)
+      * Percentage of total
+      * Absolute value
+    * Jobs (p. 73-75, Exec Summary) [explore/jobs/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/jobs/)
+      * Wage and salaried
+      * Self-employed
 
 ### Case Studies [case-studies/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/case-studies/)
   * Intro with section on revenue sustainability (p. 78–84, Exec Summary) [case-studies/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/case-studies/)
