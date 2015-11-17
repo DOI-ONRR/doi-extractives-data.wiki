@@ -61,7 +61,7 @@ This proposed structure is based on the cards listed on [this story board](https
       * Charts (Unilateral disclosure will be interactive, company disclosure will be machine-readable download)
     * Company-reported federal revenue [explore/company-reported-federal-revenue/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/company-reported-federal-revenue/)
       * _This is a placeholder for a future interaction. Right now, it will have intro text and a link to download the data as excel._
-    * Corporate income tax (p. 70-73, Exec Summary) 
+    * Corporate income tax (p. 70-73, Exec Summary) [explore/corporate-income-tax/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/corporate-income-tax/)
     * Disbursements [explore/disbursements/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/disbursements/)
       * Narrative overview (p. 44-47)
       * Charts (interactive)
