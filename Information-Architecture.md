@@ -36,12 +36,12 @@ This proposed structure is based on the cards listed on [this story board](https
     * Overview (p. 39-43, Exec Summary) [how-it-works/process-overview/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/process-overview/)
     * Coal [how-it-works/coal/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/coal/)
     * Oil & gas [how-it-works/offshore-oil-gas/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/offshore-oil-gas/)
-      * Onshore [how-it-works/onshore-oil-gas/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/onshore-oil-gas/)
       * Offshore [how-it-works/offshore-oil-gas/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/offshore-oil-gas/)
+      * Onshore [how-it-works/onshore-oil-gas/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/onshore-oil-gas/)
     * Hardrock minerals [how-it-works/minerals/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/minerals/)
-    * Renewables [how-it-works/onshore-renewables/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/onshore-renewables/)
-      * Onshore [how-it-works/onshore-renewables/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/onshore-renewables/)
+    * Renewables [how-it-works/offshore-renewables/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/offshore-renewables/)
       * Offshore [how-it-works/offshore-renewables/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/offshore-renewables/)
+      * Onshore [how-it-works/onshore-renewables/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/onshore-renewables/)
     * [image: extraction phases overview?]
   * **Laws and regulations** (Governance) _(section heading, no url)_
     * Federal laws and reforms (p. 24-35, Exec Summary) [how-it-works/federal-laws-and-reforms/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/federal-laws-and-reforms/)
