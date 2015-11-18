@@ -5,6 +5,7 @@ This proposed structure is based on the cards listed on [this story board](https
 ### About USEITI
   * What is EITI? [about/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/about/)
     * History and principles (p. 5-8, Exec Summary)
+    * Federal agencies (p. 36-38, Exec Summary)
   * **Report** [about/report/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/about/report/)
     * What is the 2015 USEITI Report? (p. 11-14, Exec Summary)
     * 2015 Executive Summary (PDF)
