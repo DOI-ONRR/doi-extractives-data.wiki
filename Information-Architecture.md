@@ -3,14 +3,14 @@ This proposed structure is based on the cards listed on [this story board](https
 ### Home
 
 ### About USEITI [about/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/about/)
-  * What is EITI?
+  * What is EITI? [about/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/about/)
     * History and principles (p. 5-8, Exec Summary)
     * What does EITI look like in the U.S.? (p. 9-11, Exec Summary)
-  * Report
+  * Report [about/report/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/about/report/)
     * What is the 2015 USEITI Report? (p. 11-14, Exec Summary)
     * 2015 Executive Summary (PDF)
       * Reconciliation Appendix (p. 11-13, 84-91, Exec Summary)
-  * What’s new
+  * What’s new [about/whats_new](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/about/whats_new)
     * MSG recommendations (p. 13-14; 91-94, Exec Summary)
     * Data sets being added
     * Plans for the website, etc.
