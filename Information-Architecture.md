@@ -10,7 +10,7 @@ This proposed structure is based on the cards listed on [this story board](https
     * What is the 2015 USEITI Report? (p. 11-14, Exec Summary)
     * 2015 Executive Summary (PDF)
       * Reconciliation Appendix (p. 11-13, 84-91, Exec Summary)
-  * **What’s new** [about/whats-new](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/about/whats-new)
+  * **What’s new** [about/whats-new/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/about/whats-new/)
     * MSG recommendations (p. 13-14; 91-94, Exec Summary)
     * Data sets being added
     * Plans for the website, etc.
