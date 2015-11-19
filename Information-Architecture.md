@@ -19,10 +19,10 @@ This proposed structure is based on the cards listed on [this story board](https
     * Ownership (p. 22-24, Exec Summary) [how-it-works/ownership/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/ownership/)
       * Who owns land, ocean waters, and natural resources in the U.S.?
       * [image: from intro, % production on federal vs non-federal lands]
-      * Lease resources (p. 44-45, Exec Summary)
     * Production [how-it-works/production/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/production/)
       * Overview of natural resources in the U.S.
       * [image: from intro, U.S. rank in world in extractives]
+      * Lease resources (p. 44-45, Exec Summary)
     * Revenues [how-it-works/revenues/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/revenues/)
       * What revenues do companies pay for extracting natural resources? (p. 46-48, Exec Summary)
         * Federal revenue [chart: federal revenue streams]
