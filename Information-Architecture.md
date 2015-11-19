@@ -65,7 +65,7 @@ This proposed structure is based on the cards listed on [this story board](https
     * Disbursements [explore/disbursements/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/disbursements/)
       * Narrative overview (p. 44-47)
       * Charts (interactive)
-  * **Economic Impact** _(section heading, no url)_
+  * **Economic impact** _(section heading, no url)_
     * Exports (p. 77-78, Exec Summary) [explore/exports/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/exports/)
       * Percentage of total
       * Absolute value
