@@ -9,10 +9,10 @@ This proposed structure is based on the cards listed on [this story board](https
   * **Report** [about/report/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/about/report/)
     * What is the 2015 USEITI Report? (p. 11-14, Exec Summary)
     * 2015 Executive Summary (PDF)
-      * Reconciliation Appendix (p. 11-13, 84-91, Exec Summary)
   * **What’s new** [about/whats-new/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/about/whats-new/)
     * Data sets being added
     * Plans for the website, etc.
+    * Mention that reconciliation info/data is coming (p. 11-13, 84-91, Exec Summary)
 
 ### How It Works [how-it-works/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/)
   * **Natural resources in the U.S.** (p. (p. 9-11; 14-21, Exec Summary) _(section heading, no url)_
