@@ -43,10 +43,12 @@ This proposed structure is based on the cards listed on [this story board](https
       * Onshore [how-it-works/onshore-renewables/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/onshore-renewables/)
     * [image: extraction phases overview?]
   * **Laws and regulations** (Governance) _(section heading, no url)_
-    * Federal laws and reforms (p. 24-35, Exec Summary) [how-it-works/federal-laws-and-reforms/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/federal-laws-and-reforms/)
-    * Federal agencies (p. 36-38, Exec Summary) [how-it-works/federal-agencies/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/federal-agencies/)
-    * State laws, regulations, and info (pg. 34-43, Online Only doc; p. 55-64, Exec Summary) [how-it-works/state-laws-and-regulations/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/state-laws-and-regulations/)
-    * Tribal laws, regulations, and info (pg. 65-67, Exec Summary) [how-it-works/tribal-laws-and-regulations/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/tribal-laws-and-regulations/)
+    * Federal laws and regulations (p. 24-32, Exec Summary) [how-it-works/federal-laws-and-regulations/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/federal-laws-and-regulations/)
+      * Federal reforms (p. 32-35, Exec Summary) [how-it-works/federal-reforms/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/federal-reforms/)
+      * Federal agencies (p. 36-38, Exec Summary) [how-it-works/federal-agencies/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/federal-agencies/)
+    * State laws, regulations, and info (p. 55-64, Exec Summary) [how-it-works/state-laws-and-regulations/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/state-laws-and-regulations/)
+      * State legal and fiscal information (p. 34-43, Online Only doc) [how-it-works/state-legal-and-fiscal-info/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/state-legal-and-fiscal-info/)
+    * Tribal laws, regulations, and info (p. 65-67, Exec Summary) [how-it-works/tribal-laws-and-regulations/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/tribal-laws-and-regulations/)
 
 ### Explore Data [explore/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/)
   * Landing page with summary charts (like p. 53, Exec Summary) [explore/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/explore/)
