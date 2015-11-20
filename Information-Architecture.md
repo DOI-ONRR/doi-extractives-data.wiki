@@ -22,7 +22,6 @@ This proposed structure is based on the cards listed on [this story board](https
     * Production [how-it-works/production/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/production/)
       * Overview of natural resources in the U.S.
       * [image: from intro, U.S. rank in world in extractives]
-      * Lease resources (p. 44-45, Exec Summary)
     * Revenues [how-it-works/revenues/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/revenues/)
       * What revenues do companies pay for extracting natural resources? (p. 46-48, Exec Summary)
         * Federal revenue [chart: federal revenue streams]
@@ -33,6 +32,7 @@ This proposed structure is based on the cards listed on [this story board](https
         * Tax expenditures (pg. 27–33, Online Only doc)
   * **The process** (p. 5–25, Online Only doc) _(section heading, no url)_
     * Overview (p. 39-43, Exec Summary) [how-it-works/process-overview/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/process-overview/)
+      * Lease resources (p. 44-45, Exec Summary)
     * Coal [how-it-works/coal/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/coal/)
     * Oil & gas [how-it-works/offshore-oil-gas/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/offshore-oil-gas/)
       * Offshore [how-it-works/offshore-oil-gas/](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/how-it-works/offshore-oil-gas/)
