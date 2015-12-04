@@ -52,8 +52,12 @@ This is where we're organizing information about the data. When we're done, ther
 ## <a name="all-production"></a> Production on All Lands and Waters
 1. This is historical production data by state (and county for coal) and offshore area for coal, oil, gas and renewables. We have data for calendar years 2004 through 2013. This data is different than the previous category in that it doesn't matter who owns the land/water/resources. This data includes the previous category, Production on Federal Lands and Waters.
 1. It comes from the Energy Information Agency, or [EIA].
-1. **TODO** A list of source columns;
-1. **TODO** Any geographical hierarchy contained in the data;
+1. Source File include the following columns
+  * Year (2004-2013)
+  * Region (onshore only
+  * Commodity
+  * Volume (in product-specific units)
+  * Product (typically with units in parentheses, e.g. Fuel Gas (mcf) or Oil (bbl))
 1. Gotchas:
   * Production volumes can't be summed up across products because they're each measured in different units and have different uses.
   * Renewables breaks down by natural resource type, but we don't have clear guidance from the MSG level of detail to show here
