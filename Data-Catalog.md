@@ -58,9 +58,18 @@ This is where we're organizing information about the data. When we're done, ther
   * Commodity
   * Volume (in product-specific units)
   * Product (typically with units in parentheses, e.g. Fuel Gas (mcf) or Oil (bbl))
+1. Original data tables from EIA are:
+  * [Crude oil](http://www.eia.gov/dnav/pet/pet_crd_crpdn_adc_mbbl_a.htm)
+  * [Natural gas](http://www.eia.gov/dnav/ng/ng_prod_sum_a_epg0_fgw_mmcf_a.htm)
+  * Coal (coming soon)
+  * [Renewables](http://www.eia.gov/electricity/data/browser/#/topic/0?agg=2,0,1&fuel=06fo&geo=g0fvvvvvvvvvo&sec=g&freq=A&start=2001&end=2014&ctype=linechart&ltype=pin&rtype=s&pin=&rse=0&maptype=0)
 1. Gotchas:
   * Production volumes can't be summed up across products because they're each measured in different units and have different uses.
   * Renewables breaks down by natural resource type, but we don't have clear guidance from the MSG level of detail to show here
+    * “All Other Renewables” and “Biomass (total)” are major categories
+    * “All Other Renewables” includes Wind, Solar, Geothermal, and Biomass (total)
+    * “Biomass (total)” includes Wood and wood-derived fuels and other biomass
+    * The total production for a given state is the sum of “Conventional Hydroelectric” and “All Other Renewables”
 
 ## <a name="exports"></a> Exports
 1. Exports data describes the amount of money earned in each state, expressed in terms of US dollars and each state's share of economic exports. 
