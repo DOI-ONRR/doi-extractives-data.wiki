@@ -5,7 +5,8 @@
 
 ### Development
 * [Preview URLs](Preview-urls)
-* [Data](Data-Catalog) and [types](Data-Types)
+* [Data Overview](Data-Types)
+* [Data Catalog](Data-Catalog)
   * [All-lands production](Data-Catalog#all-production)
   * [Federal production](Data-Catalog#federal-production)
   * [Federal revenue by location](Data-Catalog#federal-revenue)
