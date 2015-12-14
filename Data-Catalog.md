@@ -101,11 +101,12 @@ This is where we're organizing information about the data. When we're done, ther
   * [Renewables](http://www.eia.gov/electricity/data/browser/#/topic/0?agg=2,0,1&fuel=06fo&geo=g0fvvvvvvvvvo&sec=g&freq=A&start=2001&end=2014&ctype=linechart&ltype=pin&rtype=s&pin=&rse=0&maptype=0)
 1. Gotchas:
   * Production volumes can't be summed up across products because they're each measured in different units and have different uses.
-  * Renewables breaks down by natural resource type, but we don't have clear guidance from the MSG level of detail to show here
+  * Renewables breaks down by natural resource type, but we don't have clear guidance from the MSG level of detail to show here. We have:
     * “All Other Renewables” and “Biomass (total)” are major categories
     * “All Other Renewables” includes Wind, Solar, Geothermal, and Biomass (total)
     * “Biomass (total)” includes Wood and wood-derived fuels and other biomass
     * The total production for a given state is the sum of “Conventional Hydroelectric” and “All Other Renewables”
+  * For coal, each year there are entries that have a `Mine State` value of `Refuse Recovery`. We think refuse recovery is going back to old mines and successfully producing additional coal. For the Decemeber 2015 release, we are leaving these fields/data out because this data does not have a state associated with it.
 
 ## <a name="exports"></a> Exports
 1. Exports data describes the amount of money earned in each state, expressed in terms of US dollars and each state's share of economic exports. 
