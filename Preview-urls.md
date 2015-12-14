@@ -4,8 +4,8 @@ These are our three process environments, in the order you should work on and ge
 Environment | Branch | URL
 :--- | :--- | :---
 dev | [dev](https://github.com/18F/doi-extractives-data/tree/dev/) | [Federalist preview](https://federalist.18f.gov/preview/18F/doi-extractives-data/dev/)
-staging | [staging](https://github.com/18F/doi-extractives-data/tree/staging/) | [Federalist S3](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/)
-production | [master](https://github.com/18F/doi-extractives-data/tree/master/) | [No Federalist link yet]
+staging | [staging](https://github.com/18F/doi-extractives-data/tree/staging/) | [Federalist preview](https://federalist.18f.gov/preview/18F/doi-extractives-data/staging/)
+production | [master](https://github.com/18F/doi-extractives-data/tree/master/) | [Federalist S3](http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/18F/doi-extractives-data/)
 
 
 ## Other Branches
