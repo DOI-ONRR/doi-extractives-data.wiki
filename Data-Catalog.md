@@ -134,7 +134,7 @@ This is where we're organizing information about the data. When we're done, ther
   * To get nonrenewable subindustries, use 21 for Mining as the overarching category. Within Mining, these codes are mutually exclusive and address relevant subindustries: Oil and Gas 211, Coal 2121, Iron 21221, Gold 212221, Copper and Nickel 212234. To get a nonenergy mineral total, add Metal Ore Mining 2122 and Nonmetallic Mineral Mining and Quarrying 2123. 
   * In the county level extractive industry wide number, need to decide whether to include renewables, which won't be included in self-employment and some other data sources. Given that renewables are only a few thousand people nationally, may not be worth it to try and figure it out at the county level.
 
-## <a name="self-employment"></a> Self-Employment
+## <a name="self-employment"></a>Self-Employment
 1. This data describes the number of people (full-time and part-time) that are self-employed in natural resource extraction. Self-employed people don't receive wages/salary from a company because they own the company, either as a sole proprietor, in a partnership, or in a small business.
 1. It comes from the Bureau of Economic Analysis, or [BEA], but must be calculated, by subtracting SA27N Full- and Part-Time Wage and Salary Employment by NAICS Industry from SA25N Full- and Part-Time Employment by NAICS Industry
 1. At the state level provide a total for NAICS 21, Mining, the equivalent of extractive industries, do not break out by sub-category/natural resource type, because it won't align neatly with categories. At the county level, do not provide self-employment data, because one of the tables is not available.
@@ -164,7 +164,7 @@ This is where we're organizing information about the data. When we're done, ther
   * The `IndustryDescription` JSON key is misspelled as `IndustrYDescription`. Our JavaScript [accounts for this](https://github.com/18F/doi-extractives-data/blob/037ba8dca98b6cc35769328f5da1f1ead6c91bfd/data/bin/get-bea-data.js#L102) and should continue working if they fix the typo.
 
 
-### <a name="other"></a> Other Useful Information
+### <a name="other"></a>Other Useful Information
 
 ##### Offshore Areas
 Offshore areas are managed by the Bureau of Ocean Energy Management, or [BOEM]. Offshore areas are divided into four primary **regions**:
