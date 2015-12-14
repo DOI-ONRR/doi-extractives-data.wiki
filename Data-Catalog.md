@@ -7,7 +7,7 @@ This is where we're organizing information about the data. When we're done, ther
 1. Any gotchas or other weirdnesses with the data.
 
 
-## <a name="federal-revenue"></a>DOI Revenue for Production on Federal Lands and Waters
+## <a name="federal-revenue"></a>Federal Revenue by Location
 1. DOI Revenue data describes federal revenue from natural resource extraction on federal land and waters.
   * Revenues are measured in US dollars, and are collected on a calendar year basis.
   * They relate to both onshore (counties) and [offshore areas](#offshore-areas).
@@ -29,6 +29,42 @@ This is where we're organizing information about the data. When we're done, ther
   * Revenues may be negative! ONRR refers to these as "adjustments", and they account for revenues from overpayment in previous years.
   * Negative revenues are formatted with parentheses, e.g.: `$ (2,165.80)`
 
+## <a name="company-revenue"></a> Federal Revenues by Company
+1. This is revenue data by company as received by the US government
+1. We get this data from [ONRR]
+1. The data on the beta site contained:
+  * Company name
+  * Revenue type (rent, bonus, royalty, other revenues)
+  * Commodity
+  * Revenue ($)
+1. The data on version next will have:
+  * Company name
+  * Revenue type (rent, bonus, royalty, other revenues, offshore inspection fees, civil penalties, permit fees, aml fees)
+  * Commodity
+  * Government-reported Revenue ($)
+1. This data does not have geography.
+1. Gotchas:
+  * As with [federal revenue](#revenue), this data contains some negative values or "adjustments".
+  * ONRR expects to have another revenue type in updates to this dataset in the January/February timeframe: renewable energy collections from BLM. This will be in "megawatt capacity fees".
+  * We originally had hoped to display company-reported revenues in this same interaction, but it turns out that we didn't ask for the same columns/types of information in the company-reported data so we can't combine the datasets. The company-reported information will be available as a download.
+  * Federal corporate income tax payments will be shown elsewhere on the site.
+
+## <a name="disbursements"></a> Disbursements
+1. This is the amount of money earned from extraction on federal lands disbursed to various legislated funds.
+1. This is provided by ONRR.
+1. Source columns include: 
+  * Year (by government fiscal year)
+  * Fund (historic preservation act, land and water conservation act, u.s. treasury, states, indian tribes, bureau of reclamation, other)
+  * Source (onshore or offshore)
+  * State (where `fund` === `state`)
+  * Total ($)
+1. We have 2012 and 2013 data.
+1. Gotchas
+  * Since the buckets of money are mostly legislated amounts, the difference between years is negligible and comparisons across years does not add much value.
+  * One tricky point of policy is that for the Land and Water Conservation Act, the bucket amount is legislated, but must be approved for spend by Congress every year. It does not always get approved to their bucket is not a true representation of $$s-to-conservation.
+1. Notes
+  * We have a more detailed breakdown of data for the Land and Water Conservation Act (amounts granted to specific projects in specific states from 2011 - 2014). The Excel file is on the share drive. It is from DOI.
+  * We have a request out for a similar breakdown for Historic Preservation Act data, but we don't expect it in time for December launch.
 
 ## <a name="federal-production"></a> Production on Federal Lands and Waters
 1. Production data details the actual commodity volumes *produced* by the companies that extract natural resources on federal land and waters.
@@ -127,45 +163,8 @@ This is where we're organizing information about the data. When we're done, ther
 1. The API does have some quirks:
   * The `IndustryDescription` JSON key is misspelled as `IndustrYDescription`. Our JavaScript [accounts for this](https://github.com/18F/doi-extractives-data/blob/037ba8dca98b6cc35769328f5da1f1ead6c91bfd/data/bin/get-bea-data.js#L102) and should continue working if they fix the typo.
 
-## <a name="company-revenue"></a> Revenues by Company
-1. This is revenue data by company as received by the US government
-1. We get this data from [ONRR]
-1. The data on the beta site contained:
-  * Company name
-  * Revenue type (rent, bonus, royalty, other revenues)
-  * Commodity
-  * Revenue ($)
-1. The data on version next will have:
-  * Company name
-  * Revenue type (rent, bonus, royalty, other revenues, offshore inspection fees, civil penalties, permit fees, aml fees)
-  * Commodity
-  * Government-reported Revenue ($)
-1. This data does not have geography.
-1. Gotchas:
-  * As with [federal revenue](#revenue), this data contains some negative values or "adjustments".
-  * ONRR expects to have another revenue type in updates to this dataset in the January/February timeframe: renewable energy collections from BLM. This will be in "megawatt capacity fees".
-  * We originally had hoped to display company-reported revenues in this same interaction, but it turns out that we didn't ask for the same columns/types of information in the company-reported data so we can't combine the datasets. The company-reported information will be available as a download.
-  * Federal corporate income tax payments will be shown elsewhere on the site.
 
-## <a name="disbursements"></a> Disbursements
-1. This is the amount of money earned from extraction on federal lands disbursed to various legislated funds.
-1. This is provided by ONRR.
-1. Source columns include: 
-  * Year (by government fiscal year)
-  * Fund (historic preservation act, land and water conservation act, u.s. treasury, states, indian tribes, bureau of reclamation, other)
-  * Source (onshore or offshore)
-  * State (where `fund` === `state`)
-  * Total ($)
-1. We have 2012 and 2013 data.
-1. Gotchas
-  * Since the buckets of money are mostly legislated amounts, the difference between years is negligible and comparisons across years does not add much value.
-  * One tricky point of policy is that for the Land and Water Conservation Act, the bucket amount is legislated, but must be approved for spend by Congress every year. It does not always get approved to their bucket is not a true representation of $$s-to-conservation.
-1. Notes
-  * We have a more detailed breakdown of data for the Land and Water Conservation Act (amounts granted to specific projects in specific states from 2011 - 2014). The Excel file is on the share drive. It is from DOI.
-  * We have a request out for a similar breakdown for Historic Preservation Act data, but we don't expect it in time for December launch.
-
-
-### Other Useful Information
+### <a name="other"></a> Other Useful Information
 
 ##### Offshore Areas
 Offshore areas are managed by the Bureau of Ocean Energy Management, or [BOEM]. Offshore areas are divided into four primary **regions**:
