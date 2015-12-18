@@ -86,11 +86,12 @@ This is where we're organizing information about the data. When we're done, ther
   * Some data is withheld at the county level (for example, where there is only one mine per county)
 
 ## <a name="all-production"></a> Production on All Lands and Waters
-1. This is historical production data by state (and county for coal) and offshore area for coal, oil, gas and renewables. We have data for calendar years 2004 through 2013. This data is different than the previous category in that it doesn't matter who owns the land/water/resources. This data includes the previous category, Production on Federal Lands and Waters.
+1. This is historical production data by state (and county for coal) and offshore area for coal, oil, gas and renewables. We have data for calendar years 2004 through 2013. This data is different than the previous category in that it doesn't matter who owns the land/water/resources. This data includes the previous category, Production on Federal Lands and Waters. 
+1. The data goes down to the state level, with the exception of Coal, which goes down to the county level.
 1. It comes from the Energy Information Agency, or [EIA].
 1. Source File include the following columns
   * Year (2004-2013)
-  * Region (onshore only
+  * Region
   * Commodity
   * Volume (in product-specific units)
   * Product (typically with units in parentheses, e.g. Fuel Gas (mcf) or Oil (bbl))
@@ -100,13 +101,20 @@ This is where we're organizing information about the data. When we're done, ther
   * [Coal](http://www.eia.gov/coal/data.cfm)
   * [Renewables](http://www.eia.gov/electricity/data/browser/#/topic/0?agg=2,0,1&fuel=06fo&geo=g0fvvvvvvvvvo&sec=g&freq=A&start=2001&end=2014&ctype=linechart&ltype=pin&rtype=s&pin=&rse=0&maptype=0)
 1. Gotchas:
-  * Production volumes can't be summed up across products because they're each measured in different units and have different uses.
+  * With the exception of Renewables, Production volumes can't be summed up across products because they're each measured in different units and have different uses.
   * Renewables breaks down by natural resource type, but we don't have clear guidance from the MSG level of detail to show here. We have:
     * “All Other Renewables” and “Biomass (total)” are major categories
     * “All Other Renewables” includes Wind, Solar, Geothermal, and Biomass (total)
     * “Biomass (total)” includes Wood and wood-derived fuels and other biomass
     * The total production for a given state is the sum of “Conventional Hydroelectric” and “All Other Renewables”
   * For coal, each year there are entries that have a `Mine State` value of `Refuse Recovery`. We think refuse recovery is going back to old mines and successfully producing additional coal. For the Decemeber 2015 release, we are leaving these fields/data out because this data does not have a state associated with it.
+1. Web adaptations to data:
+  * Combined “All Renewables” category, which production totals of all renewables for a given state and year.
+  * Omitted all states or counties without production values.
+  * For Oil, units changed from “Thousand barrels” to “bbl”, and adjusted the production values accordingly.
+  * For Renewables, units changed from “Kwh” to “Mwh”, and adjusted the production values accordingly.
+  * For Coal, localities were not defined, so County, Parish, Census Area, and Borough were appended to be consistent with the rest of EITI Data.
+
 
 ## <a name="exports"></a> Exports
 1. Exports data describes the amount of money earned in each state, expressed in terms of US dollars and each state's share of economic exports. 
