@@ -1,5 +1,3 @@
-# Roadmap for the USEITI website
-
 This wiki is home to planning and roadmap documents for the [USEITI website](https://useiti.doi.gov).
 
 ### Principles
