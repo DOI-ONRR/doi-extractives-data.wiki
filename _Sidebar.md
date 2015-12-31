@@ -1,12 +1,12 @@
 ### Process
-* [Problem Statement](Problem-Statement)
+* [Problem statement](Problem-Statement)
 * [Hypotheses](Hypotheses)
-* [Information Architecture](Information-Architecture)
+* [Information architecture](Information-Architecture)
 
 ### Development
 * [Preview URLs](Preview-urls)
-* [Data Overview](Data-Types)
-* [Data Catalog](Data-Catalog)
+* [Data overview](Data-Types)
+* [Data catalog](Data-Catalog)
   * [Federal revenue by location](Data-Catalog#federal-revenue)
   * [Federal revenue by company](Data-Catalog#company-revenue)
   * [Disbursements](Data-Catalog#disbursements)
