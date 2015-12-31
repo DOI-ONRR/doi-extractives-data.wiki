@@ -18,10 +18,6 @@ Version 1 of the site launched on December 15, 2015. Throughout early 2016, we w
 
 You can track our overall development and design progress by viewing [open issues](https://github.com/18F/doi-extractives-data/issues). We archive learnings from each usability sprint in the [research branch of this repo](https://github.com/18F/doi-extractives-data/tree/research/research). Any memos on broader user experience research will be in that research folder as well.
 
-***
-
 ### Participating in USEITI development
 
-You can [add a new issue](https://github.com/18F/doi-extractives-data/issues/new) to bring a bug or suggestion to the attention of the development team.
-
-You can also email the team at useiti@ois.doi.gov or [submit feedback](https://ethn.io/38933).
+You can [add a new issue](https://github.com/18F/doi-extractives-data/issues/new) to bring a bug or suggestion to the attention of the development team. You can also email the team at useiti@ois.doi.gov or [submit feedback](https://ethn.io/38933).
