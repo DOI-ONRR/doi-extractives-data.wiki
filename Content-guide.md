@@ -46,7 +46,7 @@
 
 **Executive Summary**
 
-**extractive industries**: not extractive industry, extractives industry, extractives industries, or the extractive industries
+**extractive industries**, not extractive industry, extractives industry, extractives industries, or the extractive industries
 
 **fair market value**, not fair-market-value
 
