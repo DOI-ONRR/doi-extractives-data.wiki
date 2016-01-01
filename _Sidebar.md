@@ -19,3 +19,6 @@
   * [Other useful info](Data-Catalog#other)
 * [Updating the data](Updating-the-Data)
 * [Narrative content](Narrative-Content)
+* [Content guide](Content-guide)
+  * [General rules](Content-guide#general-rules)
+  * [Specific words and phrases](Content-guide#specific-words-and-phrases)
