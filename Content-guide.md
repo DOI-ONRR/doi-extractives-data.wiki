@@ -101,10 +101,7 @@ Put periods at the end of each sentence in data availability tables.
 
 ### Company names
 
-ASARCO LLC
-
-Chevron Corporation
-
-Exxon Mobil Corporation
-
-Freeport-McMoRan Inc.
+- ASARCO LLC
+- Chevron Corporation
+- Exxon Mobil Corporation
+- Freeport-McMoRan Inc.
