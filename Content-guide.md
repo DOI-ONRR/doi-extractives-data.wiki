@@ -1,0 +1,107 @@
+## General rules
+
+### Abbreviations and acronyms
+
+- For acronyms that are more than three words long or used more than three times on a page, use the full term on first mention, with the acronym in parentheses, and use the acronym on subsequent mentions.
+- For acronyms that are only used once or twice on a page, or are very short, do not use the acronym.
+- Do not include the definite article ("the") in front of abbreviated government agencies (use _DOI_, not _the DOI_).
+
+### Capitalization
+
+Use sentence case for titles, headings, and subheadings.
+
+Unless starting a sentence, do not capitalize “the” before a proper noun. For example: the Department of the Interior.
+
+Do not capitalize the words _state_, _county_, or _borough_ unless part of a full proper name (e.g., the State of Wyoming).
+
+Capitalize the titles of taxes (e.g., Coal Severance Tax, Waste Coal Tax).
+
+### Footnotes
+
+Do not include a period at the end of the citation.
+
+Use p. for page numbers, not pg.
+
+Ibid.
+
+### Numbers
+
+Write out “million” and “billion” (e.g., $2.4 billion).
+
+When a number begins a sentence, write it out.
+
+When a percentage begins a sentence, write out “percent.” Otherwise, use a % sign.
+
+All other times, write out numbers ten and below, and use numerals for numbers above ten.
+
+10-day is fine for numbers that are adjectives.
+
+Abbreviate fiscal year as FY. Include a space between FY and the four digit year: FY 2013.
+
+### Punctuation
+
+Use the oxford comma.
+
+Add a single space after each period.
+
+Put periods at the end of each sentence in data availability tables.
+
+## Specific words and phrases
+
+**department** not dept.
+
+**Environmental Assessment**
+
+**Environmental Impact Statement** (EIS): don’t capitalize site-specific or programmatic preceding EIS
+
+**extractive industries**: not extractive industry, extractives industry, extractives industries, or the extractive industries
+
+**fair market value**, not fair-market-value
+
+**federal** (adj.)
+
+**federal lands and waters**: when discussing both, don't abbreviate to federal lands 
+
+**forests**, not timber
+
+**hardrock minerals**, not hard rock minerals
+
+**lease holder**, not lessee
+
+**Margin of Variance**
+
+**natural resource**, not commodity, resource, or sector
+
+* the three broad categories of natural resources are: fossil fuels, renewables, and nonenergy minerals
+* nonenergy minerals may refer to hardrock mining or locatable hardrock mining for specificity
+
+**offshore** or federal waters (not federal lands, or federal sealands), or the Outer Continental Shelf
+
+**Outer Continental Shelf**: avoid OCS so the reader doesn’t think it’s a government agency or law
+
+**personal income tax**, not individual income tax
+
+**reclamation**, not remediation
+
+**revenues** refers to both corporate income taxes and DOI revenues from extraction on federal lands and waters
+
+* company payments and government revenues
+* corporate income taxes (never just _federal revenues_, since this can include DOI revenues)
+* DOI revenues (never just _revenues_ or _federal revenues_, since this can include corporate income taxes)
+
+**subnational**, not sub-national
+
+**surface mining** or **subsurface mining**, not underground mining (when discussing types of mines, “open pits” and “underground” are acceptable)
+
+**U.S.**: except on the homepage and site header, where we use United States
+
+**U.S. Government**
+
+**West**: Capitalize regions (i.e. "the West").
+
+### Company names
+
+ASARCO LLC
+Chevron Corporation
+Exxon Mobil Corporation
+Freeport-McMoRan Inc.
