@@ -36,7 +36,7 @@
 
 ## Specific words and phrases
 
-**department** not dept.
+**department**, not dept.
 
 **EITI Standard**
 
@@ -69,7 +69,7 @@
 * the three broad categories of natural resources are: fossil fuels, renewables, and nonenergy minerals
 * nonenergy minerals may refer to hardrock mining or locatable hardrock mining for specificity
 
-**offshore** or federal waters (not federal lands, or federal sealands), or the Outer Continental Shelf
+**offshore** or federal waters (not federal lands or federal sealands), or the Outer Continental Shelf
 
 **Outer Continental Shelf**: avoid OCS so the reader doesn’t think it’s a government agency or law
 
