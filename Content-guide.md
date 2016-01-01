@@ -8,43 +8,31 @@
 
 ### Capitalization
 
-Use sentence case for titles, headings, and subheadings.
-
-Unless starting a sentence, do not capitalize “the” before a proper noun. For example: the Department of the Interior.
-
-Do not capitalize the words _state_, _county_, or _borough_ unless part of a full proper name (e.g., the State of Wyoming).
-
-Capitalize the titles of taxes (e.g., Coal Severance Tax, Waste Coal Tax).
+- Use sentence case for titles, headings, and subheadings.
+- Unless starting a sentence, do not capitalize “the” before a proper noun. For example: the Department of the Interior.
+- Do not capitalize the words _state_, _county_, or _borough_ unless part of a full proper name (e.g., the State of Wyoming).
+- Capitalize the titles of taxes (e.g., Coal Severance Tax, Waste Coal Tax).
 
 ### Footnotes
 
-Do not include a period at the end of the citation.
-
-Use p. for page numbers, not pg.
-
-Ibid.
+- Do not include a period at the end of the citation.
+- Use p. for page numbers, not pg.
+- Use Ibid. to indicate that a reference is the same as the prior note.
 
 ### Numbers
 
-Write out “million” and “billion” (e.g., $2.4 billion).
-
-When a number begins a sentence, write it out.
-
-When a percentage begins a sentence, write out “percent.” Otherwise, use a % sign.
-
-All other times, write out numbers ten and below, and use numerals for numbers above ten.
-
-10-day is fine for numbers that are adjectives.
-
-Abbreviate fiscal year as FY. Include a space between FY and the four digit year: FY 2013.
+- Write out “million” and “billion” (e.g., $2.4 billion).
+- When a number begins a sentence, write it out.
+- When a percentage begins a sentence, write out “percent.” Otherwise, use a % sign.
+- All other times, write out numbers ten and below, and use numerals for numbers above ten.
+- 10-day is fine for numbers that are adjectives.
+- Abbreviate fiscal year as FY. Include a space between FY and the four digit year: FY 2013.
 
 ### Punctuation
 
-Use the oxford comma.
-
-Add a single space after each period.
-
-Put periods at the end of each sentence in data availability tables.
+- Use the oxford comma.
+- Add a single space after each period.
+- Put periods at the end of each sentence in data availability tables.
 
 ## Specific words and phrases
 
