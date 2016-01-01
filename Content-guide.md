@@ -87,7 +87,7 @@
 
 **surface mining** or **subsurface mining**, not underground mining (when discussing types of mines, “open pits” and “underground” are acceptable)
 
-**U.S.**, except on the homepage and site header, where we use United States
+**U.S.**, not US. Abbreviate except on the homepage and site header.
 
 **U.S. Government**
 
