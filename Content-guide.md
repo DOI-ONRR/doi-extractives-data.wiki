@@ -105,7 +105,7 @@ Put periods at the end of each sentence in data availability tables.
 
 **USEITI**: no periods or spaces
 
-**West**: Capitalize regions (i.e. "the West").
+**West**: capitalize regions (i.e. "the West")
 
 ### Company names
 
