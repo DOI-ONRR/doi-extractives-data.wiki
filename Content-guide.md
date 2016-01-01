@@ -50,9 +50,13 @@ Put periods at the end of each sentence in data availability tables.
 
 **department** not dept.
 
+**EITI Standard**
+
 **Environmental Assessment**
 
 **Environmental Impact Statement** (EIS): don’t capitalize site-specific or programmatic preceding EIS
+
+**Executive Summary**
 
 **extractive industries**: not extractive industry, extractives industry, extractives industries, or the extractive industries
 
@@ -69,6 +73,8 @@ Put periods at the end of each sentence in data availability tables.
 **lease holder**, not lessee
 
 **Margin of Variance**
+
+**Multi-Stakeholder Group** (MSG): always spell out on first use
 
 **natural resource**, not commodity, resource, or sector
 
@@ -96,6 +102,8 @@ Put periods at the end of each sentence in data availability tables.
 **U.S.**: except on the homepage and site header, where we use United States
 
 **U.S. Government**
+
+**USEITI**: no periods or spaces
 
 **West**: Capitalize regions (i.e. "the West").
 
