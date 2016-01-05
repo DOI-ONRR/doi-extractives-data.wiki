@@ -7,7 +7,7 @@ This is where we're organizing information about the data. When we're done, ther
 1. Any gotchas or other weirdnesses with the data.
 
 
-## <a name="federal-revenue"></a>Federal Revenue by Location
+## <a name="federal-revenue" href="https://useiti.doi.gov/explore/federal-revenue-by-location">Federal Revenue by Location</a>
 1. DOI Revenue data describes federal revenue from natural resource extraction on federal land and waters.
   * Revenues are measured in US dollars, and are collected on a calendar year basis.
   * They relate to both onshore (counties) and [offshore areas](#offshore-areas).
@@ -29,7 +29,7 @@ This is where we're organizing information about the data. When we're done, ther
   * Revenues may be negative! ONRR refers to these as "adjustments", and they account for revenues from overpayment in previous years.
   * Negative revenues are formatted with parentheses, e.g.: `$ (2,165.80)`
 
-## <a name="company-revenue"></a> Federal Revenues by Company
+## <a name="company-revenue" href="https://useiti.doi.gov/explore/federal-revenue-by-company">Federal Revenues by Company</a>
 1. This is revenue data by company as received by the US government
 1. We get this data from [ONRR]
 1. The data on the beta site contained:
@@ -49,7 +49,7 @@ This is where we're organizing information about the data. When we're done, ther
   * We originally had hoped to display company-reported revenues in this same interaction, but it turns out that we didn't ask for the same columns/types of information in the company-reported data so we can't combine the datasets. The company-reported information will be available as a download.
   * Federal corporate income tax payments will be shown elsewhere on the site.
 
-## <a name="disbursements"></a> Disbursements
+## <a name="disbursements" href="https://useiti.doi.gov/explore/disbursements">Disbursements</a>
 1. This is the amount of money earned from extraction on federal lands disbursed to various legislated funds.
 1. This is provided by ONRR.
 1. Source columns include: 
@@ -66,7 +66,7 @@ This is where we're organizing information about the data. When we're done, ther
   * We have a more detailed breakdown of data for the Land and Water Conservation Act (amounts granted to specific projects in specific states from 2011 - 2014). The Excel file is on the share drive. It is from DOI.
   * We have a request out for a similar breakdown for Historic Preservation Act data, but we don't expect it in time for December launch.
 
-## <a name="federal-production"></a> Production on Federal Lands and Waters
+## <a name="federal-production" href="https://useiti.doi.gov/explore/federal-production">Production on Federal Lands and Waters</a>
 1. Production data details the actual commodity volumes *produced* by the companies that extract natural resources on federal land and waters.
 1. Like [revenue](#revenue), production figures come from [ONRR] in two CSV files:
   * One for onshore production (counties)
@@ -85,7 +85,7 @@ This is where we're organizing information about the data. When we're done, ther
   * Production volumes can't be summed up across products because they're each measured in different units and have different uses.
   * Some data is withheld at the county level (for example, where there is only one mine per county)
 
-## <a name="all-production"></a> Production on All Lands and Waters
+## <a name="all-production" href="https://useiti.doi.gov/explore/all-lands-production">Production on All Lands and Waters</a>
 1. This is historical production data by state (and county for coal) and offshore area for coal, oil, gas and renewables. We have data for calendar years 2004 through 2013. This data is different than the previous category in that it doesn't matter who owns the land/water/resources. This data includes the previous category, Production on Federal Lands and Waters. 
 1. The data goes down to the state level, with the exception of Coal, which goes down to the county level.
 1. It comes from the Energy Information Agency, or [EIA].
@@ -116,7 +116,7 @@ This is where we're organizing information about the data. When we're done, ther
   * For Coal, localities were not defined, so County, Parish, Census Area, and Borough were appended to be consistent with the rest of EITI Data.
 
 
-## <a name="exports"></a> Exports
+## <a name="exports" href="https://useiti.doi.gov/explore/exports">Exports</a>
 1. Exports data describes the amount of money earned in each state, expressed in terms of US dollars and each state's share of economic exports. 
 1. The data comes from [US Census](https://www.census.gov/foreign-trade/statistics/state/data/index.html) in Excel format, and lists the top 25 exports for each state from 2011-2014 by [HS6 code][HS6].
 1. The source data has one row per state and "rank" (0-25), each with:
@@ -131,7 +131,7 @@ This is where we're organizing information about the data. When we're done, ther
   * Because the data only lists the top 25 commodities, it's very likely that there is *some* data for many natural resources in most states, but most of it will appear as zero.
 
 
-## <a name="salary-employment"></a> Wage and Salary Employment
+## <a name="salary-employment" href="https://useiti.doi.gov/explore/jobs">Wage and Salary Employment</a>
 1. This data describes the number of people (full-time and part-time) employed in natural resource extraction that receive wages or salaries from companies.
 1. It comes from the Bureau of Labor Statistics, or [BLS], specifically the Quarterly Census of Employment and Wages. The best way to get this data is from this page: http://www.bls.gov/cew/datatoc.htm and to download CSVs single files annual averages (you will need to load titles). 
 1. Use Annual Average Employment, not Quarterly numbers
@@ -143,14 +143,14 @@ This is where we're organizing information about the data. When we're done, ther
   * To get nonrenewable subindustries, use 21 for Mining as the overarching category. Within Mining, these codes are mutually exclusive and address relevant subindustries: Oil and Gas 211, Coal 2121, Iron 21221, Gold 212221, Copper and Nickel 212234. To get a nonenergy mineral total, add Metal Ore Mining 2122 and Nonmetallic Mineral Mining and Quarrying 2123. 
   * In the county level extractive industry wide number, need to decide whether to include renewables, which won't be included in self-employment and some other data sources. Given that renewables are only a few thousand people nationally, may not be worth it to try and figure it out at the county level.
 
-## <a name="self-employment"></a>Self-Employment
+## <a name="self-employment" href="https://useiti.doi.gov/explore/jobs">Self-Employment</a>
 1. This data describes the number of people (full-time and part-time) that are self-employed in natural resource extraction. Self-employed people don't receive wages/salary from a company because they own the company, either as a sole proprietor, in a partnership, or in a small business.
 1. It comes from the Bureau of Economic Analysis, or [BEA], but must be calculated, by subtracting SA27N Full- and Part-Time Wage and Salary Employment by NAICS Industry from SA25N Full- and Part-Time Employment by NAICS Industry. These tables are available [here](http://www.bea.gov/itable/iTable.cfm?ReqID=70&step=1#reqid=70&step=1&isuri=1). Once on that page, click on "Annual State Personal Income and Employment" and use tables SA27N and SA25N within that section.
 1. At the state level provide a total for NAICS 21, Mining, the equivalent of extractive industries, do not break out by sub-category/natural resource type, because it won't align neatly with categories. At the county level, do not provide self-employment data, because one of the tables is not available.
 1. Gotchas:
   * This data includes some double counting because people appear on multiple tax forms and the county for partnerships is a sample-based calculation. We should note that on the site.
 
-## <a name="gdp"></a>GDP
+## <a name="gdp" href="https://useiti.doi.gov/explore/gdp">GDP</a>
 1. This data describes the contribution of natural resource extraction activities to national and state-level economic "size", or [gross domestic product][GDP], measured in US dollars.
 1. The data comes from the US Bureau of Economic Analysis, or [BEA], and is accessed via [their API](http://www.bea.gov/API/signup/index.cfm) ([user guide](http://www.bea.gov/API/bea_web_service_api_user_guide.htm)).
   * For both national and state-level figures, we pass `Industry=21` ([NAICS code 21](https://www.census.gov/econ/isp/sampler.php?naicscode=21&naicslevel=2) describes "Mining, quarrying, and oil and gas extraction").
