@@ -1,4 +1,4 @@
-From January 2016:
+**From January 2016:**
 
 We believe the new USEITI website, launched in December 2015, now does the following:
 - delivers the 2015 report as a primarily online experience with a supplemental executive summary PDF
@@ -14,7 +14,7 @@ Our current wave of research will aim to find out whether we are meeting the fol
 
 --------
 
-##From March 2015:
+**From March 2015:**
 
 The USEITI website was intended to meet these goals:
 - increase transparency and dialogue about the U.S. natural resource revenues system
