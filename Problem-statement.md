@@ -1,4 +1,20 @@
-#Problem statement
+From January 2016:
+
+We believe the new USEITI website, launched in December 2015, now does the following:
+- delivers the 2015 report as a primarily online experience with a supplemental executive summary PDF
+- meets the requirements of the international EITI standard in a modern (read: online) way
+- meets the contextual requirements of the international EITI standard (final confirmation of this will, of course, come from EITI itself)
+- explains the relationships between EITI/USEITI, stakeholders, and extractive revenues
+
+Our current wave of research will aim to find out whether we are meeting the following goals:
+- increase transparency and dialogue about the U.S. natural resource revenues system
+- increase trust and dialogue between natural resource sectors (industry, civil society and government)
+- being useful as a generally-accepted source of information on this sector
+- being trustworthy and useful to both civil society and industry
+
+--------
+
+From March 2015:
 
 The USEITI website was intended to meet these goals:
 - increase transparency and dialogue about the U.S. natural resource revenues system
