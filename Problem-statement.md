@@ -7,7 +7,7 @@ The USEITI website was intended to meet these goals:
 
 We have observed that the USEITI website isn’t:
 - engaging audiences, and therefore is not inspiring dialogue
-- explaining and providing information about the EITI reconciliation requirement in a way that is both understandable to a non-specialist audience and meets the EITI standard.
+- explaining and providing information about the EITI reconciliation requirement in a way that is both understandable to a non-specialist audience and meets the EITI standard
 
 which is causing these adverse effects:
 - our project is at risk of being irrelevant (not reaching target audiences)
