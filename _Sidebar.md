@@ -1,7 +1,6 @@
 ### Process
 * [Problem statement](Problem-Statement)
 * [Hypotheses](Hypotheses)
-* [Information architecture](Information-Architecture)
 
 ### Development
 * [Preview URLs](Preview-urls)
