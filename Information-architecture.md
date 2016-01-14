@@ -1,4 +1,4 @@
-This proposed structure is based on the cards listed on [this story board](https://michelle.storiesonboard.com/m/eiti-version-next).
+This document notes how each section of the Executive Summary initially mapped to the website, and was originally based on the cards listed on [this story board](https://michelle.storiesonboard.com/m/eiti-version-next). We are not maintaining this as page numbers change (for the PDF) or as we adjust content to respond to user feedback; this is primarily a record of our process.
 
 ### Home
 
