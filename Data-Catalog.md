@@ -153,22 +153,21 @@ This is where we're organizing information about the data. When we're done, ther
 ## <a name="gdp" href="https://useiti.doi.gov/explore/gdp">GDP</a>
 1. This data describes the contribution of natural resource extraction activities to national and state-level economic "size", or [gross domestic product][GDP], measured in US dollars.
 1. The data comes from the US Bureau of Economic Analysis, or [BEA], and is accessed via [their API](http://www.bea.gov/API/signup/index.cfm) ([user guide](http://www.bea.gov/API/bea_web_service_api_user_guide.htm)).
-  * For both national and state-level figures, we pass `Industry=21` ([NAICS code 21](https://www.census.gov/econ/isp/sampler.php?naicscode=21&naicslevel=2) describes "Mining, quarrying, and oil and gas extraction").
-    * :warning: The USEITI Report breaks NAICS code 21 down into its three constituent codes: [211](https://www.census.gov/econ/isp/sampler.php?naicscode=211&naicslevel=3), [212](https://www.census.gov/econ/isp/sampler.php?naicscode=212&naicslevel=3) and [213](https://www.census.gov/econ/isp/sampler.php?naicscode=213&naicslevel=3). We can do the same by passing `Industry=211,212,213` and summing up the numbers to get the overall total.
-  * To access national figures, we provide the following parameters:
-    * `DataSetName=GDPbyIndustry`
-    * `TableID=5` (5 is "Value Added by Industry as a Percentage of Gross Domestic Product"; see [tables.json](https://github.com/18F/doi-extractives-data/blob/master/data/_input/bea/tables.json) for a listing of available tables)
-    * `Frequency=A` (annual)
-  * For state figures, we pass the following parameters:
-    * `DataSetName=RegionalData`
-    * `GeoFips=STATE`
-    * `KeyCode=GDP_SP` ("GDP in current dollars (state annual product)"; see [key-codes.json](https://github.com/18F/doi-extractives-data/blob/master/data/_input/bea/key-codes.json) for possible values)
+  * For national figures, we access the `GDPbyIndustry` dataset with the following parameters:
+    * `Industry=21` [NAICS code 21](https://www.census.gov/econ/isp/sampler.php?naicscode=21&naicslevel=2) describes "Mining, quarrying, and oil and gas extraction")
+      > :warning: The USEITI Report breaks NAICS code 21 down into its three constituent codes: [211](https://www.census.gov/econ/isp/sampler.php?naicscode=211&naicslevel=3), [212](https://www.census.gov/econ/isp/sampler.php?naicscode=212&naicslevel=3) and [213](https://www.census.gov/econ/isp/sampler.php?naicscode=213&naicslevel=3). We can do the same by passing `Industry=211,212,213` and summing up the numbers to get the overall total.
+
+    * `TableID=5`, which gives us "Value Added by Industry as a Percentage of GDP"
+    * `Frequency=A` for annual frequency
+  * For state figures, we access the `RegionalProduct` dataset with the following parameters:
+    * `GeoFips=STATE` to get state-level data
+    * `KeyCode=GDP_SP` gives us "GDP in current dollars (state annual product)"; see [key-codes.json](https://github.com/18F/doi-extractives-data/blob/master/data/_input/bea/key-codes.json) for possible values
+    * In order to get the percentage of total GDP, we then request both `IndustryId=1` (all industries) and `IndustryId=6` (this is the equivalent of NAICS code 21), and calculate the percentage by dividing the latter by the former value.
 1. Source columns include:
   * Year
   * Industry code and description
   * GDP contribution ($)
   * For states, region name and FIPS code
-1. National data is accessed in one API call, and state data in another.
 1. The API does have some quirks:
   * The `IndustryDescription` JSON key is misspelled as `IndustrYDescription`. Our JavaScript [accounts for this](https://github.com/18F/doi-extractives-data/blob/037ba8dca98b6cc35769328f5da1f1ead6c91bfd/data/bin/get-bea-data.js#L102) and should continue working if they fix the typo.
 
