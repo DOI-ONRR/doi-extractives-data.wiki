@@ -1,4 +1,4 @@
-**January 2016:**
+## Revised problem statement, January 2016
 
 The USEITI website was intended to meet these goals:
 - increase transparency and dialogue about the U.S. natural resource revenues system
@@ -21,10 +21,11 @@ measurable criteria for success:
 - the USEITI Report is approved by international EITI
 - non-specialists can get what they need from our site and not be turned away by complex content about the EITI process (ie, reconciliation)
 
-
 --------
 
-**From March 2015:** For more on the problem statement update, see our [January 2016 research summary](https://github.com/18F/doi-extractives-data/blob/research/research/summary-jan2016.md)
+## Problem statement from March 2015
+
+For more on the problem statement update, see our [January 2016 research summary](https://github.com/18F/doi-extractives-data/blob/research/research/summary-jan2016.md)
 
 The USEITI website was intended to meet these goals:
 - increase transparency and dialogue about the U.S. natural resource revenues system
