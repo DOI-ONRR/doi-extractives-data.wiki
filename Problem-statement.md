@@ -14,14 +14,13 @@ which is causing these adverse effects:
 - our project is at risk of either not being approved, or not reaching target audiences because in order to meet international EITI requirements we made content too complex
 
 measurable criteria for success:
+
 - website views increase
 - our site becomes a generally-accepted source of information on this sector
 - congressional staffers call us or use our site’s information on this sector
 - both civil society and industry use our site
 - the USEITI Report is approved by international EITI
 - non-specialists can get what they need from our site and not be turned away by complex content about the EITI process (ie, reconciliation)
-
---------
 
 ## Problem statement from March 2015
 
