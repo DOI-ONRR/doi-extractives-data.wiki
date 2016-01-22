@@ -1,5 +1,7 @@
 ## Revised problem statement, January 2016
 
+For more on the problem statement update, see our [January 2016 research summary](https://github.com/18F/doi-extractives-data/blob/research/research/summary-jan2016.md).
+
 The USEITI website was intended to meet these goals:
 - increase transparency and dialogue about the U.S. natural resource revenues system
 - increase trust and dialogue between natural resource sectors (industry, civil society and government)
@@ -23,8 +25,6 @@ measurable criteria for success:
 - non-specialists can get what they need from our site and not be turned away by complex content about the EITI process (ie, reconciliation)
 
 ## Problem statement from March 2015
-
-For more on the problem statement update, see our [January 2016 research summary](https://github.com/18F/doi-extractives-data/blob/research/research/summary-jan2016.md)
 
 The USEITI website was intended to meet these goals:
 - increase transparency and dialogue about the U.S. natural resource revenues system
