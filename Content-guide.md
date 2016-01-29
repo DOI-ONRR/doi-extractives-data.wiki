@@ -5,7 +5,6 @@
 - For acronyms that are more than three words long or used more than three times on a page, use the full term on first mention, with the acronym in parentheses, and use the acronym on subsequent mentions.
 - For acronyms that are only used once or twice on a page, or are very short, do not use the acronym.
 - Do not include the definite article ("the") in front of abbreviated government agencies (use _DOI_, not _the DOI_).
-- Do not include the parenthetical acronym in the glossary link when defining a term _and_ introducing an acronym. When needed, link to the glossary from a complex acronym as a reminder.
 
 ### Capitalization
 
@@ -14,11 +13,15 @@
 - Do not capitalize the words _state_, _county_, or _borough_ unless part of a full proper name (e.g., the State of Wyoming).
 - Capitalize the titles of taxes (e.g., Coal Severance Tax, Waste Coal Tax).
 
-### Footnotes and glossary
+### Footnotes
 
 - Do not include a period at the end of the citation.
 - Use p. for page numbers, not pg.
 - Use Ibid. to indicate that a reference is the same as the prior note.
+
+### Hyperlinks
+
+- When a term with an acronym is hyperlinked (i.e. `Multi-Stakeholder Group (MSG)`), only the main term should be part of the hyperlink.
 
 ### Numbers
 
