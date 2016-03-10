@@ -1,5 +1,63 @@
 # Hypotheses
 
+We held a outcomes and metrics workshop on March 4, 2016 with representatives from all stakeholder groups to further refine our hypotheses. Now we have:
+
+We believe that
+- improving documentation and reusability
+- building in the open and using open source technologies
+- making the site user friendly
+- ensuring it meets the EITI standard
+
+Will result in other countries using the USEITI site as a model.
+
+We will know we are right when
+- we get questions from other countries about the specifics of reusing our process or code
+- when we see the influence of our site in other countries’ reports.
+
+------
+
+We believe that 
+- connecting data within the site better, especially production and revenue
+- for tribes, state revenue data disbursements
+
+Will result in enriched conversations about policy and clearing up misconceptions.
+
+We will know we are right when
+- people use the site or its data in press, dialogue, policy, especially in the 12 case-study counties and where there may be new extraction.
+- conversations (articles, debates, etc.) have more data in them and are enriched by the information.
+
+------
+
+We believe that
+- talking to companies’ local public affairs teams
+- broadening outreach and user research in 12 counties
+- improving awareness in organizations with public relations folks
+
+Will result in enriched conversations about policy and clearing up misconceptions.
+
+We will know we are right when
+- people use the site or its data in press, dialogue, policy, especially in the 12 case-study counties and where there may be new extraction.
+- conversations (articles, debates, etc.) have more data in them and are enriched by the information.
+- MSG meetings get more public comment, and we get more feedback on the site.
+
+------
+
+We believe that
+- improving connections with other sites
+- clarifying and simplifying the relationship with the MSG site
+- using words people know
+
+Will result in more traffic and improved findability.
+
+We will know we are right when
+- more people come to the site from across the U.S. and around the world
+- we get more feedback about what the site needs.
+
+------
+
+
+These hypotheses are the ones we started the site work with and have been replaced by the ones above.
+
 ### Basic, existential hypotheses
 
 ***
