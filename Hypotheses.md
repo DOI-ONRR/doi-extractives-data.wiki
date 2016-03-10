@@ -2,6 +2,8 @@
 
 We held a outcomes and metrics workshop on March 4, 2016 with representatives from all stakeholder groups to further refine our hypotheses. Now we have:
 
+------
+
 We believe that
 - improving documentation and reusability
 - building in the open and using open source technologies
