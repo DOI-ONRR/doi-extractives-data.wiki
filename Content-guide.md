@@ -44,6 +44,8 @@
 
 **EITI Standard**
 
+**Energy Information Administration**, not Energy Information Agency
+
 **Environmental Assessment**
 
 **Environmental Impact Statement** (EIS): don’t capitalize site-specific or programmatic preceding EIS
