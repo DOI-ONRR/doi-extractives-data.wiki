@@ -87,9 +87,9 @@ nav_items:
     title: Display text
 ---
 
-<h2><a name="some name" class="case_studies_content-heading" data-nav-header="some name">Display text</a></h2>
+<h2><a name="some name" data-nav-header="some name">Display text</a></h2>
 
-<h2><a name="some other name" class="case_studies_content-heading" data-nav-header="some other name">Display text</a></h2>
+<h2><a name="some other name" data-nav-header="some other name">Display text</a></h2>
 
 ```
 
