@@ -18,7 +18,6 @@
 * [EITI-flavored Markdown](EITI-flavored-Markdown)
   * [Other useful info](Data-Catalog#other)
 * [Updating the data](Updating-the-Data)
-* [Accessibility](Accessibility)
 * [Content guide](Content-guide)
   * [General rules](Content-guide#general-rules)
   * [Specific words and phrases](Content-guide#specific-words-and-phrases)
