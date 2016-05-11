@@ -1,5 +1,7 @@
 ## Site supported Markdown
-EITI uses `kramdown` for its markdown syntax
+EITI uses [`kramdown`](http://kramdown.gettalong.org/syntax.html) for its markdown syntax.
+
+kramdown was chosen because it [supports footnotes](#footnotes), which are used frequently throughout the site
 
 ## Jekyll Front Matter
 EITI is powered by the static generator, [Jekyll](https://jekyllrb.com/). At the heart of Jekyll is the ability to assign ['Front Matter'](https://jekyllrb.com/docs/frontmatter/) to an HTML page to specify routing information, or provide information that informs the unique layout of that page. Jekyll Front Matter is easy to spot. It appears at the top of the page in files with the `.md` or `.html` file extensions, and looks like this: 
@@ -9,6 +11,34 @@ EITI is powered by the static generator, [Jekyll](https://jekyllrb.com/). At the
 title: Some title
 permalink: /some-route/
 layout: content
+---
+```
+
+Front Matter attributes contain key-value pairs
+
+```
+---
+key: value
+---
+```
+
+or lists with multiple items
+
+```
+---
+key: 
+  - 1st item, 1st attribute
+    1st item, 2nd attribute
+  - 2nd item, 1st attribute
+    2nd item, 2nd attribute
+---
+```
+
+Attributes should **NOT** be left blank, like below. Include them with a value, or not at all.
+
+```
+---
+key:
 ---
 ```
 
@@ -34,6 +64,7 @@ In this example, because the Front Matter contains `layout: content`, Jekyll kno
 ![Example of Title and Breadcrumb](https://cloud.githubusercontent.com/assets/4803473/15197335/8b41276c-1796-11e6-9e3c-fce48de92066.png)
 
 ### Available attributes
+ 
 * **layout**: should be set to 'content' for all EITI content pages.
 * **title**: text that displays in the site `<head>`. It is visible in your browser tab or when a page appears as an embedded link.
 * **title_display** (optional): The page title visible on the top of the content. If there is no `title_display` specified, it will default to using `title`.
@@ -42,8 +73,25 @@ In this example, because the Front Matter contains `layout: content`, Jekyll kno
 * **resource** (optional): This attribute is used in the Case Studies pages to create an associated resource icon. 
   * Only include for Case Studies pages
   * On Case Studies pages that are resource agnostic, specify `default`. 
-* **selector** (optional): Selector 
-* ** nav_items** (optional): Nav items
+* **selector** (optional): Including the selector field will add a subpage navigation panel to the layout. Options include `list` and `hash`. In order for this to work, it must be accompanied by the `nav_items` attribute list.
+  * _list_: Creates a sticky navigation list on the right side of the page. [Example](https://useiti.doi.gov/case-studies/campbell/). 
+  * _hash_: Creates a sticky navigation dropdown on right side of the page. [Example](https://useiti.doi.gov/how-it-works/ownership/).
+* **nav_items** (optional): An attribute list where each item contains a `name` and `title`. The nav items specified will link to sections on the same page. To do so, make sure that the `name` attribute matches both the `id` and `data-nav-header` attribute of a page element. Hopefully the example below provides some clarity.
+
+```
+---
+nav_items:
+  - name: some name
+    title: Display text
+  - name: some other name
+    title: Display text
+---
+
+<h2><a name="some name" class="case_studies_content-heading" data-nav-header="some name">Display text</a></h2>
+
+<h2><a name="some other name" class="case_studies_content-heading" data-nav-header="some other name">Display text</a></h2>
+
+```
 
 ### Emphasize a paragraph
 
@@ -61,32 +109,20 @@ becomes this:
 >
 > that has two lines
 
-In EITI content pages, or EITI pages that
 
+### Add footnotes
 
+To add footnotes, simply add `[^]` (along with some identifier) to the end of a sentence. You can then reference it by recalling that same identifier with its associated footnote text.
 
 ```
-___
-title: Campbell County, Wyoming | Case Studies
-title_display: Campbell County, Wyoming
-layout: content
-permalink: /case-studies/campbell/
-resource: coal
-nav_items:
-  - name: intro
-    title: Top
-  - name: geology
-    title: Geology and history
-  - name: production
-    title: Production
-  - name: employment
-    title: Employment
-  - name: revenue
-    title: Revenue
-  - name: costs
-    title: Costs
-  - name: data
-    title: Data
-selector: list
-___
+Paragraph text. La da da da.[^1] I bet we could even fit two in here.[^second]
+
+...
+
+### Footnotes
+
+[^1]: Associated text
+[^second]: Associated text
+ 
 ```
+More documentation can be found [here](http://kramdown.gettalong.org/syntax.html#footnotes)
