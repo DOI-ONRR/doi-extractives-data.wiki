@@ -95,7 +95,7 @@ nav_items:
 
 ### Emphasize a paragraph
 
-In both Github-Flavored Markdown or kramdown, using blockquote syntax (`>`) generates a blockquote, so that this
+Blockquotes do **not** function normally in EITI content pages. In both Github-Flavored Markdown or kramdown, using blockquote syntax (`>`) generates a blockquote, so that this
 
 ```
 > Example blockquote
