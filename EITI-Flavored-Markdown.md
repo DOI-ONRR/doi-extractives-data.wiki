@@ -1,7 +1,7 @@
 ## Site supported Markdown
 EITI uses [`kramdown`](http://kramdown.gettalong.org/syntax.html) for its markdown syntax.
 
-kramdown was chosen because it [supports footnotes](#add footnotes), which are used frequently throughout the site
+kramdown was chosen because it [supports footnotes](#add-footnotes), which are used frequently throughout the site
 
 ## Jekyll Front Matter
 EITI is powered by the static generator, [Jekyll](https://jekyllrb.com/). At the heart of Jekyll is the ability to assign ['Front Matter'](https://jekyllrb.com/docs/frontmatter/) to an HTML page to specify routing information, or provide information that informs the unique layout of that page. Jekyll Front Matter is easy to spot. It appears at the top of the page in files with the `.md` or `.html` file extensions, and looks like this: 
