@@ -112,7 +112,7 @@ becomes this:
 
 ### Add footnotes
 
-To add footnotes, simply add `[^]` (along with some identifier) to the end of a sentence. You can then reference it by recalling that same identifier with its associated footnote text.
+To add footnotes, simply add `[^]` (along with some identifier) to the end of a sentence. You can then reference it by recalling that same identifier with its associated footnote text. [More documentation](http://kramdown.gettalong.org/syntax.html#footnotes)
 
 ```
 Paragraph text. La da da da.[^1] I bet we could even fit two in here.[^second]
@@ -125,4 +125,3 @@ Paragraph text. La da da da.[^1] I bet we could even fit two in here.[^second]
 [^second]: Associated text
  
 ```
-More documentation can be found [here](http://kramdown.gettalong.org/syntax.html#footnotes)
