@@ -1,3 +1,15 @@
+## Table of contents
+
+- [General rules]()
+    + [Abbreviations and acronyms](#abbreviations-and-acronyms)
+    + [Capitalization](#capitalization)
+    + [Footnotes](#footnotes)
+    + [Hyperlinks](#hyperlinks)
+    + [Numbers](#numbers)
+    + [Punctuation](#punctuation)
+- [Specific words and phrases](#specific-words-and-phrases)
+    + [Company names](#company-names)
+
 ## General rules
 
 ### Abbreviations and acronyms
