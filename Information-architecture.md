@@ -1,10 +1,76 @@
-*Revised sitemap, June 2016*
+## Proposed sitemap revisions (June 2016)
 
-### Home
+No change to main nav items, which will continue to be HOME, ABOUT USEITI, HOW IT WORKS, EXPLORE DATA, and CASE STUDIES. Most changes will be within HOW IT WORKS and EXPLORE DATA:
 
+### Explore Data
 
+Explore revenue, production, disbursements, and economic impact by location.
+
+  * **National profile page**
+    * Federal revenue by location
+    * All lands and waters production
+    * Federal lands and waters production
+    * Disbursements
+    * GDP
+    * Jobs
+    * Exports
+  * **State/offshore profile pages**
+    * Land ownership
+    * Process
+      * State regulations (for 18 states)
+    * Revenue
+      * Federal revenue by location
+    * Production
+      * All lands and waters production
+      * Federal lands and waters production
+    * Economic impact
+      * Jobs
+      * GDP
+      * Exports
+    * Disbursements
+
+### How it works
+
+**Who owns land and natural resources in the United States?**
+
+  * Ownership [how-it-works/ownership/](https://useiti.doi.gov/how-it-works/ownership/)
+
+**What are the federal laws and regulations governing natural resources in the United States?**
+
+  * Federal laws and regulations [how-it-works/federal-laws/](https://useiti.doi.gov/how-it-works/federal-laws/)
+  * Federal reforms [how-it-works/federal-reforms/](https://useiti.doi.gov/how-it-works/federal-reforms/)
+
+**How do natural resources result in federal revenue?**
+
+  * Production [how-it-works/production/](https://useiti.doi.gov/how-it-works/production/) [maybe move all resource-specific info to diving graphics?]
+    * Oil & gas — Offshore [how-it-works/offshore-oil-gas/](https://useiti.doi.gov/how-it-works/offshore-oil-gas/)
+      * Onshore [how-it-works/onshore-oil-gas/](https://useiti.doi.gov/how-it-works/onshore-oil-gas/)
+    * Coal [how-it-works/coal/](https://useiti.doi.gov/how-it-works/coal/)
+    * Nonenergy minerals [how-it-works/minerals/](https://useiti.doi.gov/how-it-works/minerals/)
+    * Renewable energy — Onshore [how-it-works/onshore-renewables/](https://useiti.doi.gov/how-it-works/onshore-renewables/)
+      * Offshore [how-it-works/offshore-renewables/](https://useiti.doi.gov/how-it-works/offshore-renewables/)
+
+  * Revenues [how-it-works/revenues/](https://useiti.doi.gov/how-it-works/revenues/)
+    * Federal revenue by company [explore/federal-revenue-by-company/](https://useiti.doi.gov/explore/federal-revenue-by-company/)
+    * Corporate income tax [explore/corporate-income-tax/](https://useiti.doi.gov/explore/corporate-income-tax/)
+    * Abandoned Mine Lands fees
+    * Coal Excise Taxes
+
+**How does the United States ensure accuracy and accountability in natural resource revenues?**
+
+  * Accounting process
+  * Reconciliation [explore/reconciliation/](https://useiti.doi.gov/explore/reconciliation/)
+
+**How is natural resource extraction governed in U.S. states and on  tribal lands?**
+
+  * State laws, regulations, and info [how-it-works/state-laws-and-regulations/](https://useiti.doi.gov/how-it-works/state-laws-and-regulations/)
+  * Links to opt-in states
+  * Tribal laws, regulations, and info [how-it-works/tribal-laws-and-regulations/](https://useiti.doi.gov/how-it-works/tribal-laws-and-regulations/)
+  * Opt-in tribal data
 
 ***
+
+## Initial IA notes (December 2015)
 
 This document notes how each section of the Executive Summary initially mapped to the website, and was originally based on the cards listed on [this story board](https://michelle.storiesonboard.com/m/eiti-version-next). We aren't maintaining this document as page numbers change (in subsequent versions of the PDF) or as we adjust content to respond to user feedback; this is primarily a record of our process.
 
