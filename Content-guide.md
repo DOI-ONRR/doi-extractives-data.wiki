@@ -76,6 +76,8 @@
 
 **hardrock minerals**, not hard rock minerals
 
+**Independent Administrator**: include glossary link on first mention, and avoid using IA unless it's mentioned many times on one page
+
 **lease holder**, not lessee
 
 **Margin of Variance**
