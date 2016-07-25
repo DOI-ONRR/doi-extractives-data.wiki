@@ -75,6 +75,8 @@
 
 **forests**, not timber
 
+**government**: do not capitalize
+
 **hardrock minerals**, not hard rock minerals
 
 **Independent Administrator**: include glossary link on first mention, and avoid using IA unless it's mentioned many times on one page
@@ -105,13 +107,15 @@
 * corporate income taxes (never just _federal revenues_, since this can include DOI revenues)
 * DOI revenues (never just _revenues_ or _federal revenues_, since this can include corporate income taxes)
 
+**state**
+
 **subnational**, not sub-national
 
 **surface mining** or **subsurface mining**, not underground mining (when discussing types of mines, “open pits” and “underground” are acceptable)
 
 **U.S.**, not US. Abbreviate except on the homepage and site header.
 
-**U.S. Government**
+**U.S. government**
 
 **USEITI**: no periods or spaces
 
