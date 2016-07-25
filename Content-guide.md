@@ -20,7 +20,7 @@
 
 ### Capitalization
 
-- Use title case for page titles (h1).
+- Use title case for page titles and brief h1s (use sentence case if the title of a page is a full-length sentences with punctuation).
 - Use sentence case for other titles, headings, and subheadings (h2-h4).
 - Unless starting a sentence, do not capitalize “the” before a proper noun. For example: the Department of the Interior.
 - Do not capitalize the words _state_, _county_, or _borough_ unless part of a full proper name (e.g., the State of Wyoming).
