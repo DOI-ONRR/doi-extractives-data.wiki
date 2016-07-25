@@ -39,9 +39,8 @@
 ### Numbers
 
 - Write out “million” and “billion” (e.g., $2.4 billion).
-- When a number begins a sentence, write it out.
-- When a percentage begins a sentence, write out “percent.” Otherwise, use a % sign.
-- All other times, write out numbers ten and below, and use numerals for numbers above ten.
+- Use numerals to represent numbers, except for ordinals (e.g., "third").
+- Use the % sign instead of spelling out "percent."
 - 10-day is fine for numbers that are adjectives.
 - Abbreviate fiscal year as FY. Include a space between FY and the four digit year: FY 2013.
 
