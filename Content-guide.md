@@ -85,10 +85,11 @@
 
 **Multi-Stakeholder Group** (MSG): always spell out on first use
 
-**natural resource**, not commodity, resource, or sector
+**natural resource**, not resource, sector, or extractive
 
 * the three broad categories of natural resources are: fossil fuels, renewables, and nonenergy minerals
 * nonenergy minerals may refer to hardrock mining or locatable hardrock mining for specificity
+* "product" or "commodity" may be used to refer to more specific products that result from natural resource extraction (e.g., "natural gas liquids")
 
 **offshore** or federal waters (not federal lands or federal sealands), or the Outer Continental Shelf
 
