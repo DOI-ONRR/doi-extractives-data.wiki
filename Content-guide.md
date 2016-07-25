@@ -39,7 +39,8 @@
 ### Numbers
 
 - Write out “million” and “billion” (e.g., $2.4 billion).
-- Use numerals to represent numbers, except for ordinals (e.g., "third").
+- Spell out numbers under ten in running text, as well as ordinals (e.g., "third").
+- Use numerals to represent all numbers over ten, and any numbers representing data (e.g. in automatically-generated sentences, charts, or tables)
 - Use the % sign instead of spelling out "percent."
 - 10-day is fine for numbers that are adjectives.
 - Abbreviate fiscal year as FY. Include a space between FY and the four digit year: FY 2013.
