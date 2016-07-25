@@ -12,6 +12,8 @@
 
 ## General rules
 
+When in doubt, follow the [AP Stylebook](http://www.apstylebook.com/online/) unless specified here.
+
 ### Abbreviations and acronyms
 
 - For acronyms that are more than three words long or used more than three times on a page, use the full term on first mention, with the acronym in parentheses, and use the acronym on subsequent mentions.
