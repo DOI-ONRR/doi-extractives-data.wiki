@@ -138,7 +138,7 @@ Definitions are stored in `/_data/terms.yml`.
 
 There are 4 different variations of the markdown syntax that connects a word or phrase to the glossary:
 
-- If the displayed text is exactly the same as the glossary term text: `{{ "text" | term }}`
-- If the displayed text is different from the glossary term: `{{ "text" | term:"different text" }}`
-- If the displayed text is exactly the same as the glossary term text AND directly followed by punctuation: `{{ "text" | term_end }}` (this corrects the spacing so there isn't a strange gap)
-- If the displayed text is different from the glossary term AND is directly followed by punctuation: `{{ "text" | term_end:"different text" }}`
+- If displayed text exactly matches the glossary term: `{{ "text" | term }}`
+- If displayed text is different from the glossary term: `{{ "text" | term:"different text" }}`
+- If displayed text exactly matches the glossary term AND is followed by punctuation: `{{ "text" | term_end }}.` (this corrects the spacing so there isn't a strange gap)
+- If displayed text is different from the glossary term AND is followed by punctuation: `{{ "text" | term_end:"different text" }}.`
