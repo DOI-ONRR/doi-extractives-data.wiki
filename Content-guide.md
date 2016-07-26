@@ -130,3 +130,15 @@ When in doubt, follow the [AP Stylebook](http://www.apstylebook.com/online/) unl
 - Exxon Mobil Corporation
 - Freeport-McMoRan Inc.
 
+## USEITI-specific Markdown syntax and notes on maintaining content
+
+### Glossary terms
+
+Definitions are stored in `/_data/terms.yml`.
+
+There are 4 different variations of the markdown syntax that connects a word or phrase to the glossary:
+
+- If the displayed text is exactly the same as the glossary term text: `{{ "text" | term }}`
+- If the displayed text is different from the glossary term: `{{ "text" | term:"different text" }}`
+- If the displayed text is exactly the same as the glossary term text AND directly followed by punctuation: `{{ "text" | term_end }}` (this corrects the spacing so there isn't a strange gap)
+- If the displayed text is different from the glossary term AND is directly followed by punctuation: `{{ "text" | term_end:"different text" }}`
