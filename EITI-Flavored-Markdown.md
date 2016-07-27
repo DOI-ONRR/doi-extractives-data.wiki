@@ -95,8 +95,8 @@ nav_items:
 ---
 ```
 
-#### Connect the nav_item to content on the page:
-1. Add a `<h1>`, `<h2>`, or `<h3>` tag (or equivalent markdown) with text that matches the `name` property of a `nav_item` specified in the yml frontmatter. Jekyll will render the heading tag with an id that is a lowercase and snake case version of the text content of that heading. `<h2>Nav item name</h2>` will become `<h2 id="nav-item-name">Nav item name</h2>, for instance.
+#### Connect the nav_items or subnav_items to content on the page:
+1. Add a `<h1>`, `<h2>`, or `<h3>` tag (or equivalent markdown) with text that matches the `name` property of a `nav_item` specified in the yml frontmatter. Jekyll will render the heading tag with an id that is a lowercase and snake case version of the text content of that heading. `<h2>Nav item name</h2>` will become `<h2 id="nav-item-name">Nav item name</h2>`, for instance.
 ```
 <h2>Nav item name</h2>
 ## Nav item name
