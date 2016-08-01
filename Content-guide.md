@@ -127,7 +127,7 @@ When in doubt, follow the [AP Stylebook](http://www.apstylebook.com/online/) unl
 
 - ASARCO LLC
 - Chevron Corporation
-- Exxon Mobil Corporation
+- ExxonMobil Corporation
 - Freeport-McMoRan Inc.
 
 ## USEITI-specific Markdown syntax and notes on maintaining content
