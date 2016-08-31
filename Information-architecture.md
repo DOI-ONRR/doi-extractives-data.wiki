@@ -31,7 +31,7 @@ Most changes will be within **How it Works** and **Explore Data**:
   * State laws, regulations, and info [how-it-works/state-laws-and-regulations/](https://useiti.doi.gov/how-it-works/state-laws-and-regulations/)
   * Links to opt-in states
   * Tribal laws, regulations, and info [how-it-works/tribal-laws-and-regulations/](https://useiti.doi.gov/how-it-works/tribal-laws-and-regulations/)
-  * Opt-in tribal data
+  * ~Opt-in tribal data~ _Not available for 2016_
 
 ### Explore Data
 
