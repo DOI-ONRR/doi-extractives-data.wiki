@@ -22,8 +22,8 @@ Most changes will be within **How it Works** and **Explore Data**:
   * Revenues [how-it-works/revenues/](https://useiti.doi.gov/how-it-works/revenues/)
     * Federal revenue by company [explore/federal-revenue-by-company/](https://useiti.doi.gov/explore/federal-revenue-by-company/)
     * Corporate income tax [explore/corporate-income-tax/](https://useiti.doi.gov/explore/corporate-income-tax/)
-    * Abandoned Mine Lands fees
-    * Coal Excise Taxes
+    * Abandoned Mine Lands Reclamation Program /how-it-works/aml-reclamation-program/
+    * Coal Excise Taxes how-it-works/coal-excise-tax/
 * **How does the United States ensure accuracy and accountability in natural resource revenues?**
   * Accounting process
   * Reconciliation [explore/reconciliation/](https://useiti.doi.gov/explore/reconciliation/)
