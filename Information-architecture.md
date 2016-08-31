@@ -25,7 +25,7 @@ Most changes will be within **How it Works** and **Explore Data**:
     * Abandoned Mine Land Reclamation Program /how-it-works/aml-reclamation-program/
     * Coal Excise Taxes how-it-works/coal-excise-tax/
 * **How does the United States ensure accuracy and accountability in natural resource revenues?**
-  * Accounting process
+  * Accounting process how-it-works/oversight/
   * Reconciliation [explore/reconciliation/](https://useiti.doi.gov/explore/reconciliation/)
 * **How is natural resource extraction governed in U.S. states and on  tribal lands?**
   * State laws, regulations, and info [how-it-works/state-laws-and-regulations/](https://useiti.doi.gov/how-it-works/state-laws-and-regulations/)
