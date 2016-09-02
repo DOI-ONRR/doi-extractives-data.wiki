@@ -68,19 +68,19 @@ This is where we're organizing information about the data. When we're done, ther
 
 ## <a name="federal-production" href="https://useiti.doi.gov/explore/federal-production">Production on Federal Lands and Waters</a>
 1. Production data details the actual commodity volumes *produced* by the companies that extract natural resources on federal land and waters.
-1. Like [revenue](#revenue), production figures come from [ONRR] in two CSV files:
-  * One for onshore production (counties)
-  * Another for offshore production ([offshore areas](#offshore-areas))
+1. Production figures come from [ONRR] in one excel file
 1. Source files include the following columns:
-  * Calendar year (2004-2013)
-  * Geographic area
-  * Commodity
-  * Volume type
+  * Calendar year (2006-2015)
   * Product (typically with units in parentheses, e.g. `Fuel Gas (mcf)` or `Oil (bbl)`)
-  * Sales volume (in product-specific units)
+  * State/Offshore Region
+  * FIPS Code
+  * CPS/Planning Area
+  * Production volume (in product-specific units)
+  * Onshore/Offshore
+  * Category
 1. Revenue is organized geographically:
   * Onshore by state and county
-  * Offshore by region, planning area, and protraction
+  * Offshore by region, planning area
 1. Gotchas:
   * Production volumes can't be summed up across products because they're each measured in different units and have different uses.
   * Some data is withheld at the county level (for example, where there is only one mine per county)
