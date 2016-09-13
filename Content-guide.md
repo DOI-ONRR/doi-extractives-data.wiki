@@ -77,6 +77,8 @@ When in doubt, follow the [AP Stylebook](http://www.apstylebook.com/online/) unl
 
 **forests**, not timber
 
+**general fund**, unless referring to the federal General Fund of the Treasury
+
 **government**: do not capitalize
 
 **hardrock minerals**, not hard rock minerals
