@@ -55,6 +55,8 @@ When in doubt, follow the [AP Stylebook](http://www.apstylebook.com/online/) unl
 
 ## Specific words and phrases
 
+**Alaska Native**, not Alaskan Native
+
 **department**, not dept.
 
 **EITI Standard**
