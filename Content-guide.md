@@ -38,7 +38,7 @@ When in doubt, follow the [AP Stylebook](http://www.apstylebook.com/online/) unl
 ### Glossary items
 
 - For most terms with associated acronyms or abbreviations, include the full term *and* abbreviation in the term listing (e.g. `Multi-Stakeholder Group (MSG)`).
-- In general, we don't define agency names. For some acronyms commonly used to refer to agencies that may be unfamiliar to users, use the acronym as the full term listing (e.g. `OSMRE`) but spell out the full agency title within the term .definition
+- In general, we don't define agency names, but for acronyms commonly used to refer to agencies that may be unfamiliar to users, we do define the acronym. In those cases, use the acronym as the full term listing (e.g. `OSMRE`) but spell out the full agency title within the term definition.
 
 ### Hyperlinks
 
