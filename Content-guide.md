@@ -4,6 +4,7 @@
     + [Abbreviations and acronyms](#abbreviations-and-acronyms)
     + [Capitalization](#capitalization)
     + [Footnotes](#footnotes)
+    + [Glossary items](#glossary-items)
     + [Hyperlinks](#hyperlinks)
     + [Numbers](#numbers)
     + [Punctuation](#punctuation)
@@ -33,6 +34,11 @@ When in doubt, follow the [AP Stylebook](http://www.apstylebook.com/online/) unl
 - Do not include a period at the end of the citation.
 - Use p. for page numbers, not pg.
 - Use Ibid. to indicate that a reference is the same as the prior note.
+
+### Glossary items
+
+- For most terms with associated acronyms or abbreviations, include the full term *and* abbreviation in the term listing (e.g. `Multi-Stakeholder Group (MSG)`).
+- In general, we don't define agency names. For some acronyms commonly used to refer to agencies that may be unfamiliar to users, use the acronym as the full term listing (e.g. `OSMRE`) but spell out the full agency title within the term .definition
 
 ### Hyperlinks
 
