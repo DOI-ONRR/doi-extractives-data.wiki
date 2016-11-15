@@ -124,10 +124,17 @@ This is where we're organizing information about the data. When we're done, ther
   * An abbreviation describing the commodity
   * The value ($) and share (%) of state exports for each year from 2011-2014, each expressed as a separate column (e.g. `val2011`, `share14`)
   * A column labeled "change", which *appears* to be the percent difference between the 2011 and 2014 numbers, but isn't.
-1. This data is only organized by state (no counties, no offshore areas.)
+1. This data is only organized by state (no counties, no offshore areas)
 1. Gotchas:
-  * We've had to determine which [HS6] codes map to the commodities that we care about, which is difficult, and probably means that we've got gaps in our data.
-  * The data is only available from 2011 to 2014.
+  * We've had to determine which [HS6] codes map to the commodities that we care about, which is difficult, and probably means that we've got gaps in our data. Here is the mapping we're using as of November 2016:
+      - 2601 — Iron
+      - 2603 — Copper
+      - 261690 — Gold
+      - All others that begin with 25, 26, or 28 — Nonenergy minerals
+      - 2701 — Coal
+      - 2709, 2710, 2712, 2713, 2714, 2715 — Oil
+      - 2711 — Gas
+      - We are not including HS codes in the 70s series
   * Because the data only lists the top 25 commodities, it's very likely that there is *some* data for many natural resources in most states, but most of it will appear as zero.
 
 
