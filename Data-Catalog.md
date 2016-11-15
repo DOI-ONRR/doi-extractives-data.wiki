@@ -58,7 +58,7 @@ This is where we're organizing information about the data. When we're done, ther
   * Source (onshore or offshore)
   * State (where `fund` === `state`)
   * Total ($)
-1. We have 2012 and 2013 data.
+1. We have 2012 through 2015 data.
 1. Gotchas
   * Since the buckets of money are mostly legislated amounts, the difference between years is negligible and comparisons across years does not add much value.
   * One tricky point of policy is that for the Land and Water Conservation Act, the bucket amount is legislated, but must be approved for spend by Congress every year. It does not always get approved to their bucket is not a true representation of $$s-to-conservation.
