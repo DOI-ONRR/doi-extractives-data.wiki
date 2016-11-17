@@ -151,6 +151,9 @@ _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/
   * To get renewables, you have to look in a different NAICS sector, 22 for Utilities instead of 21 for Mining. Renewable codes are: Solar 221114, Wind 221115, Geothermal 221116.
   * To get nonrenewable subindustries, use 21 for Mining as the overarching category. Within Mining, these codes are mutually exclusive and address relevant subindustries: Oil and Gas 211, Coal 2121, Iron 21221, Gold 212221, Copper and Nickel 212234. To get a nonenergy mineral total, add Metal Ore Mining 2122 and Nonmetallic Mineral Mining and Quarrying 2123. 
   * In the county level extractive industry wide number, need to decide whether to include renewables, which won't be included in self-employment and some other data sources. Given that renewables are only a few thousand people nationally, may not be worth it to try and figure it out at the county level.
+1. Related discussion in issues:
+  * [Tracking down bugs in jobs data display, #1092](https://github.com/18F/doi-extractives-data/issues/1092). In particular, [discussion starting here](https://github.com/18F/doi-extractives-data/issues/1092#issuecomment-164752447) on MSG decisions around what to include.
+  * [Making clear that one type of jobs data is county-level, but the other isn't, #1492](https://github.com/18F/doi-extractives-data/issues/1462)
 
 ## <a name="self-employment" href="https://useiti.doi.gov/explore/jobs">Self-Employment</a>
 1. This data describes the number of people (full-time and part-time) that are self-employed in natural resource extraction. Self-employed people don't receive wages/salary from a company because they own the company, either as a sole proprietor, in a partnership, or in a small business.
