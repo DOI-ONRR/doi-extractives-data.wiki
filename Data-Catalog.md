@@ -244,7 +244,7 @@ Type | Source | Commodities | Geography | Years
   * The `IndustryDescription` JSON key is misspelled as `IndustrYDescription`. Our JavaScript [accounts for this](https://github.com/18F/doi-extractives-data/blob/037ba8dca98b6cc35769328f5da1f1ead6c91bfd/data/bin/get-bea-data.js#L102) and should continue working if they fix the typo.
 
 
-### <a name="other"></a>Other Useful Information
+## <a name="other"></a>Other Useful Information
 
 ##### Offshore Areas
 Offshore areas are managed by the Bureau of Ocean Energy Management, or [BOEM]. Offshore areas are divided into four primary **regions**:
