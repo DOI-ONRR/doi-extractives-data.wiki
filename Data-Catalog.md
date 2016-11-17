@@ -64,6 +64,10 @@ Type | Source | Commodities | Geography | Years
 ## <a name="disbursements" href="https://useiti.doi.gov/explore/disbursements">Disbursements</a>
 _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types._
 
+Type | Source | Commodities | Geography | Years
+:--- | :----- | :---------- | :-------- | :----
+[Disbursements](Data-Catalog#-disbursements) | ONRR | _n/a_ | states + funds without geography | 2012-2013
+
 1. This is the amount of money earned from extraction on federal lands disbursed to various legislated funds.
 1. This is provided by ONRR.
 1. Source columns include: 
