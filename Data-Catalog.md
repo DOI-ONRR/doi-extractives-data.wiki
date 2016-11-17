@@ -13,9 +13,6 @@ _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/
 Type | Source | Commodities | Geography | Years
 :--- | :----- | :---------- | :-------- | :----
 [Federal Revenue by Location](Data-Catalog#federal-revenue) | ONRR | _all_ | states, counties, offshore | 2006-2015
-[Federal Revenue by Company](Data-Catalog#company-revenue) | ONRR & IA | _all_ for ONRR, _none_ for IA | none | 2013-2015
-
-
 
 1. DOI Revenue data describes federal revenue from natural resource extraction on federal land and waters.
   * Revenues are measured in US dollars, and are collected on a calendar year basis.
