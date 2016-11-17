@@ -8,7 +8,7 @@ This is where we're organizing information about the data. When we're done, ther
 
 
 ## <a name="federal-revenue" href="https://useiti.doi.gov/explore/federal-revenue-by-location">Federal Revenue by Location</a>
-Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types.
+_Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types._
 1. DOI Revenue data describes federal revenue from natural resource extraction on federal land and waters.
   * Revenues are measured in US dollars, and are collected on a calendar year basis.
   * They relate to both onshore (counties) and [offshore areas](#offshore-areas).
