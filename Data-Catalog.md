@@ -172,6 +172,12 @@ Type | Source | Commodities | Geography | Years
       - 2711 — Gas
       - We are not including HS codes in the 70s series
   * Because the data only lists the top 25 commodities, it's very likely that there is *some* data for many natural resources in most states, but most of it will appear as zero.
+1. Related discussion in issues:
+  * [Mapping HS6 codes to mineral commodities, #517](https://github.com/18F/doi-extractives-data/issues/517)
+  * [More detailed explanation of top 25 impacts on data, #605](https://github.com/18F/doi-extractives-data/issues/605)
+  * [Discussion about removing national exports from site and related data limitations, #948](https://github.com/18F/doi-extractives-data/issues/948)
+  * [More discussion on how to implement and explain what the exports data actually shows, #1376](https://github.com/18F/doi-extractives-data/issues/1376)
+  * [Final HS6 code mapping, #2031](https://github.com/18F/doi-extractives-data/issues/2031)
 
 
 ## <a name="salary-employment" href="https://useiti.doi.gov/explore/jobs">Wage and Salary Employment</a>
@@ -192,6 +198,7 @@ Type | Source | Commodities | Geography | Years
   * To get nonrenewable subindustries, use 21 for Mining as the overarching category. Within Mining, these codes are mutually exclusive and address relevant subindustries: Oil and Gas 211, Coal 2121, Iron 21221, Gold 212221, Copper and Nickel 212234. To get a nonenergy mineral total, add Metal Ore Mining 2122 and Nonmetallic Mineral Mining and Quarrying 2123. 
   * In the county level extractive industry wide number, need to decide whether to include renewables, which won't be included in self-employment and some other data sources. Given that renewables are only a few thousand people nationally, may not be worth it to try and figure it out at the county level.
 1. Related discussion in issues:
+  * [Original thought on NAICS codes, #646](https://github.com/18F/doi-extractives-data/issues/646)
   * [Differences between BLS and BEA wage and salary data, #923](https://github.com/18F/doi-extractives-data/issues/923)
   * [Tracking down bugs in jobs data display, #1092](https://github.com/18F/doi-extractives-data/issues/1092). In particular, [discussion starting here](https://github.com/18F/doi-extractives-data/issues/1092#issuecomment-164752447) on MSG decisions around what to include.
   * [Making clear that one type of jobs data is county-level, but the other isn't, #1492](https://github.com/18F/doi-extractives-data/issues/1462)
