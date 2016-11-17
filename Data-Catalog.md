@@ -179,7 +179,7 @@ _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/
 
 Type | Source | Commodities | Geography | Years
 :--- | :----- | :---------- | :-------- | :----
-[Wage & Salary Employment](Data-Catalog#salary-employment) | BLS | **State.** Oil and gas (211), coal (2121), iron (21221), gold (212221), copper (212234), solar (221114), wind(221115), geothermal (221116) . _**County.** one category called 'extractive industries' (21) that includes everything but renewables, though you could add renewables manually. Not in MVP._ | states, _counties_ | 2006-2015
+[Wage & Salary Employment](Data-Catalog#salary-employment) | BLS | **State.** Oil and gas (211), coal (2121), iron (21221), gold (212221), copper (212234), solar (221114), wind(221115), geothermal (221116) . **County.** one category called 'extractive industries' (21) that includes everything but renewables, though you could add renewables manually. | states (with commodities), counties (no commodities) | 2006-2015
 
 1. This data describes the number of people (full-time and part-time) employed in natural resource extraction that receive wages or salaries from companies.
 1. It comes from the Bureau of Labor Statistics, or [BLS], specifically the Quarterly Census of Employment and Wages. The best way to get this data is from this page: http://www.bls.gov/cew/datatoc.htm and to download CSVs single files annual averages (you will need to load titles). 
