@@ -38,6 +38,10 @@ Type | Source | Commodities | Geography | Years
 ## <a name="company-revenue" href="https://useiti.doi.gov/explore/federal-revenue-by-company">Federal Revenues by Company</a>
 _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types._
 
+Type | Source | Commodities | Geography | Years
+:--- | :----- | :---------- | :-------- | :----
+[Federal Revenue by Company](Data-Catalog#company-revenue) | ONRR & IA | _all_ for ONRR, _none_ for IA | none | 2013-2015
+
 1. This is revenue data by company as received by the US government
 1. We get this data from [ONRR]
 1. The data on the beta site contained:
