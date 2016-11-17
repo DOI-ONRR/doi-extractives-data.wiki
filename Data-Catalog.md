@@ -66,7 +66,7 @@ _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/
 
 Type | Source | Commodities | Geography | Years
 :--- | :----- | :---------- | :-------- | :----
-[Disbursements](Data-Catalog#-disbursements) | ONRR | _n/a_ | states + funds without geography | 2012-2013
+[Disbursements](Data-Catalog#-disbursements) | ONRR | _n/a_ | Depends on fund, mostly by state | 2012-2013
 
 1. This is the amount of money earned from extraction on federal lands disbursed to various legislated funds.
 1. This is provided by ONRR.
@@ -86,6 +86,10 @@ Type | Source | Commodities | Geography | Years
 
 ## <a name="federal-production" href="https://useiti.doi.gov/explore/federal-production">Production on Federal Lands and Waters</a>
 _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types._
+
+Type | Source | Commodities | Geography | Years
+:--- | :----- | :---------- | :-------- | :----
+[Federal Production](Data-Catalog#federal-production) | ONRR | _all_ | states, counties, offshore | 2006-2015
 
 1. Production data details the actual commodity volumes *produced* by the companies that extract natural resources on federal land and waters.
 1. Production figures come from [ONRR] in one excel file
@@ -107,6 +111,10 @@ _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/
 
 ## <a name="all-production" href="https://useiti.doi.gov/explore/all-lands-production">Production on All Lands and Waters</a>
 _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types._
+
+Type | Source | Commodities | Geography | Years
+:--- | :----- | :---------- | :-------- | :----
+[All-lands Production](Data-Catalog#all-production) | EIA | oil, gas, coal, renewables | states, counties (for coal) | 2006-2015
 
 1. This is historical production data by state (and county for coal) and offshore area for coal, oil, gas and renewables. We have data for calendar years 2004 through 2013. This data is different than the previous category in that it doesn't matter who owns the land/water/resources. This data includes the previous category, Production on Federal Lands and Waters. 
 1. The data goes down to the state level, with the exception of Coal, which goes down to the county level.
@@ -141,6 +149,10 @@ _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/
 ## <a name="exports" href="https://useiti.doi.gov/explore/exports">Exports</a>
 _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types._
 
+Type | Source | Commodities | Geography | Years
+:--- | :----- | :---------- | :-------- | :----
+[Exports](Data-Catalog#exports) | Census | _some_ | states | 2012-2015
+
 1. Exports data describes the amount of money earned in each state, expressed in terms of US dollars and each state's share of economic exports. 
 1. The data comes from [US Census](https://www.census.gov/foreign-trade/statistics/state/data/index.html) in Excel format, and lists the top 25 exports for each state from 2011-2014 by [HS6 code][HS6].
 1. The source data has one row per state and "rank" (0-25), each with:
@@ -165,6 +177,10 @@ _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/
 ## <a name="salary-employment" href="https://useiti.doi.gov/explore/jobs">Wage and Salary Employment</a>
 _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types._
 
+Type | Source | Commodities | Geography | Years
+:--- | :----- | :---------- | :-------- | :----
+[Wage & Salary Employment](Data-Catalog#salary-employment) | BLS | **State.** Oil and gas (211), coal (2121), iron (21221), gold (212221), copper (212234), solar (221114), wind(221115), geothermal (221116) . _**County.** one category called 'extractive industries' (21) that includes everything but renewables, though you could add renewables manually. Not in MVP._ | states, _counties_ | 2006-2015
+
 1. This data describes the number of people (full-time and part-time) employed in natural resource extraction that receive wages or salaries from companies.
 1. It comes from the Bureau of Labor Statistics, or [BLS], specifically the Quarterly Census of Employment and Wages. The best way to get this data is from this page: http://www.bls.gov/cew/datatoc.htm and to download CSVs single files annual averages (you will need to load titles). 
 1. Use Annual Average Employment, not Quarterly numbers
@@ -182,6 +198,10 @@ _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/
 ## <a name="self-employment" href="https://useiti.doi.gov/explore/jobs">Self-Employment</a>
 _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types._
 
+Type | Source | Commodities | Geography | Years
+:--- | :----- | :---------- | :-------- | :----
+[Self-Employment](Data-Catalog#self-employment) | BEA | one category called 'extractive industries' (21) that includes everything but renewables | states | 2006-2015
+
 1. This data describes the number of people (full-time and part-time) that are self-employed in natural resource extraction. Self-employed people don't receive wages/salary from a company because they own the company, either as a sole proprietor, in a partnership, or in a small business.
 1. It comes from the Bureau of Economic Analysis, or [BEA], but must be calculated, by subtracting SA27N Full- and Part-Time Wage and Salary Employment by NAICS Industry from SA25N Full- and Part-Time Employment by NAICS Industry. These tables are available [here](http://www.bea.gov/itable/iTable.cfm?ReqID=70&step=1#reqid=70&step=1&isuri=1). Once on that page, click on "Annual State Personal Income and Employment" and use tables SA27N and SA25N within that section.
 1. At the state level provide a total for NAICS 21, Mining, the equivalent of extractive industries, do not break out by sub-category/natural resource type, because it won't align neatly with categories. At the county level, do not provide self-employment data, because one of the tables is not available.
@@ -190,6 +210,10 @@ _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/
 
 ## <a name="gdp" href="https://useiti.doi.gov/explore/gdp">GDP</a>
 _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types._
+
+Type | Source | Commodities | Geography | Years
+:--- | :----- | :---------- | :-------- | :----
+[GDP](Data-Catalog#gdp) | BEA | one category called 'extractive industries' that includes everything but renewables | states | 2006-2015
 
 1. This data describes the contribution of natural resource extraction activities to national and state-level economic "size", or [gross domestic product][GDP], measured in US dollars.
 1. The data comes from the US Bureau of Economic Analysis, or [BEA], and is accessed via [their API](http://www.bea.gov/API/signup/index.cfm) ([user guide](http://www.bea.gov/API/bea_web_service_api_user_guide.htm)).
