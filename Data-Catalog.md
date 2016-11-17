@@ -246,7 +246,7 @@ Type | Source | Commodities | Geography | Years
 
 ## <a name="other"></a>Other Useful Information
 
-##### Offshore Areas
+### Offshore Areas
 Offshore areas are managed by the Bureau of Ocean Energy Management, or [BOEM]. Offshore areas are divided into four primary **regions**:
 
 ![a map of BOEM offshore regions](http://www.boem.gov/uploadedImages/BOEM/Oil_and_Gas_Energy_Program/Resource_Evaluation/MapofOCSRegions.jpg)
