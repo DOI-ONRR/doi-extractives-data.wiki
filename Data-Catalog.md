@@ -196,6 +196,7 @@ Type | Source | Commodities | Geography | Years
   * [Differences between BLS and BEA wage and salary data, #923](https://github.com/18F/doi-extractives-data/issues/923)
   * [Tracking down bugs in jobs data display, #1092](https://github.com/18F/doi-extractives-data/issues/1092). In particular, [discussion starting here](https://github.com/18F/doi-extractives-data/issues/1092#issuecomment-164752447) on MSG decisions around what to include.
   * [Making clear that one type of jobs data is county-level, but the other isn't, #1492](https://github.com/18F/doi-extractives-data/issues/1462)
+  * If we do decide to add renewable commodities (wind, solar, geothermal) later, we will need to pull in the corresponding NAICS code CSVs from the bulk data downloads and add those counts to the extractives totals. See [issue #2168](https://github.com/18F/doi-extractives-data/issues/2168) for more info.
 
 ## <a name="self-employment" href="https://useiti.doi.gov/explore/jobs">Self-Employment</a>
 _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types._
@@ -209,7 +210,6 @@ Type | Source | Commodities | Geography | Years
 1. At the state and county levels provide a total for NAICS 21 (Mining, the equivalent of extractive industries).
 1. Gotchas:
   * This data includes some double counting because people appear on multiple tax forms and the county for partnerships is a sample-based calculation. We should note that on the site.
-  * If we do decide to add renewable commodities (wind, solar, geothermal) later, we will need to pull in the corresponding NAICS code CSVs from the bulk data downloads and add those counts to the extractives totals. See [issue #2168](https://github.com/18F/doi-extractives-data/issues/2168) for more info.
 
 ## <a name="gdp" href="https://useiti.doi.gov/explore/gdp">GDP</a>
 _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types._
