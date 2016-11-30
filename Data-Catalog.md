@@ -162,14 +162,15 @@ Type | Source | Commodities | Geography | Years
   * A column labeled "change", which *appears* to be the percent difference between the 2011 and 2014 numbers, but isn't.
 1. This data is only organized by state (no counties, no offshore areas)
 1. Gotchas:
-  * We've had to determine which [HS6] codes map to the commodities that we care about, which is difficult, and probably means that we've got gaps in our data. Here is the mapping we're using as of November 2016:
-      - 2601 — Iron
-      - 2603 — Copper
-      - 261690 — Gold
+  * We've had to determine which [HS6] codes map to the commodities that we care about, which is difficult, and probably means that we've got gaps in our data. Here is [the mapping](https://github.com/18F/doi-extractives-data/blob/master/data/exports/parse-census-commodities.js#L34-L61) we're using as of November 2016:
+      - `260112`: Iron
+      - `2603`: Copper
+      - `261610`: Silver
+      - `261690`, `710811`, `710812`: Gold
+      - `2701`: Coal
+      - `2709`, `2710`, `2713`, `2714`, `2715`: Oil
+      - `2711`: Gas
       - All others that begin with 25, 26, or 28 — Nonenergy minerals
-      - 2701 — Coal
-      - 2709, 2710, 2712, 2713, 2714, 2715 — Oil
-      - 2711 — Gas
       - We are not including HS codes in the 70s series
   * Because the data only lists the top 25 commodities, it's very likely that there is *some* data for many natural resources in most states, but most of it will appear as zero.
 1. Related discussion in issues:
