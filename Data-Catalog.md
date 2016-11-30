@@ -186,18 +186,11 @@ _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/
 
 Type | Source | Commodities | Geography | Years
 :--- | :----- | :---------- | :-------- | :----
-[Wage & Salary Employment](Data-Catalog#salary-employment) | BLS | **State.** Oil and gas (211), coal (2121), iron (21221), gold (212221), copper (212234), solar (221114), wind(221115), geothermal (221116) . **County.** one category called 'extractive industries' (21) that includes everything but renewables, though you could add renewables manually. | states (with commodities), counties (no commodities) | 2006-2015
+[Wage & Salary Employment](Data-Catalog#salary-employment) | BLS | NAICS code 21 ("extractives industries") | states (with commodities), counties (no commodities) | 2006-2015
 
 1. This data describes the number of people (full-time and part-time) employed in natural resource extraction that receive wages or salaries from companies.
 1. It comes from the Bureau of Labor Statistics, or [BLS], specifically the Quarterly Census of Employment and Wages. The best way to get this data is from this page: http://www.bls.gov/cew/datatoc.htm and to download CSVs single files annual averages (you will need to load titles). 
 1. Use Annual Average Employment, not Quarterly numbers
-1. Geographic considerations:
-  * At the state level, break out by natural resource type, while at the county level, provide a total for extractive industries
-  * At the county level, do not break out by natural resource type because there are too many anomalies to get a 10 year trend. Instead, just provide one extractive industry wide number. 
-1. Gotchas:
-  * To get renewables, you have to look in a different NAICS sector, 22 for Utilities instead of 21 for Mining. Renewable codes are: Solar 221114, Wind 221115, Geothermal 221116.
-  * To get nonrenewable subindustries, use 21 for Mining as the overarching category. Within Mining, these codes are mutually exclusive and address relevant subindustries: Oil and Gas 211, Coal 2121, Iron 21221, Gold 212221, Copper and Nickel 212234. To get a nonenergy mineral total, add Metal Ore Mining 2122 and Nonmetallic Mineral Mining and Quarrying 2123. 
-  * In the county level extractive industry wide number, need to decide whether to include renewables, which won't be included in self-employment and some other data sources. Given that renewables are only a few thousand people nationally, may not be worth it to try and figure it out at the county level.
 1. Related discussion in issues:
   * [Original thought on NAICS codes, #646](https://github.com/18F/doi-extractives-data/issues/646)
   * [Differences between BLS and BEA wage and salary data, #923](https://github.com/18F/doi-extractives-data/issues/923)
@@ -213,9 +206,10 @@ Type | Source | Commodities | Geography | Years
 
 1. This data describes the number of people (full-time and part-time) that are self-employed in natural resource extraction. Self-employed people don't receive wages/salary from a company because they own the company, either as a sole proprietor, in a partnership, or in a small business.
 1. It comes from the Bureau of Economic Analysis, or [BEA], but must be calculated, by subtracting SA27N Full- and Part-Time Wage and Salary Employment by NAICS Industry from SA25N Full- and Part-Time Employment by NAICS Industry. These tables are available [here](http://www.bea.gov/itable/iTable.cfm?ReqID=70&step=1#reqid=70&step=1&isuri=1). Once on that page, click on "Annual State Personal Income and Employment" and use tables SA27N and SA25N within that section.
-1. At the state level provide a total for NAICS 21, Mining, the equivalent of extractive industries, do not break out by sub-category/natural resource type, because it won't align neatly with categories. At the county level, do not provide self-employment data, because one of the tables is not available.
+1. At the state and county levels provide a total for NAICS 21 (Mining, the equivalent of extractive industries).
 1. Gotchas:
   * This data includes some double counting because people appear on multiple tax forms and the county for partnerships is a sample-based calculation. We should note that on the site.
+  * If we do decide to add renewable commodities (wind, solar, geothermal) later, we will need to pull in the corresponding NAICS code CSVs from the bulk data downloads and add those counts to the extractives totals. See [issue #2168](https://github.com/18F/doi-extractives-data/issues/2168) for more info.
 
 ## <a name="gdp" href="https://useiti.doi.gov/explore/gdp">GDP</a>
 _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types._
