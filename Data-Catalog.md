@@ -20,13 +20,7 @@ Type | Source | Commodities | Geography | Years
 1. They come from the [Department of Interior]'s Office of Natural Resources Revenue, or [ONRR]. There are two files in CSV format:
   * County revenues (from which we can derive state revenues)
   * Offshore revenues (by region and planning area)
-1. Source columns include:
-  * Calendar year (2004-2013)
-  * Geographic area
-  * Commodity
-  * Revenue type
-  * Product
-  * Revenue total ($)
+1. See [the README](https://github.com/18F/doi-extractives-data/tree/master/data/revenue#readme) for information on source columns
 1. Revenue is organized geographically:
   * Onshore by state and county
   * Offshore by region, planning area, and protraction
@@ -94,7 +88,7 @@ Type | Source | Commodities | Geography | Years
 1. Production data details the actual commodity volumes *produced* by the companies that extract natural resources on federal land and waters.
 1. Production figures come from [ONRR] in one excel file
 1. Source files include the following columns:
-  * Calendar year (2006-2015)
+  * Calendar year
   * Product (typically with units in parentheses, e.g. `Fuel Gas (mcf)` or `Oil (bbl)`)
   * State/Offshore Region
   * FIPS Code
@@ -116,11 +110,11 @@ Type | Source | Commodities | Geography | Years
 :--- | :----- | :---------- | :-------- | :----
 [All-lands Production](Data-Catalog#all-production) | EIA | oil, gas, coal, renewables | states, counties (for coal) | 2006-2015
 
-1. This is historical production data by state (and county for coal) and offshore area for coal, oil, gas and renewables. We have data for calendar years 2004 through 2013. This data is different than the previous category in that it doesn't matter who owns the land/water/resources. This data includes the previous category, Production on Federal Lands and Waters. 
+1. This is historical production data by state (and county for coal) and offshore area for coal, oil, gas and renewables. This data is different than the previous category in that it doesn't matter who owns the land/water/resources. This data includes the previous category, Production on Federal Lands and Waters. 
 1. The data goes down to the state level, with the exception of Coal, which goes down to the county level.
 1. It comes from the Energy Information Agency, or [EIA].
 1. Source File include the following columns
-  * Year (2004-2013)
+  * Year
   * Region
   * Commodity
   * Volume (in product-specific units)
@@ -158,7 +152,7 @@ Type | Source | Commodities | Geography | Years
 1. The source data has one row per state and "rank" (0-25), each with:
   * The [HS6] code
   * An abbreviation describing the commodity
-  * The value ($) and share (%) of state exports for each year from 2011-2014, each expressed as a separate column (e.g. `val2011`, `share14`)
+  * The value ($) and share (%) of state exports for each year, expressed as a separate column (e.g. `val2011`, `share14`)
   * A column labeled "change", which *appears* to be the percent difference between the 2011 and 2014 numbers, but isn't.
 1. This data is only organized by state (no counties, no offshore areas)
 1. Gotchas:
