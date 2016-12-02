@@ -112,17 +112,7 @@ Type | Source | Commodities | Geography | Years
 1. This is historical production data by state (and county for coal) and offshore area for coal, oil, gas and renewables. This data is different than the previous category in that it doesn't matter who owns the land/water/resources. This data includes the previous category, Production on Federal Lands and Waters. 
 1. The data goes down to the state level, with the exception of Coal, which goes down to the county level.
 1. It comes from the Energy Information Agency, or [EIA].
-1. Source File include the following columns
-  * Year
-  * Region
-  * Commodity
-  * Volume (in product-specific units)
-  * Product (typically with units in parentheses, e.g. Fuel Gas (mcf) or Oil (bbl))
-1. Original data tables from EIA are:
-  * [Crude oil](http://www.eia.gov/dnav/pet/pet_crd_crpdn_adc_mbbl_a.htm)
-  * [Natural gas](http://www.eia.gov/dnav/ng/ng_prod_sum_a_epg0_fgw_mmcf_a.htm)
-  * [Coal](http://www.eia.gov/coal/data.cfm)
-  * [Renewables](http://www.eia.gov/electricity/data/browser/#/topic/0?agg=2,0,1&fuel=06fo&geo=g0fvvvvvvvvvo&sec=g&freq=A&start=2001&end=2014&ctype=linechart&ltype=pin&rtype=s&pin=&rse=0&maptype=0)
+1. Original data comes from the [EIA API](http://www.eia.gov/opendata/). See the [README](https://github.com/18F/doi-extractives-data/tree/dev/data/all-production#readme) and the [configuration file](https://github.com/18F/doi-extractives-data/blob/dev/data/all-production/config.yml) for more information on which tables we read and how.
 1. Gotchas:
   * With the exception of Renewables, Production volumes can't be summed up across products because they're each measured in different units and have different uses.
   * Renewables breaks down by natural resource type, but we don't have clear guidance from the MSG level of detail to show here. We have:
@@ -130,7 +120,6 @@ Type | Source | Commodities | Geography | Years
     * “All Other Renewables” includes Wind, Solar, Geothermal, and Biomass (total)
     * “Biomass (total)” includes Wood and wood-derived fuels and other biomass
     * The total production for a given state is the sum of “Conventional Hydroelectric” and “All Other Renewables”
-  * For coal, each year there are entries that have a `Mine State` value of `Refuse Recovery`. We think refuse recovery is going back to old mines and successfully producing additional coal. For the Decemeber 2015 release, we are leaving these fields/data out because this data does not have a state associated with it.
 1. Web adaptations to data:
   * Combined “All Renewables” category, which production totals of all renewables for a given state and year.
   * Omitted all states or counties without production values.
