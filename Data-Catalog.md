@@ -60,7 +60,7 @@ _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/
 
 Type | Source | Commodities | Geography | Years
 :--- | :----- | :---------- | :-------- | :----
-[Disbursements](Data-Catalog#-disbursements) | ONRR | _n/a_ | Depends on fund, mostly by state | 2012-2013
+Disbursements | ONRR | _n/a_ | Depends on fund, mostly by state | 2012-2015
 
 1. This is the amount of money earned from extraction on federal lands disbursed to various legislated funds.
 1. This is provided by ONRR.
@@ -70,12 +70,11 @@ Type | Source | Commodities | Geography | Years
   * Source (onshore or offshore)
   * State (where `fund` === `state`)
   * Total ($)
-1. We have 2012 through 2015 data.
 1. Gotchas
   * Since the buckets of money are mostly legislated amounts, the difference between years is negligible and comparisons across years does not add much value.
-  * One tricky point of policy is that for the Land and Water Conservation Act, the bucket amount is legislated, but must be approved for spend by Congress every year. It does not always get approved to their bucket is not a true representation of $$s-to-conservation.
+  * One tricky point of policy is that for the Land and Water Conservation Act, the bucket amount is legislated, but must be approved for spend by Congress every year. It does not always get approved to their bucket is not a true representation of dollars-to-conservation.
 1. Notes
-  * We have a more detailed breakdown of data for the Land and Water Conservation Act (amounts granted to specific projects in specific states from 2011 - 2014). The Excel file is on the share drive. It is from DOI.
+  * We have a more detailed breakdown of data for the Land and Water Conservation Act (amounts granted to specific projects in specific states from 2011 - 2014). See [the README](https://github.com/18F/doi-extractives-data/tree/dev/data/disbursements/lwcf) for more information.
   * We have a request out for a similar breakdown for Historic Preservation Act data, but we don't expect it in time for December launch.
 
 ## <a name="federal-production" href="https://useiti.doi.gov/explore/federal-production">Production on Federal Lands and Waters</a>
