@@ -63,6 +63,8 @@ When in doubt, follow the [AP Stylebook](http://www.apstylebook.com/online/) unl
 
 **Alaska Native**, not Alaskan Native
 
+**data set**, not dataset
+
 **department**, not dept.
 
 **EITI Standard**
