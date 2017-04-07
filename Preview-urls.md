@@ -12,7 +12,7 @@ production | [master](https://github.com/18F/doi-extractives-data/tree/master/) 
 Generally speaking, you can preview any branch on Federalist by replacing `branch-name` with your branch in this URL:
 
 ```
-https://federalist.fr.cloud.gov/preview/18F/doi-extractives-data/branch-name/
+https://federalist.fr.cloud.gov/preview/18f/doi-extractives-data/branch-name/
 ```
 
 [Federalist]: https://federalist.fr.cloud.gov
