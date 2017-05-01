@@ -15,11 +15,11 @@
 
 ## Little rules for designing with data
 
-_h/t to Ultrasaurus and her [little rules for working life](https://www.ultrasaurus.com/2013/09/little-rules-for-working-life/)_
+_h/t to Ultrasaurus and her [little rules for working life](https://www.ultrasaurus.com/2013/09/little-rules-for-working-life/) for page name and style inspiration._
 
-We've all done it. Mocked up a perfect dashboard with evenly-spaced bars on the bar charts, each with a readable label because of course all the bars are big enough for that. All the boxes look so nice, evenly spaced. Then, in comes the data, and it's a jungle out there! The biggest value on the bar chart is huge, rendering the rest of the bars unreadable. We forgot to design for what we thought were mere edge cases (data-equals-zero versus data-equals-no-data, anyone?). Some labels coming in at one word, and others hefting across at seven, nothing is lined up anymore! 
+We've all done it. Mocked up a perfect dashboard with evenly-spaced bars on the bar charts, each with a readable label (because of course all the bars are big enough for that). All the boxes look so nice, evenly spaced. Then, in comes the data, and it's a jungle out there! The biggest value on the bar chart is huge, rendering the rest of the bars unreadable. We forgot to design for what we thought were mere edge cases (data-equals-zero versus data-equals-no-data, anyone?). Some labels are coming in at one word, and others hefting across at seven, nothing is lined up anymore! Worst of all, with a launch deadline looming, there's no space to make it better.
 
-...But it doesn't have to be this way. Here, documented, is the user-research- and data-driven design and prototyping process that created https://useiti.doi.gov/. I call this 'rules' but of course think of them more as 'guidelines' to learn from and form a process that works for you and your team. A++, would employ process again.
+...But it doesn't have to be this way. Here, documented, is the user-research- and data-driven design and prototyping process that created https://useiti.doi.gov/. This page is called 'rules' but I encourage you to think of them more as 'guidelines.' Improvise from here and form a process that works for you and your team.
 
 By creating a team prototyping process that moved from testing core ideas in words and quick data prototypes; to making more robust, visually-designed prototypes to test with core users; to incorporating those learnings back into the next prototypes and research plans, we were able to enjoy a team flow that created designs that fit the data, and data that communicated clearly. 
 
