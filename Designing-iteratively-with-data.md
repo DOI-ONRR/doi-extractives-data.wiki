@@ -15,7 +15,7 @@
 
 ## Little rules for designing with data
 
-_h/t to Ultrasaurus and her [little rules got working life](https://www.ultrasaurus.com/2013/09/little-rules-for-working-life/)_
+_h/t to Ultrasaurus and her [little rules for working life](https://www.ultrasaurus.com/2013/09/little-rules-for-working-life/)_
 
 We've all done it. Mocked up a perfect dashboard with evenly-spaced bars on the bar charts, each with a readable label because of course all the bars are big enough for that. All the boxes look so nice, evenly spaced. Then, in comes the data, and it's a jungle out there! The biggest value on the bar chart is huge, rendering the rest of the bars unreadable. We forgot to design for what we thought were mere edge cases (data-equals-zero versus data-equals-no-data, anyone?). Some labels coming in at one word, and others hefting across at seven, nothing is lined up anymore! 
 
