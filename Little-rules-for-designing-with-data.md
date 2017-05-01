@@ -6,7 +6,9 @@ We've all done it. Mocked up a perfect dashboard with evenly-spaced bars on the 
 
 ...But it doesn't have to be this way. Here, documented, is the user-research- and data-driven design and prototyping process that created https://useiti.doi.gov/. This page is called 'rules' but I encourage you to think of them more as 'guidelines.' Improvise from here and form a process that works for you and your team.
 
-By creating a team prototyping process that moved from testing core ideas in words and quick data prototypes; to making more robust, visually-designed prototypes to test with core users; to incorporating those learnings back into the next prototypes and research plans, we were able to enjoy a team flow that created designs that fit the data, and data that communicated clearly. 
+Your reward:
+- Team flow that creates designs that fit the data
+- Data that communicates clearly
 
 ## The highest level!
 
