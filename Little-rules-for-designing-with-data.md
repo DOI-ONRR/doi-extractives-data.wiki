@@ -25,7 +25,7 @@ By creating a team prototyping process that moved from testing core ideas in wor
 
 ### The highest level!
 
-1. Do user research without assuming what data or content your user groups are interested in. Check out our [wiki home page](wiki) for links to examples of this process from EITI.
+1. Do user research without assuming what data or content your user groups are interested in. Check out our [wiki home page](#) for links to examples of this process from EITI.
 
 ### And in the beginning, there was agile
 
