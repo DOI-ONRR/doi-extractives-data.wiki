@@ -1,18 +1,3 @@
-**WIP, copied from content guide for layout**
-
-## Table of contents
-
-- [General rules]()
-    + [Abbreviations and acronyms](#abbreviations-and-acronyms)
-    + [Capitalization](#capitalization)
-    + [Footnotes](#footnotes)
-    + [Glossary items](#glossary-items)
-    + [Hyperlinks](#hyperlinks)
-    + [Numbers](#numbers)
-    + [Punctuation](#punctuation)
-- [Specific words and phrases](#specific-words-and-phrases)
-    + [Company names](#company-names)
-
 ## Little rules for designing with data
 
 _h/t to Ultrasaurus and her [little rules for working life](https://www.ultrasaurus.com/2013/09/little-rules-for-working-life/) for page name and style inspiration._
