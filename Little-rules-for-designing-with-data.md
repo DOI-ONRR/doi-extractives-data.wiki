@@ -23,6 +23,10 @@ We've all done it. Mocked up a perfect dashboard with evenly-spaced bars on the 
 
 By creating a team prototyping process that moved from testing core ideas in words and quick data prototypes; to making more robust, visually-designed prototypes to test with core users; to incorporating those learnings back into the next prototypes and research plans, we were able to enjoy a team flow that created designs that fit the data, and data that communicated clearly. 
 
+### The highest level!
+
+1. Do user research without assuming what data or content your user groups are interested in. Check out our [wiki home page](wiki) for links to examples of this process from EITI.
+
 ### And in the beginning, there was agile
 
 - Points here about basic agile process
