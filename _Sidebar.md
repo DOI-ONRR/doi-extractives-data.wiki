@@ -9,6 +9,7 @@
 * [Content guide](Content-guide)
   * [General rules](Content-guide#general-rules)
   * [Specific words and phrases](Content-guide#specific-words-and-phrases)
+* [Designing iteratively with data](Designing-iteratively-with-data)
 * [Information architecture](Information-architecture)
 
 ### Data
