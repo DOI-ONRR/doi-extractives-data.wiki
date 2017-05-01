@@ -13,146 +13,23 @@
 - [Specific words and phrases](#specific-words-and-phrases)
     + [Company names](#company-names)
 
-## General rules
+## Little rules for designing with data
 
-When in doubt, follow the [AP Stylebook](http://www.apstylebook.com/online/) unless specified here.
+_h/t to Ultrasaurus and her [little rules got working life](https://www.ultrasaurus.com/2013/09/little-rules-for-working-life/)_
 
-### Abbreviations and acronyms
+We've all done it. Mocked up a perfect dashboard with evenly-spaced bars on the bar charts, each with a readable label because of course all the bars are big enough for that. All the boxes look so nice, evenly spaced. Then, in comes the data, and it's a jungle out there! The biggest value on the bar chart is huge, rendering the rest of the bars unreadable. We forgot to design for what we thought were mere edge cases (data-equals-zero versus data-equals-no-data, anyone?). Some labels coming in at one word, and others hefting across at seven, nothing is lined up anymore! 
 
-- For acronyms that are more than three words long or used more than three times on a page, use the full term on first mention, with the acronym in parentheses, and use the acronym on subsequent mentions.
-- For acronyms that are only used once or twice on a page, or are very short, do not use the acronym.
-- Do not include the definite article ("the") in front of abbreviated government agencies (use _DOI_, not _the DOI_).
+...But it doesn't have to be this way. Here, documented, is the user-research- and data-driven design and prototyping process that created https://useiti.doi.gov/. I call this 'rules' but of course think of them more as 'guidelines' to learn from and form a process that works for you and your team. A++, would employ process again.
 
-### Capitalization
+By creating a team prototyping process that moved from testing core ideas in words and quick data prototypes; to making more robust, visually-designed prototypes to test with core users; to incorporating those learnings back into the next prototypes and research plans, we were able to enjoy a team flow that created designs that fit the data, and data that communicated clearly. 
 
-- Use title case for page titles and brief h1s (use sentence case if the title of a page is a full-length sentences with punctuation).
-- Use sentence case for other titles, headings, and subheadings (h2-h4).
-- Unless starting a sentence, do not capitalize “the” before a proper noun. For example: the Department of the Interior.
-- Do not capitalize the words _state_, _county_, or _borough_ unless part of a full proper name.
-- Capitalize the titles of taxes (e.g., Coal Severance Tax, Waste Coal Tax).
+### And in the beginning, there was agile
 
-### Footnotes
+- Points here about basic agile process
+- The core does not have to be dev-centric
+- **Be wary of any team that wants designers to work separately from developers.** Watch out for words like 'handoff'.
+- **Do not even think about starting work without an actual sample of data from the actual dataset you're going to be designing for.** If you or your client cannot provide that, do not agree to timelines for any sort of finished product. Helpful language: "Every day my team can't access that dataset is an equal dat slip on our launch date."
 
-- Do not include a period at the end of the citation.
-- Use p. for page numbers, not pg.
-- Use Ibid. to indicate that a reference is the same as the prior note.
+### You've got a dataset! Now what?
 
-### Glossary items
-
-- For most terms with associated acronyms or abbreviations, include the full term *and* abbreviation in the term listing (e.g. `Multi-Stakeholder Group (MSG)`).
-- In general, we don't define agency names, but for acronyms commonly used to refer to agencies that may be unfamiliar to users, we do define the acronym. In those cases, use the acronym as the full term listing (e.g. `OSMRE`) but spell out the full agency title within the term definition.
-
-### Hyperlinks
-
-- When a term with an acronym is hyperlinked (i.e. `Multi-Stakeholder Group (MSG)`), only the main term should be part of the hyperlink.
-
-### Numbers
-
-- Write out “million” and “billion” (e.g., $2.4 billion).
-- Spell out numbers under ten in running text, as well as ordinals (e.g., "third").
-- Use numerals to represent all numbers over ten, and any numbers representing data (e.g. in automatically-generated sentences, charts, or tables)
-- Use the % sign instead of spelling out "percent."
-- 10-day is fine for numbers that are adjectives.
-- Abbreviate fiscal year as FY. Include a space between FY and the four digit year: FY 2013.
-
-### Punctuation
-
-- Use the oxford comma.
-- Add a single space after each period.
-- Put periods at the end of each sentence in data availability tables.
-
-## Specific words and phrases
-
-**Alaska Native**, not Alaskan Native
-
-**data set**, not dataset
-
-**department**, not dept.
-
-**EITI Standard**
-
-**Energy Information Administration**, not Energy Information Agency
-
-**Environmental Assessment**
-
-**Environmental Impact Statement** (EIS): don’t capitalize site-specific or programmatic preceding EIS
-
-**Executive Summary**
-
-**extractive industries**, not extractive industry, extractives industry, extractives industries, or the extractive industries
-
-**fair market value**, not fair-market-value
-
-**federal** (adj.)
-
-**federal lands and waters**: when discussing both, don't abbreviate to federal lands 
-
-**forests**, not timber
-
-**general fund**, unless referring to the federal General Fund of the Treasury
-
-**government**: do not capitalize
-
-**hardrock minerals**, not hard rock minerals
-
-**Independent Administrator**: include glossary link on first mention, and avoid using IA unless it's mentioned many times on one page
-
-**lease holder**, not lessee
-
-**Margin of Variance**
-
-**Multi-Stakeholder Group** (MSG): always spell out on first use
-
-**natural resource**, not resource, sector, or extractive
-
-* the three broad categories of natural resources are: fossil fuels, renewables, and nonenergy minerals
-* nonenergy minerals may refer to hardrock mining or locatable hardrock mining for specificity
-* "product" or "commodity" may be used to refer to more specific products that result from natural resource extraction (e.g., "natural gas liquids")
-
-**offshore** or federal waters (not federal lands or federal sealands), or the Outer Continental Shelf
-
-**Outer Continental Shelf**: avoid OCS so the reader doesn’t think it’s a government agency or law
-
-**personal income tax**, not individual income tax
-
-**reclamation**, not remediation
-
-**revenues** refers to both corporate income taxes and DOI revenues from extraction on federal lands and waters
-
-* company payments and government revenues
-* corporate income taxes (never just _federal revenues_, since this can include DOI revenues)
-* DOI revenues (never just _revenues_ or _federal revenues_, since this can include corporate income taxes)
-
-**state**
-
-**subnational**, not sub-national
-
-**surface mining** or **subsurface mining**, not underground mining (when discussing types of mines, “open pits” and “underground” are acceptable)
-
-**U.S.**, not US. Abbreviate except on the homepage and site header.
-
-**U.S. government**
-
-**USEITI**: no periods or spaces
-
-**West**: capitalize regions (i.e. "the West")
-
-### Company names
-
-- ASARCO LLC
-- Chevron Corporation
-- ExxonMobil Corporation
-- Freeport-McMoRan Inc.
-
-## USEITI-specific Markdown syntax and notes on maintaining content
-
-### Glossary terms
-
-Definitions are stored in `/_data/terms.yml`.
-
-There are 4 different variations of the markdown syntax that connects a word or phrase to the glossary:
-
-- If displayed text exactly matches the glossary term: `{{ "text" | term }}`
-- If displayed text differs from the glossary term: `{{ "text" | term:"different text" }}`
-- If displayed text exactly matches the glossary term AND is followed by punctuation: `{{ "text" | term_end }}.` (this corrects the spacing so there isn't a strange gap)
-- If displayed text differs from the glossary term AND is followed by punctuation: `{{ "text" | term_end:"different text" }}.`
+- Stuff
