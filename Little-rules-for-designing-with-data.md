@@ -25,7 +25,12 @@ By creating a team prototyping process that moved from testing core ideas in wor
 
 ### The highest level!
 
-1. Do user research without assuming what data or content your user groups are interested in. Check out our [wiki home page](#) for links to examples of this process from EITI.
+1. Do user research without assuming what data or content your user groups are interested in. Check out our [wiki home page](https://github.com/18F/doi-extractives-data/wiki) for links to examples of this process from EITI.
+2. Get yer data! For reals! No mock data! The real deal data you'll need to display!
+3. Start to learn what this data actually says (and does not say) through throw-away prototypes, writing human-readable sentences, and design studios.
+4. Build out your best design ideas _just enough_ to be able to show them to your target audiences, learn things.
+
+Repeat steps 3 and 4, keep learning, iteratively! Launch when there's something that provides a minimum amount of value to your audience, continue learning, continue improving and releasing.
 
 ### And in the beginning, there was agile
 
