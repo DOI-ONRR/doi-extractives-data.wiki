@@ -21,7 +21,7 @@ Let's break it down -- this time, with rules!
 
 ### 1. Generative user research
 
-- **Generative user research for data is no different than any other kind of user research.** Don't let anyone tell you that because there are numbers involved, all decisions about said data should be made through [statistics](http://callingbullshit.org/syllabus.html) or [A/B testing](http://kadavy.net/blog/posts/aa-testing/). Tips for doing user research is covered elsewhere on the internet, and definitely feel free to wander around this repo to see examples of research plans, tools, and synthesis (check out the 'process' part of the subnav on this page).
+- **Generative user research for data is no different than any other kind of user research.** Don't let anyone tell you that because there are numbers involved, all decisions about said data should be made through [statistics](http://callingbullshit.org/syllabus.html) or [A/B testing](http://kadavy.net/blog/posts/aa-testing/). Tips for doing user research is covered elsewhere on the internet, and definitely feel free to wander around this repo to see examples of research plans, tools, and synthesis (check out the 'process' part of the subnav on this page). For a great (and short!) book on this subject, I love Erika Hall's [Just Enough Research](https://abookapart.com/products/just-enough-research).
 
 ### 2. The actual data, not mock, must be in your hands
 
