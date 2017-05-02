@@ -34,17 +34,18 @@ Let's break it down -- this time, with rules!
 
 - **First, your team needs to understand the data.** Start by munging that data into something your team can have a good discussion about! This might mean doing something as simple as putting a smaller dataset into Google sheets and generating a few tables to learn about max and min values, or something as complex as getting your more dev-oriented teammates to use D3 to create some charts. Pull that work up on a shared screen, and start talk through what it means. You'll find plenty of questions!
 - **Write! Use sentences!** Never underestimate the power of sentences. Take a look at that generative research. Pull some of the problems you're trying to solve for into a shared Google doc. Pull some of that data prototyping in. Translate the thing that was meant for robots into something meant for humans. Here's an example of an early discussion/prototyping page from the USEITI process. We pulled in real numbers for Utah. This helped us catch our assumptions about the data, and understand what we could and couldn't display across 50 very different states of information. As humans, we want to design for the most complete dataset. In reality, most datasets are full of holes, and our design needs to explain and account for that. This prototyping work eventually became our [state profile pages](https://useiti.doi.gov/explore/UT/).
-----------
 <img width="1089" alt="screenshot 2017-05-01 17 19 26" src="https://cloud.githubusercontent.com/assets/4827522/25599617/790f664e-2e92-11e7-876d-2f39b97e0cd2.png">
 
 ----------
 <img width="880" alt="screenshot 2017-05-01 17 30 49" src="https://cloud.githubusercontent.com/assets/4827522/25599813/108958e4-2e94-11e7-900b-05cf9ed648dc.png">
-- *As you learn, you'll learn how to structure the data pipeline, too.*
+
 
 ### 4. Build out and test your most promising prototypes with target humans
 
-- **Prioritize your build to test your riskiest assumptions.**
-- **Only build what is strictly necessary to take the next step.**
+- **Once you think you've got a data communication idea, build it!** Perhaps even run a [design studio](https://18f.gsa.gov/2014/09/25/design-studio-onrr/) to brainstorm ideas! But...
+- **Only build what is strictly necessary to take the next step.** Your goal is not to build a finished product, but to take the next step to go back to the drawing board and resolve and issues that your testing reveals. Because you're absolutely not going to get it right the first, second, or even third time. And that's OK! Here's an [early research plan](https://github.com/18F/doi-extractives-data/blob/research/research/10_sprint-elegantechidna/sprint-elegantechidna_research-plan.md) from testing our ideas about state profile pages. And here's an early build of that page:
+<img width="802" alt="screenshot 2017-05-01 17 46 11" src="https://cloud.githubusercontent.com/assets/4827522/25600117/a86d56c2-2e96-11e7-9d9e-d5dea8e0a5ff.png">
+- **Prioritize your build to test your riskiest assumptions.** Not sure what to build first? Focus on this ideas that you're not sure about that will cause the most problems if you're wrong.
 
 
 ## Other tips
@@ -52,4 +53,7 @@ Let's break it down -- this time, with rules!
 - **Never skip retro.** Ever. Even if it feels like your team is going along just great. Here's a [suggested retro technique](#Sample-retro-doc). If you're not already holding retros once a sprint, go ahead, get started :)
 - **Be wary of any team that wants designers to work separately from developers.** Watch out for words like 'handoff'.
 - **Think about maintenance.** What does your data pipeline look like? Can you suggest content that pulls from data?
+- *As you learn, you'll learn how to structure the data pipeline, too.* This process is how you understand how your data could be pulled in and organized to best support what you want to support, and not be over-engineered to support use cases that you don't need.
+
+
 
