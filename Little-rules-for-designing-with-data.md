@@ -23,24 +23,29 @@ Let's break it down -- this time, with rules!
 
 ### 1. Generative user research
 
-- **Generative user research for data is no different than any other kind of user research.** Don't let anyone tell you that because there are numbers involved, all decisions about said data should be made through [statistics](http://callingbullshit.org/syllabus.html) or [A/B testing](http://kadavy.net/blog/posts/aa-testing/). Tips for this sort of work is covered elsewhere on the internet, and definitely feel free to wander around this repo to see examples of research plans, tools, and synthesis.
-- *sentences are important*
+- **Generative user research for data is no different than any other kind of user research.** Don't let anyone tell you that because there are numbers involved, all decisions about said data should be made through [statistics](http://callingbullshit.org/syllabus.html) or [A/B testing](http://kadavy.net/blog/posts/aa-testing/). Tips for doing user research is covered elsewhere on the internet, and definitely feel free to wander around this repo to see examples of research plans, tools, and synthesis (check out the 'process' part of the subnav on this page).
 
 ### 2. The actual data, not mock, must be in your hands
 
-- **Do not even think about starting work without an actual sample of data from the actual dataset you're going to be designing for.** If you or your client cannot provide that, do not agree to timelines for any sort of finished product. Helpful language: "Every day my team can't access that dataset is an equal dat slip on our launch date." Do you know how many times the mock data turns out to look like the delivered data? Zero times. That's how many. And you just wasted valuable time and effort designing for zero kinds of actual data.
+- **Do not even think about starting work without the actual dataset you're going to be designing for.** If you or your client cannot provide that, do not agree to timelines for any sort of finished product. Helpful language: "Every day my team can't access that dataset will result an equal slip on our launch date." It is true, and tends to get attention. Do you know how many times the mock data turns out to look like the delivered data? Zero times. That's how many. And you just wasted valuable time and effort designing for zero kinds of actual data.
+- **But! A subset of the actual data is pretty ok.** Data folks are often worried about giving you any access to any data that might be a little bit not finished, or not fully approved. Invest the time in the conversations with folks so they understand that sample data to play with is *great* and the *best* and you love them for it. Later, when you add data tests to catch the things that machines are good at, leaving them to focus on more human-type work, everyone will be best friends.
 
 ### 3. Start to understand the data through throw-away prototypes
 
-- asdfasdfasd
+- *First, your team needs to understand the data.* Start by munging that data into something your team can have a good discussion about! This might mean doing something as simple as putting a smaller dataset into Google sheets and generating a few tables to learn about max and min values, or something as complex as getting your more dev-oriented teammates to use D3 to create some charts. Pull that work up on a shared screen, and start talk through what it means. You'll find plenty of questions!
+- *Write! Use sentences!*. Never underestimate the power of sentences. Take a look at that generative research. Pull some of the problems you're trying to solve for into a shared Google doc. Pull some of that data prototyping in. Translate the thing that was meant for robots into something meant for humans. Here's an example of an early discussion/prototyping page from the USEITI process. It eventually became our [state profile pages](https://useiti.doi.gov/explore/UT/).
+<img width="1089" alt="screenshot 2017-05-01 17 19 26" src="https://cloud.githubusercontent.com/assets/4827522/25599617/790f664e-2e92-11e7-876d-2f39b97e0cd2.png">
+- *As you learn, you'll learn how to structure the data pipeline, too.*
 
 ### 4. Build out and test your most promising prototypes with target humans
 
-- asldkfjasdf
+- **Prioritize your build to test your riskiest assumptions.**
+- **Only build what is strictly necessary to take the next step.**
 
 
 ## Other tips
 
-- **Never skip retro.** Never. Even if it feels like your team is going along just great. Here's a [suggested retro technique](#Sample-retro-doc). If you're not already holding retros once a sprint, go ahead, get started :)
+- **Never skip retro.** Ever. Even if it feels like your team is going along just great. Here's a [suggested retro technique](#Sample-retro-doc). If you're not already holding retros once a sprint, go ahead, get started :)
 - **Be wary of any team that wants designers to work separately from developers.** Watch out for words like 'handoff'.
+- **Think about maintenance.** What does your data pipeline look like? Can you suggest content that pulls from data?
 
