@@ -14,10 +14,10 @@ Your reward:
 
 1. Do user research without assuming what data or content your user groups are interested in. Check out our [wiki home page](https://github.com/18F/doi-extractives-data/wiki) for links to examples of this process.
 2. Get yer data! For reals! No mock data! The real deal data you'll need to display!
-3. Start to learn what this data actually says (and does not say) through throw-away prototypes, writing human-readable sentences, and design studios.
+3. Start to learn what this data actually says (and does not say) through throw-away prototypes, writing human-readable sentences, and design studios with your entire team.
 4. Build out your best design ideas _just enough_ to be able to show them to your target audiences, learn things.
 
-Repeat steps 3 and 4, keep learning, iteratively! Launch when there's something that provides a minimum amount of value to your audience, continue learning, continue improving and releasing.
+Repeat steps 3 and 4, keep learning, iteratively! Launch when there's something that provides a minimum amount of value to your audience, continue learning, continue improving and releasing. So straightforward, yet so elusive :)
 
 Let's break it down -- this time, with rules!
 
