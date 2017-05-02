@@ -49,6 +49,9 @@ Let's break it down -- this time, with rules!
 - **Once you think you've got a data communication idea, build it!** Perhaps even run a [design studio](https://18f.gsa.gov/2014/09/25/design-studio-onrr/) to brainstorm ideas! But...
 - **Only build what is strictly necessary to take the next step.** Your goal is not to build a finished product, but to learn enough to go back to the drawing board and resolve any issues that your testing reveals. Because you're absolutely not going to get it right the first, second, or even third time. Nope, you're not. And that's OK! Here's an [early research plan](https://github.com/18F/doi-extractives-data/blob/research/research/10_sprint-elegantechidna/sprint-elegantechidna_research-plan.md) from testing our ideas about state profile pages. And here's an early build of that page:
 <img width="802" alt="screenshot 2017-05-01 17 46 11" src="https://cloud.githubusercontent.com/assets/4827522/25600117/a86d56c2-2e96-11e7-9d9e-d5dea8e0a5ff.png">
+
+----------
+
 - **Prioritize your build to test your riskiest assumptions.** Not sure what to build first? Focus on this ideas that you're not sure about that will cause the most problems if you're wrong.
 
 
