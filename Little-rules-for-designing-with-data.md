@@ -59,8 +59,8 @@ Let's break it down -- this time, with rules!
 
 - **Never skip retro.** Ever. Even if it feels like your team is going along just great. Here's a [suggested retro technique](#Sample-retro-doc). If you're not already holding retros once a sprint, go ahead, get started :)
 - **Be wary of any team that wants designers to work separately from developers.** Watch out for words like 'handoff'.
-- **Think about maintenance.** What does your data pipeline look like? Can you suggest content that pulls from data?
-- *As you learn, you'll learn how to structure the data pipeline, too.* This process is how you understand how your data could be pulled in and organized to best support what you want to support, and not be over-engineered to support use cases that you don't need.
+- **Think about maintenance.** What does your data pipeline look like? Can you suggest content that pulls from data rather than needs to be special-snowflake written and updated across the site?
+- **As you learn, you'll learn how to structure the data pipeline, too.** This process is how you understand how your data could be pulled in and organized to best support what you want to support, and not be over-engineered to support use cases that you don't need.
 
 **Bonus section!** Some screenshots from the site design as of May 1, 2017.
 
