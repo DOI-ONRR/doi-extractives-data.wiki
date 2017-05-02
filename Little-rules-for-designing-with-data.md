@@ -62,5 +62,14 @@ Let's break it down -- this time, with rules!
 - **Think about maintenance.** What does your data pipeline look like? Can you suggest content that pulls from data?
 - *As you learn, you'll learn how to structure the data pipeline, too.* This process is how you understand how your data could be pulled in and organized to best support what you want to support, and not be over-engineered to support use cases that you don't need.
 
+**Bonus section!** Some screenshots from the site design as of May 1, 2017.
+
+<img width="1011" alt="screenshot 2017-05-01 18 07 53" src="https://cloud.githubusercontent.com/assets/4827522/25600477/2bcff19e-2e99-11e7-979a-fb6606775ea7.png">
+
+----------
+
+<img width="1004" alt="screenshot 2017-05-01 18 08 14" src="https://cloud.githubusercontent.com/assets/4827522/25600485/3f2cd22a-2e99-11e7-97cc-cfb2593c406d.png">
+
+
 
 
