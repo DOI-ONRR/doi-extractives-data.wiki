@@ -27,4 +27,3 @@
   * [Self-Employment](Data-Catalog#self-employment)
   * [Other useful info](Data-Catalog#other)
 * [Updating the data](Updating-the-Data)
-  * [Creating a pivot table](Creating-a-pivot-table)
