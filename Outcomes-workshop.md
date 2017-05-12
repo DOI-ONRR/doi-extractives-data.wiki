@@ -15,3 +15,6 @@ Once all the post-its are up, spend a moment clarifying the groupings and naming
 1. Create space on the whiteboard for each prompt (**we believe that...**, **will result in...**, and **We will know we are right when...**) and start working to sort each grouping from the earlier exercise into these areas. This can be tricky, so you may not get to perfect sentences with everyone in the room, but it should help you get far enough to polish the outcomes afterward.
 
 The other thing that was SUPER HELPFUL was setting some ground rules at the beginning, which included having an "open questions" (parking lot) area to put issues that arose but were out-of-scope for this workshop (for example, ongoing governance questions; which subcommittee should be approving web priorities; etc).
+
+[Here are the slides we used](https://github.com/18F/doi-extractives-data/files/998062/USEITI_HIVE.pdf). This workshop is covered by parts 1, 2, and 3. (Part 4 was something our teammates from Deloitte organized around a specific draft visualization.)
+
