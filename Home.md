@@ -12,7 +12,7 @@ This website team follows [user-centered development practices](http://en.wikipe
 
 ### Current status
 
-[Version 1](https://github.com/18F/doi-extractives-data/releases/tag/v1.1.0) of the site launched on December 15, 2015. Throughout early 2016, we will be continuing to improve the architecture and content of the site in order to make it more maintainable, useful, and informative.
+[Version 1](https://github.com/18F/doi-extractives-data/releases/tag/v1.1.0) of the site launched on December 15, 2015, and we've been iterating on it since.
 
 You can track our overall development and design progress by viewing [open issues](https://github.com/18F/doi-extractives-data/issues). We archive learnings from each usability sprint in the [research branch of this repo](https://github.com/18F/doi-extractives-data/tree/research/research). Any memos on broader user experience research will be in that research folder as well.
 
