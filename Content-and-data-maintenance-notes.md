@@ -1,24 +1,41 @@
+### Home
+
+- Timely data:
+  + list of opt-in states in "Explore" intro
+  + Executive Summary link: 2016
+
+### About USEITI
+
+- Most dates are historical
+- Report/What's new link: 2016
+- History of leadership: 2012-2014
+- Links to public comments: 2017 Workplan is latest
+
 ### How it works
 
-* **Who owns land and natural resources in the United States?**
-  * Ownership [how-it-works/ownership/](https://useiti.doi.gov/how-it-works/ownership/)
-* **What are the federal laws and regulations governing natural resources in the United States?**
-  * Federal laws and regulations [how-it-works/federal-laws/](https://useiti.doi.gov/how-it-works/federal-laws/)
-  * Federal reforms [how-it-works/federal-reforms/](https://useiti.doi.gov/how-it-works/federal-reforms/)
-* **How do natural resources result in federal revenue?**
-  * Production [how-it-works/production/](https://useiti.doi.gov/how-it-works/production/) [maybe move all resource-specific info to diving graphics?]
-    * Oil & gas — Offshore [how-it-works/offshore-oil-gas/](https://useiti.doi.gov/how-it-works/offshore-oil-gas/)
-      * Onshore [how-it-works/onshore-oil-gas/](https://useiti.doi.gov/how-it-works/onshore-oil-gas/)
-    * Coal [how-it-works/coal/](https://useiti.doi.gov/how-it-works/coal/)
-    * Nonenergy minerals [how-it-works/minerals/](https://useiti.doi.gov/how-it-works/minerals/)
-    * Renewable energy — Onshore [how-it-works/onshore-renewables/](https://useiti.doi.gov/how-it-works/onshore-renewables/)
+- Timely data:
+  + International ranking in intro
+  + Dates in Production teasers: 2014
+
+* Who owns land and natural resources in the United States?
+  * [Ownership](https://useiti.doi.gov/how-it-works/ownership/)
+* What are the federal laws and regulations governing natural resources in the United States?
+  * [Federal laws and regulations](https://useiti.doi.gov/how-it-works/federal-laws/)
+  * [Federal reforms](https://useiti.doi.gov/how-it-works/federal-reforms/)
+* How do natural resources result in federal revenue?
+  * [Production](https://useiti.doi.gov/how-it-works/production/)
+    * [Oil & gas — Offshore](https://useiti.doi.gov/how-it-works/offshore-oil-gas/)
+      * [Onshore](https://useiti.doi.gov/how-it-works/onshore-oil-gas/)
+    * [Coal](https://useiti.doi.gov/how-it-works/coal/)
+    * [Nonenergy minerals](https://useiti.doi.gov/how-it-works/minerals/)
+    * [Renewable energy — Onshore [how-it-works/onshore-renewables/](https://useiti.doi.gov/how-it-works/onshore-renewables/)
       * Offshore [how-it-works/offshore-renewables/](https://useiti.doi.gov/how-it-works/offshore-renewables/)
   * Revenues [how-it-works/revenues/](https://useiti.doi.gov/how-it-works/revenues/)
     * Federal revenue by company [explore/federal-revenue-by-company/](https://useiti.doi.gov/explore/federal-revenue-by-company/)
     * Corporate income tax how-it-works/corporate-income-tax/
     * Abandoned Mine Land Reclamation Program /how-it-works/aml-reclamation-program/
     * Coal Excise Taxes how-it-works/coal-excise-tax/
-* **How does the United States ensure accuracy and accountability in natural resource revenues?**
+* How does the United States ensure accuracy and accountability in natural resource revenues?
   * Accounting process how-it-works/oversight/
   * Reconciliation how-it-works/reconciliation/
 * **How is natural resource extraction governed in U.S. states and on  tribal lands?**
@@ -31,25 +48,136 @@
 
 Explore revenue, production, disbursements, and economic impact by location.
 
-  * **National profile page**
-    * Federal revenue by location
-    * All lands and waters production
-    * Federal lands and waters production
-    * Disbursements
-    * GDP
-    * Jobs
-    * Exports
-  * **State/offshore profile pages**
-    * Land ownership
-    * Process
-      * State regulations (for 18 states)
-    * Revenue
-      * Federal revenue by location
-    * Production
-      * All lands and waters production
-      * Federal lands and waters production
-    * Economic impact
-      * Jobs
-      * GDP
-      * Exports
-    * Disbursements
+#### National profile page
+
+- Intro
+  + **Dataset: Land ownership**
+- Production
+  + **Production intro (hard-coded renewable energy fact and nonenergy mineral rankings)**: 2015?
+    - Energy production nationwide
+      + **Dataset: All lands production from EIA**: 2016 (documentation says 2015)
+    - Production on federal land nationwide
+      + **Dataset: Federal production from ONRR**: 2015
+- Revenue
+  + Revenue from extraction on federal land
+    * **Dataset: Federal revenue from ONRR**: 2016
+    * Revenue details by phase — rent and royalty rates are hard-coded
+  + Federal revenue trends by resource
+    * Same dataset as prior 
+  + Federal tax revenue
+    * Income tax rates range is hard-coded
+- Federal disbursements
+  + **Dataset: ONRR disbursements**: 2016
+  + Land and Water Conservation Fund (come back to this)
+  + Historic Preservation Fund (come back to this)
+- Economic impact
+  + Intro
+    * **Link to U.S. Energy and Employment Report (hardcoded)**: 2017
+  + GDP
+    * **Dataset from BEA**: 2015
+  - Wage and salary jobs
+    + **Dataset from BLS**: 2015
+  - Self-employment
+    + **Dataset from BEA**: 2014
+
+#### State/offshore profile pages
+
+- Intro
+  + **Dataset: Land ownership**
+- Production
+  + Production intro
+    - Energy production profile link (auto-gen)
+    - State rankings (using EIA dataset)
+    - Nonenergy minerals USGS link (auto-gen)
+    - Custom intros for opt-
+      + **Dataset: All lands production from EIA**: 2016 (documentation says 2015)
+    - Production on federal land nationwide
+      + **Dataset: Federal production from ONRR**: 2015
+- Revenue
+  + Revenue from extraction on federal land
+    * **Dataset: Federal revenue from ONRR**: 2016
+    * Revenue details by phase — rent and royalty rates are hard-coded
+  + Federal revenue trends by resource
+    * Same dataset as prior 
+  + Federal tax revenue
+    * Income tax rates range is hard-coded
+- Federal disbursements
+  + **Dataset: ONRR disbursements**: 2016
+  + Land and Water Conservation Fund (come back to this)
+  + Historic Preservation Fund (come back to this)
+- Economic impact
+  + Intro
+    * **Link to U.S. Energy and Employment Report (hardcoded)**: 2017
+  + GDP
+    * **Dataset from BEA**: 2015
+  - Wage and salary jobs
+    + **Dataset from BLS**: 2015
+  - Self-employment
+    + **Dataset from BEA**: 2014
+
+
+
+Custom state data in frontmatter:
+
+opt_in
+state_revenue_year
+locality_name
+nearby_offshore_region
+case_study_link
+state_optin_intro
+Production intro (`state_production`): Only custom for opt-in states
+state_land_production
+
+nav_items:
+  - name: title
+    mobile_name: top
+    title: Top
+  - name: production
+    title: Production
+    subnav_items:
+      - name: all-production
+        title: Entire state
+      - name: federal-production
+        title: Federal land
+      - name: state-production
+        title: State land
+  - name: revenue
+    title: Revenue
+    subnav_items:
+      - name: federal-revenue
+        title: Federal revenue
+      - name: state-local-revenue
+        title: State revenue
+  - name: disbursements
+    title: Disbursements
+    subnav_items:
+      - name: federal-disbursements
+        title: Federal disbursements
+      - name: state-disbursements
+        title: State disbursements
+  - name: economic-impact
+    title: Economic impact
+    subnav_items:
+      - name: gdp
+        title: GDP
+      - name: employment
+        title: Wage and salary jobs
+      - name: self-employment
+        title: Self-employment
+      - name: exports
+        title: Exports
+  - name: state-governance
+    title: State governance
+    subnav_items:
+      - name: understanding-land-ownership
+        title: Land ownership
+      - name: state-agencies
+        title: State agencies
+      - name: state-laws-and-regulations
+        title: State laws and regulations
+      - name: fiscal-costs-of-extractive-activity
+        title: Fiscal costs
+---
+
+
+### Case studies
