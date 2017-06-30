@@ -16,6 +16,8 @@
 - Timely data:
   + International ranking in intro
   + Dates in Production teasers: 2014
+* Whats Natural Resources does the US Produce?
+   * % of US energy consumption Hard coded: (2015)
 
 * Who owns land and natural resources in the United States?
   * [Ownership](https://useiti.doi.gov/how-it-works/ownership/)
