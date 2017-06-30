@@ -18,6 +18,14 @@
   + Dates in Production teasers: 2014
 * Whats Natural Resources does the US Produce?
    * % of US energy consumption Hard coded: (2015)
+   * % Oil supplied by 5 states Hard Coded: (2015)
+   * % of 5 states producing gas (2015) 
+   * % of shale gas production (date unknown) 
+   * Coal producing rank (2014)
+   * Coal reserves from (2014-2015) 
+   * Renewable energy % of total (2015)
+   * Largest state % of total geothermal production (2015)
+   * Percent of Geothermal on Federal Land (unknown) 
 
 * Who owns land and natural resources in the United States?
   * [Ownership](https://useiti.doi.gov/how-it-works/ownership/)
