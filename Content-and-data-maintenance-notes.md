@@ -26,6 +26,19 @@
    * Renewable energy % of total (2015)
    * Largest state % of total geothermal production (2015)
    * Percent of Geothermal on Federal Land (unknown) 
+   * Leading states solar percentage Hard coded (2015)
+   * % of California energy from solar hard coded (2014)
+   * # of solar Pending applications hard coded maybe (unknown)
+   * % of wind production to total energy Hard coded (2013)
+   * Gigawatts for leading states hard coded (2013)
+   * # of current completed offshore wind projects (unknown)
+   * # of offshore wind leases issued by BOEM (unknown)
+   * Non energy minerals value hard coded (2016)
+   * Gold production hard coded (2015)
+   * AZ copper production hard coded (2015)
+   * Iron shipped from Minnesota and Michigan and value (2014)
+   * Exploration drill holes comparison hard coded (2014-2015)
+
 
 * Who owns land and natural resources in the United States?
   * [Ownership](https://useiti.doi.gov/how-it-works/ownership/)
