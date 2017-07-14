@@ -14,70 +14,81 @@
 ### How it works
 
 - Timely data:
-  + International ranking in intro
-  + Dates in Production teasers: 2014
-* Whats Natural Resources does the US Produce?
-   * % of US energy consumption Hard coded: (2015)
-   * % Oil supplied by 5 states Hard Coded: (2015)
-   * % of 5 states producing gas (2015) 
-   * % of shale gas production (date unknown) 
-   * Coal producing rank (2014)
-   * Coal reserves from (2014-2015) 
-   * Renewable energy % of total (2015)
-   * Largest state % of total geothermal production (2015)
-   * Percent of Geothermal on Federal Land (unknown) 
-   * Leading states solar percentage Hard coded (2015)
-   * % of California energy from solar hard coded (2014)
-   * # of solar Pending applications hard coded maybe (unknown)
-   * % of wind production to total energy Hard coded (2013)
-   * Gigawatts for leading states hard coded (2013)
-   * # of current completed offshore wind projects (unknown)
-   * # of offshore wind leases issued by BOEM (unknown)
-   * Non energy minerals value hard coded (2016)
-   * Gold production hard coded (2015)
-   * AZ copper production hard coded (2015)
-   * Iron shipped from Minnesota and Michigan and value (2014)
-   * Exploration drill holes comparison hard coded (2014-2015)
+    + International ranking in intro
+    + Dates in Production teasers: 2014
+- Whats Natural Resources does the US Produce?
+    * % of US energy consumption Hard coded: (2015)
+    * % Oil supplied by 5 states Hard Coded: (2015)
+    * % of 5 states producing gas (2015) 
+    * % of shale gas production (date unknown) 
+    * Coal producing rank (2014)
+    * Coal reserves from (2014-2015) 
+    * Renewable energy % of total (2015)
+    * Largest state % of total geothermal production (2015)
+    * Percent of Geothermal on Federal Land (unknown) 
+    * Leading states solar percentage Hard coded (2015)
+    * % of California energy from solar hard coded (2014)
+    * Number of solar Pending applications hard coded maybe (unknown)
+    * % of wind production to total energy Hard coded (2013)
+    * Gigawatts for leading states hard coded (2013)
+    * Number of current completed offshore wind projects (unknown)
+    * Number of offshore wind leases issued by BOEM (unknown)
+    * Non energy minerals value hard coded (2016)
+    * Gold production hard coded (2015)
+    * AZ copper production hard coded (2015)
+    * Iron shipped from Minnesota and Michigan and value (2014)
+    * Exploration drill holes comparison hard coded (2014-2015)
 
+Who owns land and natural resources in the United States?
 
-* Who owns land and natural resources in the United States?
-  * [Ownership](https://useiti.doi.gov/how-it-works/ownership/)
-  * Acres of Federal Land Hard Coded (no date)
-* What are the federal laws and regulations governing natural resources in the United States?
-  * [Federal laws and regulations](https://useiti.doi.gov/how-it-works/federal-laws/)
-  * [Federal reforms](https://useiti.doi.gov/how-it-works/federal-reforms/)
-*Federal Reforms
-  * OIG reports need yearly update Hard coded (2016 last updated)
-  * GAO reports need yearly update Hard coded (2016 last update)
-  * Proposed rules (need to be updated)
-  * Dodd Frank section needs rewrite (out of date)
-*State Laws and Regulations:
-  * Prioritized states reference of 2015 report (2015)
-* Tribal Laws and Regulations:
-  * # of American Indians living in the US (2011)
-  * Tribal Disbursement (2016)
-  * Tribal Revenues (FY 2016-2014)
-* How do natural resources result in federal revenue?
-  * All four commodity profiles have dated hard coded production figures from (2013-2015)
-  * Offshore Oil and Gas
-     * consider update of 5 year plan, BOEM has issued a mew 5 year plan
-  * Coal
-     * US Coal ranking (2013)
-  * Onshore Renewables
-     * BLM proposed rule paragraph is out of date link is dead 
-  * Federal revenues by Company 
-     * Federal Revenues database(2016)am
-  * Corporate Income Tax
-     * Corporate income tax table (2009-2013)
-     * Dodd Frank Update info out of date
-  * Abandoned Mine Land Program
-     * Fund Balance (2015)
-     * Various undated figures
-  * Coal Excise tax
-     * Coal excise chart (2004-2013)
-  * Reconciliation
-     * Database (2015-2016)
+* [Ownership](https://useiti.doi.gov/how-it-works/ownership/)
+* Acres of Federal Land Hard Coded (no date)
 
+What are the federal laws and regulations governing natural resources in the United States?
+
+* [Federal laws and regulations](https://useiti.doi.gov/how-it-works/federal-laws/)
+* [Federal reforms](https://useiti.doi.gov/how-it-works/federal-reforms/)
+
+Federal Reforms
+
+* OIG reports need yearly update Hard coded (2016 last updated)
+* GAO reports need yearly update Hard coded (2016 last update)
+* Proposed rules (need to be updated)
+* Dodd Frank section needs rewrite (out of date)
+
+State Laws and Regulations:
+
+* Prioritized states reference of 2015 report (2015)
+
+Tribal Laws and Regulations:
+
+* Number of American Indians living in the US (2011)
+* Tribal Disbursement (2016)
+* Tribal Revenues (FY 2016-2014)
+
+How do natural resources result in federal revenue?
+
+* All four commodity profiles have dated hard coded production figures from (2013-2015)
+* Offshore Oil and Gas
+   * consider update of 5 year plan, BOEM has issued a new 5 year plan
+* Coal
+   * US Coal ranking (2013)
+* Onshore Renewables
+   * BLM proposed rule paragraph is out of date link is dead 
+* Federal revenues by Company 
+   * Federal Revenues database(2016)am
+* Corporate Income Tax
+   * Corporate income tax table (2009-2013)
+   * Dodd Frank Update info out of date
+* Abandoned Mine Land Program
+   * Fund Balance (2015)
+   * Various undated figures
+* Coal Excise tax
+   * Coal excise chart (2004-2013)
+* Reconciliation
+   * Database (2015-2016)
+
+-----
 
   * [Production](https://useiti.doi.gov/how-it-works/production/)
     * [Oil & gas — Offshore](https://useiti.doi.gov/how-it-works/offshore-oil-gas/)
