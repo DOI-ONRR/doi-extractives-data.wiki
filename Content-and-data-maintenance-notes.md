@@ -46,7 +46,19 @@
 * What are the federal laws and regulations governing natural resources in the United States?
   * [Federal laws and regulations](https://useiti.doi.gov/how-it-works/federal-laws/)
   * [Federal reforms](https://useiti.doi.gov/how-it-works/federal-reforms/)
+*Federal Reforms
+  * OIG reports need yearly update Hard coded (2016 last updated)
+  * GAO reports need yearly update Hard coded (2016 last update)
+  * Proposed rules (need to be updated)
+  * Dodd Frank section needs rewrite (out of date)
+*State Laws and Regulations:
+  * Prioritized states reference of 2015 report (2015)
+* Tribal Laws and Regulations:
+  * # of American Indians living in the US (2011)
+  * Tribal Disbursement (2016)
+  * Tribal Revenues (FY 2016-2014)
 * How do natural resources result in federal revenue?
+
   * [Production](https://useiti.doi.gov/how-it-works/production/)
     * [Oil & gas — Offshore](https://useiti.doi.gov/how-it-works/offshore-oil-gas/)
       * [Onshore](https://useiti.doi.gov/how-it-works/onshore-oil-gas/)
