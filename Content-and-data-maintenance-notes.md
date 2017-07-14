@@ -58,6 +58,13 @@
   * Tribal Disbursement (2016)
   * Tribal Revenues (FY 2016-2014)
 * How do natural resources result in federal revenue?
+  * All four commodity profiles have dated hard coded production figures from (2013-2015)
+  * Offshore Oil and Gas
+     * consider update of 5 year plan, BOEM has issued a mew 5 year plan
+  * Coal
+     * US Coal ranking (2013)
+  * Onshore Renewables
+     * BLM proposed rule paragraph is out of date link is dead 
 
   * [Production](https://useiti.doi.gov/how-it-works/production/)
     * [Oil & gas — Offshore](https://useiti.doi.gov/how-it-works/offshore-oil-gas/)
