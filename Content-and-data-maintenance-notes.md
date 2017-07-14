@@ -65,6 +65,19 @@
      * US Coal ranking (2013)
   * Onshore Renewables
      * BLM proposed rule paragraph is out of date link is dead 
+  * Federal revenues by Company 
+     * Federal Revenues database(2016)am
+  * Corporate Income Tax
+     * Corporate income tax table (2009-2013)
+     * Dodd Frank Update info out of date
+  * Abandoned Mine Land Program
+     * Fund Balance (2015)
+     * Various undated figures
+  * Coal Excise tax
+     * Coal excise chart (2004-2013)
+  * Reconciliation
+     * Database (2015-2016)
+
 
   * [Production](https://useiti.doi.gov/how-it-works/production/)
     * [Oil & gas — Offshore](https://useiti.doi.gov/how-it-works/offshore-oil-gas/)
