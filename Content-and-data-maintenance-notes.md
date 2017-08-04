@@ -115,6 +115,29 @@ How do natural resources result in federal revenue?
 
 Explore revenue, production, disbursements, and economic impact by location.
 
+#### State Opt in Page
+- Intro
+   + %GDP & Employment (2015)
+   + Key Production Stat (date unknown)
+   + **Dataset: Land ownership**
+-Production
+   +Production rank and percentage (date unknown)
+-Non Energy minerals:
+   + Non energy value Hard coded: (2011)
+-Energy Production 
+   + ***EIA All Lands Data Set*** (2016)
+   + *** Federal Production data set*** (2015)
+   + State Lands Production Hard coded data (various)
+-Federal Revenues
+   + ***ONRR data set*** (2016)
+-State Revenues
+   + State revenue data (various)
+-Disbursement
+   + Federal Disbursement Data (FY2016)
+   + State Disbursement data (unknown and various)
+
+ 
+
 #### National profile page
 
 - Intro
