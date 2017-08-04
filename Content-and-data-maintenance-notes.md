@@ -135,6 +135,18 @@ Explore revenue, production, disbursements, and economic impact by location.
 -Disbursement
    + Federal Disbursement Data (FY2016)
    + State Disbursement data (unknown and various)
+- Economic impact
+  + Intro
+    * **Link to U.S. Energy and Employment Report (hardcoded)**: 2017
+    * State specific economic facts (various)
+  + GDP
+    * **Dataset from BEA**: 2015
+  - Wage and salary jobs
+    + **Dataset from BLS**: 2015
+  - Self-employment
+    + **Dataset from BEA**: 2014
+  +Exports
+    - ***Data set*** 2015
 
  
 
