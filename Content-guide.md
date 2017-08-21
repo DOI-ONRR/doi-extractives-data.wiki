@@ -21,6 +21,11 @@ When in doubt, follow the [AP Stylebook](http://www.apstylebook.com/online/) unl
 - For acronyms that are only used once or twice on a page, or are very short, do not use the acronym.
 - Do not include the definite article ("the") in front of abbreviated government agencies (use _DOI_, not _the DOI_).
 
+### Bulleted lists
+
+- When each item is a fragment, no comma or period is required.
+- When each item is a complete sentence, use a period following every list item.
+
 ### Capitalization
 
 - Use title case for page titles and brief h1s (use sentence case if the title of a page is a full-length sentences with punctuation).
