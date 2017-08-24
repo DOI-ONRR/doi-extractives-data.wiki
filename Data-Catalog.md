@@ -82,7 +82,7 @@ _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/
 
 Type | Source | Commodities | Geography | Years
 :--- | :----- | :---------- | :-------- | :----
-[Federal Production](Data-Catalog#federal-production) | ONRR | _all_ | states, counties, offshore | 2006-2015
+[Federal Production](Data-Catalog#federal-production) | ONRR | _all_ | states, counties, offshore | 2007-2016
 
 1. Production data details the actual commodity volumes *produced* by the companies that extract natural resources on federal land and waters.
 1. Production figures come from [ONRR] in one excel file
