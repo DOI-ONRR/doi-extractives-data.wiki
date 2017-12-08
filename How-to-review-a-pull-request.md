@@ -1,4 +1,4 @@
-Pull requests (PRs) happen when we want to merge a working branch into another branch. Many of our pull requests merge new features or fixes into `dev`. We also use pull requests to release changes by merging to `staging` (for final checks), then `master` (the live site).
+[Pull requests](https://github.com/18F/doi-extractives-data/pulls) (PRs) happen when we want to merge a working branch into another branch. Many of our pull requests merge new features or fixes into `dev`. We also use pull requests to release changes by merging to `staging` (for final checks), then `master` (the live site).
 
 We use PRs to review, validate, and discuss work. We sometimes use work-in-progress PRs, denoted by `WIP`, to share and collaborate on ongoing work before we're ready to merge.
 
