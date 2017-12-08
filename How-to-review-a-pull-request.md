@@ -7,7 +7,7 @@ For PRs that are potentially ready for merging, there are some steps we generall
 ### Basic steps
 
 - Did CircleCI tests pass? Did the site build in Federalist? (These can take 2-10 minutes, so don't panic if they're not immediate.) If either failed, proceed with extra caution and pull in a technical reviewer.
-- Click on the preview link (either in the PR summary or by clicking "details" next to the Federalist build tracker below). (If there’s no preview link, use the format “https://federalist-proxy.app.cloud.gov/preview/18f/doi-extractives-data/BRANCH-NAME/” to find the preview.) Does everything look as you expect?
+- Click on the preview link (either in the PR summary or by clicking "details" next to the Federalist build tracker below). (If there’s no preview link, use the format `https://federalist-proxy.app.cloud.gov/preview/18f/doi-extractives-data/BRANCH-NAME/` to find the preview.) Does everything look as you expect?
 - Navigate to any pages in the preview you expect to be different because of the changes, and verify that the changes look right. Also check any pages that might be incidentally affected, and make sure they look as you expect (especially for style or template changes).
 - Look at the "Files changed" tab in the pull request. Are these the files you expect to have changed? Do the changes make sense and seem intentional? If there is an unexpectedly long list of files changed (for instance, 259 files changed for a typo fix), pull in a technical reviewer and check with the person who opened the PR. If the change includes a data update, make sure the appropriate yml files have changed.
 
