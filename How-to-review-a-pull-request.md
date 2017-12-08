@@ -4,6 +4,8 @@ We use PRs to review, validate, and discuss work. We sometimes use work-in-progr
 
 For PRs that are potentially ready for merging, there are some steps we generally follow to make sure all goes well.
 
+## Reviewing a PR
+
 ### Basic steps
 
 - Did CircleCI tests pass? Did the site build in Federalist? (These can take 2-10 minutes, so don't panic if they're not immediate.) If either failed, proceed with extra caution and pull in a technical reviewer.
