@@ -5,7 +5,8 @@
 
 ### Development
 * [Preview URLs](Preview-urls)
-* [EITI-flavored Markdown](EITI-flavored-Markdown)
+* [How to review a PR](How-to-review-a-pull-request)
+* [NRRD-flavored Markdown](EITI-flavored-Markdown)
 * [Content guide](Content-guide)
   * [General rules](Content-guide#general-rules)
   * [Specific words and phrases](Content-guide#specific-words-and-phrases)
