@@ -147,7 +147,7 @@ When in doubt, follow the [AP Stylebook](http://www.apstylebook.com/online/) unl
 - ExxonMobil Corporation
 - Freeport-McMoRan Inc.
 
-## USEITI-specific Markdown syntax and notes on maintaining content
+## NRRD-specific Markdown syntax and notes on maintaining content
 
 ### Glossary terms
 
