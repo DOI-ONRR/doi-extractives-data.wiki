@@ -12,10 +12,16 @@
     + [Punctuation](#punctuation)
 - [Specific words and phrases](#specific-words-and-phrases)
     + [Company names](#company-names)
+- [Markdown syntax and maintenance notes](#markdown-syntax-and-maintenance-notes) 
+- [Additional resources](#additional-resources) 
 
 ## Introduction 
 - This content guide builds on the [18F Content Guide](https://content-guide.18f.gov/).
 - When in doubt, follow the [AP Stylebook](http://www.apstylebook.com/online/) unless specified here.
+
+## General rules 
+- Avoid duplication. If another government agency or part of the NRRD site already has the information, link to directly it instead of creating more content.
+- 
 
 ## Style guidelines 
 
@@ -158,7 +164,7 @@
 - ExxonMobil Corporation
 - Freeport-McMoRan Inc.
 
-## NRRD-specific Markdown syntax and notes on maintaining content
+## Markdown syntax and maintenance notes 
 
 ### Glossary terms
 
@@ -170,3 +176,8 @@ There are 4 different variations of the markdown syntax that connects a word or 
 - If displayed text differs from the glossary term: `{{ "text" | term:"different text" }}`
 - If displayed text exactly matches the glossary term AND is followed by punctuation: `{{ "text" | term_end }}.` (this corrects the spacing so there isn't a strange gap)
 - If displayed text differs from the glossary term AND is followed by punctuation: `{{ "text" | term_end:"different text" }}.`
+
+## Additional resources 
+- [The U.S. Government Printing Office style manual](https://www.gpo.gov/fdsys/pkg/GPO-STYLEMANUAL-2008/pdf/GPO-STYLEMANUAL-2008.pdf)
+- [The Conscious Style Guide](http://consciousstyleguide.com/)
+- [plainlanguage.gov](https://www.plainlanguage.gov/)
