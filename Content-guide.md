@@ -20,7 +20,7 @@
 - When in doubt, follow the [AP Stylebook](http://www.apstylebook.com/online/) unless specified here.
 
 ## General rules 
-- Avoid duplication. If another government agency or part of the NRRD site already has the information, link to directly it instead of creating more content.
+- Avoid duplication. If another government agency or part of the NRRD site already has the information, link to it directly.
 
 ## Style guidelines 
 
