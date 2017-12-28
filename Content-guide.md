@@ -1,6 +1,6 @@
 ## Table of contents
-
-- [General rules]()
+- [Introduction](#introduction)
+- [Style guidelines](#style-guidelines)
     + [Abbreviations and acronyms](#abbreviations-and-acronyms)
     + [Accessibility](#accessibility) 
     + [Bulleted lists](#bulleted-lists)
@@ -13,9 +13,11 @@
 - [Specific words and phrases](#specific-words-and-phrases)
     + [Company names](#company-names)
 
-## General rules
+## Introduction 
+- This content guide builds on the [18F Content Guide](https://content-guide.18f.gov/).
+- When in doubt, follow the [AP Stylebook](http://www.apstylebook.com/online/) unless specified here.
 
-When in doubt, follow the [AP Stylebook](http://www.apstylebook.com/online/) unless specified here.
+## Style guidelines 
 
 ### Abbreviations and acronyms
 
