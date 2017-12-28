@@ -21,7 +21,6 @@
 
 ## General rules 
 - Avoid duplication. If another government agency or part of the NRRD site already has the information, link to directly it instead of creating more content.
-- 
 
 ## Style guidelines 
 
