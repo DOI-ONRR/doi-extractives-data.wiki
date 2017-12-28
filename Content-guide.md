@@ -2,6 +2,8 @@
 
 - [General rules]()
     + [Abbreviations and acronyms](#abbreviations-and-acronyms)
+    + [Accessibility](#accessibility) 
+    + [Bulleted lists](#bulleted-lists)
     + [Capitalization](#capitalization)
     + [Footnotes](#footnotes)
     + [Glossary items](#glossary-items)
@@ -20,6 +22,12 @@ When in doubt, follow the [AP Stylebook](http://www.apstylebook.com/online/) unl
 - For acronyms that are more than three words long or used more than three times on a page, use the full term on first mention, with the acronym in parentheses, and use the acronym on subsequent mentions.
 - For acronyms that are only used once or twice on a page, or are very short, do not use the acronym.
 - Do not include the definite article ("the") in front of abbreviated government agencies (use _DOI_, not _the DOI_).
+
+### Accessibility 
+
+- Government websites are accessed by people with all backgrounds. It’s important to be inclusive in language and design. 
+- “See” and “view” assume sightedness. Many users read websites with screen readers. Instead, use words like “show,” and “open.” 
+- Avoid directional words like “above” and “below,” which hold no meaning to users reading on a screenreader.
 
 ### Bulleted lists
 
@@ -47,6 +55,7 @@ When in doubt, follow the [AP Stylebook](http://www.apstylebook.com/online/) unl
 
 ### Hyperlinks
 
+- Keep hyperlinks as content rich as possible.
 - When a term with an acronym is hyperlinked (i.e. `Multi-Stakeholder Group (MSG)`), only the main term should be part of the hyperlink.
 
 ### Numbers
@@ -56,11 +65,11 @@ When in doubt, follow the [AP Stylebook](http://www.apstylebook.com/online/) unl
 - Use numerals to represent all numbers over ten, and any numbers representing data (e.g. in automatically-generated sentences, charts, or tables)
 - Use the % sign instead of spelling out "percent."
 - 10-day is fine for numbers that are adjectives.
-- Abbreviate fiscal year as FY. Include a space between FY and the four digit year: FY 2013.
 
 ### Punctuation
 
 - Use the oxford comma.
+- Avoid using ampersands and slashes. 
 - Add a single space after each period.
 - Put periods at the end of each sentence in data availability tables.
 
