@@ -1,3 +1,11 @@
+## Revised problem statement, January 2017
+
+The American people collectively own federal lands, waters, and the minerals beneath them. Transparency about how these resources are managed is crucial to public discourse and government accountability. However, data about public resources is underutilized because it often lacks contextual information or is presented in ways that aren't readily accessible or understandable to users.
+
+Given that federal land-use data and policy declarations often assume in-depth background knowledge and can be confusing for people who don't work in a related industry, the public relies on intermediaries, such as NGOs, journalists, and elected representatives to contextualize, interpret, and communicate the implications of land-use data. It’s critical these intermediaries are well-informed with reliable and properly contextualized data. 
+
+In order to be useful, federal land-use data must be focused, accurate, and understandable for the audiences who use the data to inform public debate.
+
 ## Revised problem statement, January 2016
 
 For more on the problem statement update, see our [January 2016 research summary](https://github.com/18F/doi-extractives-data/blob/research/research/summary-jan2016.md).
