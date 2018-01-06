@@ -1,4 +1,4 @@
-## Revised problem statement, January 2017
+## Revised problem statement, January 2018
 
 The American people collectively own federal lands, waters, and the minerals beneath them. Transparency about how these resources are managed is crucial to public discourse and government accountability. However, data about public resources is underutilized because it often lacks contextual information or is presented in ways that aren't readily accessible or understandable to users.
 
