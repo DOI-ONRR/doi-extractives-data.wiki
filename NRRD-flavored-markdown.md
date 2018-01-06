@@ -1,10 +1,10 @@
-## Site supported Markdown
-EITI uses [`kramdown`](http://kramdown.gettalong.org/syntax.html) for its markdown syntax.
+## Site supported markdown
+Natural Resources Revenue Data (NRRD) uses [`kramdown`](http://kramdown.gettalong.org/syntax.html) for its markdown syntax.
 
 kramdown was chosen because it [supports footnotes](#add-footnotes), which are used frequently throughout the site
 
-## Jekyll Front Matter
-EITI is powered by the static generator, [Jekyll](https://jekyllrb.com/). At the heart of Jekyll is the ability to assign ['Front Matter'](https://jekyllrb.com/docs/frontmatter/) to an HTML page to specify routing information, or provide information that informs the unique layout of that page. Jekyll Front Matter is easy to spot. It appears at the top of the page in files with the `.md` or `.html` file extensions, and looks like this: 
+## Jekyll front matter
+NRRD is powered by the static generator, [Jekyll](https://jekyllrb.com/). At the heart of Jekyll is the ability to assign ['front matter'](https://jekyllrb.com/docs/frontmatter/) to an HTML page to specify routing information, or provide information that informs the unique layout of that page. Jekyll front matter is easy to spot. It appears at the top of the page in files with the `.md` or `.html` file extensions, and looks like this: 
 
 ```
 ---
@@ -34,7 +34,7 @@ key:
 ---
 ```
 
-Attributes should **NOT** be left blank, like below. Include them with a value, or not at all.
+Attributes should **not** be left blank, like below. Include them with a value, or not at all.
 
 ```
 ---
@@ -42,10 +42,10 @@ key:
 ---
 ```
 
-## EITI content pages
-An EITI 'content' page is a **page that has the layout set to content**, such as in the example above.
+## Content pages
+A NRRD 'content' page is a **page that has the layout set to content**, such as in the example above.
 
-For example, the [Federal Production Downloads page](_downloads/federal-production.mdhttps://raw.githubusercontent.com/18F/doi-extractives-data/dev/_downloads/federal-production.md) has this Front Matter:
+For example, the [Federal Production Downloads page](https://raw.githubusercontent.com/18F/doi-extractives-data/dev/_downloads/federal-production.md) has this front matter:
 
 ```
 ---
@@ -59,13 +59,13 @@ breadcrumb:
 ---
 ```
 
-In this example, because the Front Matter contains `layout: content`, Jekyll knows to generate a breadcrumb using the `title_display` and `breadcrumb` attributes, and we end up with something like this:
+In this example, because the front matter contains `layout: content`, Jekyll knows to generate a breadcrumb using the `title_display` and `breadcrumb` attributes, and we end up with something like this:
 
 ![Example of Title and Breadcrumb](https://cloud.githubusercontent.com/assets/4803473/15197335/8b41276c-1796-11e6-9e3c-fce48de92066.png)
 
 ### Available attributes
  
-* **layout**: should be set to 'content' for all EITI content pages.
+* **layout**: should be set to 'content' for all content pages.
 * **title**: text that displays in the site `<head>`. It is visible in your browser tab or when a page appears as an embedded link.
 * **title_display** (optional): The page title visible on the top of the content. If there is no `title_display` specified, it will default to using `title`.
 * **breadcrumb** (optional): The breadcrumb is an indicator of which section of the site a particular page is in. It has two attributes, `title`, for display text and `permalink`, for the associated link.
@@ -112,7 +112,7 @@ nav_items:
 
 ### Emphasize a paragraph
 
-Blockquotes do **not** function normally in EITI content pages. In both Github-Flavored Markdown or kramdown, using blockquote syntax (`>`) generates a blockquote, so that this
+Blockquotes do **not** function normally in NRRD content pages. In both Github-Flavored Markdown or kramdown, using blockquote syntax (`>`) generates a blockquote, so that this
 
 ```
 > Example blockquote
@@ -127,7 +127,7 @@ becomes this:
 > that has two lines
 
 
-In EITI content pages, using blockquotes creates larger text with added spacing. It is best used at the top of pages, such as [here](https://useiti.doi.gov/how-it-works/revenues/)
+In NRRD content pages, using blockquotes creates larger text with added spacing. It is best used at the top of pages, such as [here](https://revenuedata.doi.gov/how-it-works/revenues/)
 
 ### Add footnotes
 
