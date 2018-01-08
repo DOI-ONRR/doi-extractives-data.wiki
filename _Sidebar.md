@@ -6,7 +6,7 @@
 ### Development
 * [Preview URLs](Preview-urls)
 * [How to review a PR](How-to-review-a-pull-request)
-* [NRRD-flavored Markdown](EITI-flavored-Markdown)
+* [NRRD-flavored Markdown](NRRD-flavored-markdown)
 * [Content guide](Content-guide)
 * [Information architecture](Information-architecture)
 * [Little rules for designing with data](Little-rules-for-designing-with-data)
