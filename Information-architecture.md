@@ -1,65 +1,127 @@
-## Proposed sitemap revisions (June 2016)
+### Home [/](https://revenuedata.doi.gov/)
 
-No change to main nav items, which will continue to be **Home**, **About USEITI**, **How it Works**, **Explore Data**, and **Case Studies**.
+### About this site [about/](https://revenuedata.doi.gov/about/)
 
-Most changes will be within **How it Works** and **Explore Data**:
+* **About this site**
+  - updated fall 2017
+* **Report** [about/report/](https://revenuedata.doi.gov/about/report/)
+  - updated fall 2017
+  - archive of Annual Reports
+* **What’s new** [about/whats-new/](https://revenuedata.doi.gov/about/whats-new/)
+  - outdated, unlinked from anywhere
 
-### How it works
+### How it works [how-it-works/](https://revenuedata.doi.gov/how-it-works/)
+
+*Structure based on 2015 Annual Report.*
 
 * **Who owns land and natural resources in the United States?**
-  * Ownership [how-it-works/ownership/](https://useiti.doi.gov/how-it-works/ownership/)
-* **What are the federal laws and regulations governing natural resources in the United States?**
-  * Federal laws and regulations [how-it-works/federal-laws/](https://useiti.doi.gov/how-it-works/federal-laws/)
-  * Federal reforms [how-it-works/federal-reforms/](https://useiti.doi.gov/how-it-works/federal-reforms/)
+  * Ownership [how-it-works/ownership/](https://revenuedata.doi.gov/how-it-works/ownership/)
+    - developed by IA for 2015 Annual Report
+* **What natural resources are extracted in the U.S.?**
+  * Fossil fuels [how-it-works/fossil-fuels/](https://revenuedata.doi.gov/how-it-works/fossil-fuels/)
+    - developed by IA for 2015 Annual Report
+  * Nonenergy minerals [how-it-works/nonenergy-minerals/](https://revenuedata.doi.gov/how-it-works/nonenergy-minerals/)
+    - developed by IA for 2015 Annual Report, added sections for 2017 Annual Report
+  * Renewables [how-it-works/renewables/](https://revenuedata.doi.gov/how-it-works/renewables/)
+    - developed by IA for 2015 Annual Report, added sections for 2017 Annual Report
+  * Forestry [how-it-works/forestry/](https://revenuedata.doi.gov/how-it-works/forestry/)
+    - developed by IA for 2017 Annual Report
+* **What laws and regulations govern natural resource extraction in the U.S.?**
+  * Federal laws and regulations [how-it-works/federal-laws/](https://revenuedata.doi.gov/how-it-works/federal-laws/)
+  * Federal reforms [how-it-works/federal-reforms/](https://revenuedata.doi.gov/how-it-works/federal-reforms/)
+  * State laws and regulations [how-it-works/state-laws-and-regulations/](https://revenuedata.doi.gov/how-it-works/state-laws-and-regulations/)
+  * Tribal laws and regulations [how-it-works/tribal-laws-and-regulations/](https://revenuedata.doi.gov/how-it-works/tribal-laws-and-regulations/)
+* **How are natural resources on tribal land governed?**
+  * Ownership and governance [how-it-works/tribal-ownership-governance/](https://revenuedata.doi.gov/how-it-works/tribal-ownership-governance/)
+  * Production [how-it-works/tribal-production/](https://revenuedata.doi.gov/how-it-works/tribal-production/)
+  * Tribal revenue [how-it-works/tribal-revenue/](https://revenuedata.doi.gov/how-it-works/tribal-revenue/)
+  * Economic impact [how-it-works/tribal-economic-impact/](https://revenuedata.doi.gov/how-it-works/tribal-economic-impact/)
 * **How do natural resources result in federal revenue?**
-  * Production [how-it-works/production/](https://useiti.doi.gov/how-it-works/production/) [maybe move all resource-specific info to diving graphics?]
-    * Oil & gas — Offshore [how-it-works/offshore-oil-gas/](https://useiti.doi.gov/how-it-works/offshore-oil-gas/)
-      * Onshore [how-it-works/onshore-oil-gas/](https://useiti.doi.gov/how-it-works/onshore-oil-gas/)
-    * Coal [how-it-works/coal/](https://useiti.doi.gov/how-it-works/coal/)
-    * Nonenergy minerals [how-it-works/minerals/](https://useiti.doi.gov/how-it-works/minerals/)
-    * Renewable energy — Onshore [how-it-works/onshore-renewables/](https://useiti.doi.gov/how-it-works/onshore-renewables/)
-      * Offshore [how-it-works/offshore-renewables/](https://useiti.doi.gov/how-it-works/offshore-renewables/)
-  * Revenues [how-it-works/revenues/](https://useiti.doi.gov/how-it-works/revenues/)
-    * Federal revenue by company [explore/federal-revenue-by-company/](https://useiti.doi.gov/explore/federal-revenue-by-company/)
-    * Corporate income tax how-it-works/corporate-income-tax/
-    * Abandoned Mine Land Reclamation Program /how-it-works/aml-reclamation-program/
-    * Coal Excise Taxes how-it-works/coal-excise-tax/
-* **How does the United States ensure accuracy and accountability in natural resource revenues?**
-  * Accounting process how-it-works/oversight/
-  * Reconciliation how-it-works/reconciliation/
-* **How is natural resource extraction governed in U.S. states and on  tribal lands?**
-  * State laws, regulations, and info [how-it-works/state-laws-and-regulations/](https://useiti.doi.gov/how-it-works/state-laws-and-regulations/)
-  * Links to opt-in states
-  * Tribal laws, regulations, and info [how-it-works/tribal-laws-and-regulations/](https://useiti.doi.gov/how-it-works/tribal-laws-and-regulations/)
-  * ~Opt-in tribal data~ _Not available for 2016_
+  * **The production process**
+    * Oil & gas — Offshore [how-it-works/offshore-oil-gas/](https://revenuedata.doi.gov/how-it-works/offshore-oil-gas/)
+    * Oil & gas — Onshore [how-it-works/onshore-oil-gas/](https://revenuedata.doi.gov/how-it-works/onshore-oil-gas/)
+    * Coal [how-it-works/coal/](https://revenuedata.doi.gov/how-it-works/coal/)
+    * Nonenergy minerals [how-it-works/minerals/](https://revenuedata.doi.gov/how-it-works/minerals/)
+    * Renewable energy — Onshore [how-it-works/onshore-renewables/](https://revenuedata.doi.gov/how-it-works/onshore-renewables/)
+    * Renewable energy — Offshore [how-it-works/offshore-renewables/](https://revenuedata.doi.gov/how-it-works/offshore-renewables/)
+  * **Understanding federal revenues**
+    * Learn how revenues work [how-it-works/revenues/](https://revenuedata.doi.gov/how-it-works/revenues/)
+    * Federal revenue by company [explore/federal-revenue-by-company/](https://revenuedata.doi.gov/explore/federal-revenue-by-company/)
+    * Corporate income tax [how-it-works/corporate-income-tax/](https://revenuedata.doi.gov/how-it-works/corporate-income-tax/)
+    * Abandoned Mine Land Reclamation Program [how-it-works/aml-reclamation-program/](https://revenuedata.doi.gov/how-it-works/aml-reclamation-program/)
+    * Coal Excise Taxes [how-it-works/coal-excise-tax/](https://revenuedata.doi.gov/how-it-works/coal-excise-tax/)
+    * Leasing process: offshore oil, gas, and sulphur [how-it-works/lease-process-offshore/](https://revenuedata.doi.gov/how-it-works/lease-process-offshore/)
+    * Leasing process: onshore oil and gas [how-it-works/lease-process-onshore/](https://revenuedata.doi.gov/how-it-works/lease-process-onshore/)
+* **How does the U.S. ensure accuracy and accountability in natural resource revenues?**
+  * Audits and assurances [how-it-works/audits-and-assurances/](https://revenuedata.doi.gov/how-it-works/audits-and-assurances/)
+  * Reconciliation [how-it-works/reconciliation/2016/](https://revenuedata.doi.gov/how-it-works/reconciliation/2016/)
 
-### Explore Data
+### Explore data
 
-Explore revenue, production, disbursements, and economic impact by location.
+* **National profile page** [explore/](https://revenuedata.doi.gov/explore/)
+  * Production
+    - Nationwide
+    - Federal lands and waters
+  * Revenue
+    - Federal land
+    - Federal tax revenue
+  * Disbursements
+  * Economic impact
+    - GDP
+    - Wage and salary jobs
+    - Self-employment
 
-  * **National profile page**
-    * Federal revenue by location
-    * All lands and waters production
-    * Federal lands and waters production
-    * Disbursements
-    * GDP
-    * Jobs
-    * Exports
-  * **State/offshore profile pages**
-    * Land ownership
-    * Process
-      * State regulations (for 18 states)
-    * Revenue
-      * Federal revenue by location
-    * Production
-      * All lands and waters production
-      * Federal lands and waters production
-    * Economic impact
-      * Jobs
-      * GDP
-      * Exports
-    * Disbursements
+* **State profile pages**
+  * Top | Overview
+  * Production
+    - Entire state | Energy production in the entire state of [state]
+    - Federal land | Production on federal land in [state]
+    - State land | Production on state land in [state]
+  * Revenue
+    - Federal revenue
+      + Revenue from production on federal land by resource
+      + Revenue from production on federal land by county
+      + Federal tax revenue
+    - State revenue
+      + Revenue sustainability (opt-in states)
+      + Tax expenditures (opt-in states)
+  * Disbursements
+    - Federal disbursements
+    - State disbursements
+      + Saving and spending revenue from extraction (opt-in states)
+  * Economic impact
+    - GDP | Gross domestic product (GDP)
+    - Wage and salary jobs
+      + Wage and salary jobs by commodity
+    - Self-employment
+    - Exports
+  * State governance (priority and opt-in states)
+    - [Sections vary by state]
+    - State agencies (opt-in states)
+    - Fiscal costs (opt-in states)
 
+### Case studies [case-studies/](https://revenuedata.doi.gov/case-studies/)
+
+* North Slope Borough, Alaska [case-studies/north-slope/](https://revenuedata.doi.gov/case-studies/north-slope/)
+* Greenlee County, Arizona [/case-studies/greenlee/](https://revenuedata.doi.gov/case-studies/greenlee/)
+* Pima County, Arizona [/case-studies/pima/](https://revenuedata.doi.gov/case-studies/pima/)
+* Kern County, California [/case-studies/kern/](https://revenuedata.doi.gov/case-studies/kern/)
+* DeSoto Parish, Louisiana [/case-studies/desoto/](https://revenuedata.doi.gov/case-studies/desoto/)
+* Marquette County, Michigan [/case-studies/marquette/](https://revenuedata.doi.gov/case-studies/marquette/)
+* St. Louis County, Minnesota [/case-studies/st-louis/](https://revenuedata.doi.gov/case-studies/st-louis/)
+* Elko and Eureka Counties, Nevada [/case-studies/elko-and-eureka/](https://revenuedata.doi.gov/case-studies/elko-and-eureka/)
+* Humboldt and Lander Counties, Nevada [/case-studies/humboldt-and-lander/](https://revenuedata.doi.gov/case-studies/humboldt-and-lander/)
+* Tarrant and Johnson Counties, Texas [/case-studies/greenlee/](https://revenuedata.doi.gov/case-studies/greenlee/)
+* Campbell County, Wyoming [/case-studies/campbell/](https://revenuedata.doi.gov/case-studies/campbell/)
+* Boone, Logan, and Mingo Counties, West Virginia [/case-studies/boone-logan-and-mingo/](https://revenuedata.doi.gov/case-studies/boone-logan-and-mingo/)
+
+### Downloads | Download data and documentation [downloads/](https://revenuedata.doi.gov/downloads/)
+
+* Federal revenue by location [downloads/federal-revenue-by-location/](https://revenuedata.doi.gov/downloads/federal-revenue-by-location/)
+* Federal revenue by company [downloads/federal-revenue-by-company/](https://revenuedata.doi.gov/downloads/federal-revenue-by-company/)
+* Reconciliation [downloads/reconciliation/](https://revenuedata.doi.gov/downloads/reconciliation/)
+* Disbursements [downloads/disbursements/](https://revenuedata.doi.gov/downloads/disbursements/)
+* Federal production by location [downloads/federal-production/](https://revenuedata.doi.gov/downloads/federal-production/)
 
 ***
 
