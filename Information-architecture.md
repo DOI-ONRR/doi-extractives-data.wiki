@@ -84,7 +84,7 @@
 
 _This is the most data-driven section of the site. Datasets come from ONRR, EIA, and Census. Some general contextual content is woven into the data visualizations._
 
-*National profile page** | [/explore/](https://revenuedata.doi.gov/explore/)
+**National profile page** | [/explore/](https://revenuedata.doi.gov/explore/)
 
 * Production
   - Nationwide
