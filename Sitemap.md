@@ -89,7 +89,7 @@ _All pages in this section were expanded or developed by the EITI IA for the 201
 
 _This is the most data-driven section of the site. Datasets come from ONRR, EIA, and Census. Some general contextual content is woven into these pages to help users understand the data visualizations._
 
-**[National profile page](https://revenuedata.doi.gov/explore/)**
+#### [National profile page](https://revenuedata.doi.gov/explore/)
 
 * Production
   - Nationwide
@@ -103,7 +103,7 @@ _This is the most data-driven section of the site. Datasets come from ONRR, EIA,
   - Wage and salary jobs
   - Self-employment
 
-**State profile pages**
+#### State profile pages
 
 URL format: `https://revenuedata.doi.gov/explore/TWO_LETTER_STATE_ABBREVIATION/`. There are 51 of these pages (one for each state and Washington, DC). For example:
 
@@ -141,7 +141,7 @@ _Supplementary custom content for priority and opt-in states was provided by the
   - State agencies (opt-in states)
   - Fiscal costs (opt-in states)
 
-**Offshore area profile pages**
+#### Offshore area profile pages
 
 URL format: `https://revenuedata.doi.gov/explore/offshore-area/`. There are four of these pages:
 
