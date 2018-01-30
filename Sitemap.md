@@ -4,8 +4,7 @@ _As of February 2018. This includes a listing of all static pages by structure, 
 
 ### [About this site](https://revenuedata.doi.gov/about/)
 
-* **About this site**
-  - updated fall 2017
+- updated fall 2017
 * **[Report](https://revenuedata.doi.gov/about/report/)**
   - updated fall 2017
   - archive of Annual Reports
