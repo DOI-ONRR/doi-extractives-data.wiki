@@ -15,6 +15,7 @@ _As of February 2018. This includes a listing of all static pages by structure, 
 
 *This section is primarily contextual narrative content developed by the EITI IA, and the section structure is loosely based on 2015 Annual Report. This section also includes several data pages that are more process-oriented than location-based.*
 
+
 **Who owns land and natural resources in the United States?**
 
 * [Ownership](https://revenuedata.doi.gov/how-it-works/ownership/)
@@ -62,7 +63,7 @@ _All pages in this section were expanded or developed by the EITI IA for the 201
   * [Renewable energy — Onshore](https://revenuedata.doi.gov/how-it-works/onshore-renewables/)
   * [Renewable energy — Offshore](https://revenuedata.doi.gov/how-it-works/offshore-renewables/)
 * **Understanding federal revenues**
-  * [Learn how revenues work](https://revenuedata.doi.gov/how-it-works/revenues/)
+  * Learn how revenues work | [Revenues](https://revenuedata.doi.gov/how-it-works/revenues/)
     - developed by IA for 2015 Annual Report
   * [Federal revenue by company](https://revenuedata.doi.gov/explore/federal-revenue-by-company/)
     - Dataset with older filter interaction; doesn't yet include location-based data, but might in the future
@@ -86,7 +87,7 @@ _All pages in this section were expanded or developed by the EITI IA for the 201
 
 ### Explore data
 
-_This is the most data-driven section of the site. Datasets come from ONRR, EIA, and Census. Some general contextual content is woven into the data visualizations._
+_This is the most data-driven section of the site. Datasets come from ONRR, EIA, and Census. Some general contextual content is woven into these pages to help users understand the data visualizations._
 
 **[National profile page](https://revenuedata.doi.gov/explore/)**
 
@@ -104,7 +105,7 @@ _This is the most data-driven section of the site. Datasets come from ONRR, EIA,
 
 **State profile pages**
 
-URL format: `https://revenuedata.doi.gov/explore/TWO_LETTER_STATE_ABBREVIATION/`, for example:
+URL format: `https://revenuedata.doi.gov/explore/TWO_LETTER_STATE_ABBREVIATION/`. For example:
 
 - [Georgia](https://revenuedata.doi.gov/explore/GA/)
 - [Illinois](https://revenuedata.doi.gov/explore/IL/) (priority state)
