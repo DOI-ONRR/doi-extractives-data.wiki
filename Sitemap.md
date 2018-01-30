@@ -15,71 +15,83 @@ _As of February 2018. This includes a listing of all static pages by structure, 
 
 *This section is primarily contextual narrative content developed by the EITI IA, and the section structure is loosely based on 2015 Annual Report. This section also includes several data pages that are more process-oriented than location-based.*
 
-* **Who owns land and natural resources in the United States?**
-  * [Ownership](https://revenuedata.doi.gov/how-it-works/ownership/)
+
+**Who owns land and natural resources in the United States?**
+
+* [Ownership](https://revenuedata.doi.gov/how-it-works/ownership/)
+  - developed by IA for 2015 Annual Report
+
+**What natural resources are extracted in the U.S.?**
+
+* [Fossil fuels](https://revenuedata.doi.gov/how-it-works/fossil-fuels/)
+  - developed by IA for 2015 Annual Report
+* [Nonenergy minerals](https://revenuedata.doi.gov/how-it-works/nonenergy-minerals/)
+  - developed by IA for 2015 Annual Report, added sections for 2017 Annual Report
+* [Renewables](https://revenuedata.doi.gov/how-it-works/renewables/)
+  - developed by IA for 2015 Annual Report, added sections for 2017 Annual Report
+* [Forestry](https://revenuedata.doi.gov/how-it-works/forestry/)
+  - developed by IA for 2017 Annual Report
+
+**What laws and regulations govern natural resource extraction in the U.S.?**
+
+* [Federal laws and regulations](https://revenuedata.doi.gov/how-it-works/federal-laws/)
+  - developed by IA for 2015 Annual Report
+* [Federal reforms](https://revenuedata.doi.gov/how-it-works/federal-reforms/)
+  - developed by IA for 2015 Annual Report, updated for 2016
+* [State laws and regulations](https://revenuedata.doi.gov/how-it-works/state-laws-and-regulations/)
+  - developed by IA for 2015 Annual Report
+  - state-specific legal and fiscal governance information was moved to individual state pages in 2016
+* [Tribal laws and regulations](https://revenuedata.doi.gov/how-it-works/tribal-laws-and-regulations/)
+  - developed by IA for 2015 Annual Report, expanded and restructed for 2017 Annual Report
+
+**How are natural resources on tribal land governed?**
+
+* [Ownership and governance](https://revenuedata.doi.gov/how-it-works/tribal-ownership-governance/)
+  - developed by IA for 2017 Annual Report
+* [Production](https://revenuedata.doi.gov/how-it-works/tribal-production/)
+  - developed by IA for 2017 Annual Report
+* [Tribal revenue](https://revenuedata.doi.gov/how-it-works/tribal-revenue/)
+  - developed by IA for 2017 Annual Report
+* [Economic impact](https://revenuedata.doi.gov/how-it-works/tribal-economic-impact/)
+  - developed by IA for 2017 Annual Report
+
+**How do natural resources result in federal revenue?**
+
+* **The production process**
+  * [Oil & gas — Offshore](https://revenuedata.doi.gov/how-it-works/offshore-oil-gas/)
     - developed by IA for 2015 Annual Report
-* **What natural resources are extracted in the U.S.?**
-  * [Fossil fuels](https://revenuedata.doi.gov/how-it-works/fossil-fuels/)
+  * [Oil & gas — Onshore](https://revenuedata.doi.gov/how-it-works/onshore-oil-gas/)
     - developed by IA for 2015 Annual Report
-  * [Nonenergy minerals](https://revenuedata.doi.gov/how-it-works/nonenergy-minerals/)
-    - developed by IA for 2015 Annual Report, added sections for 2017 Annual Report
-  * [Renewables](https://revenuedata.doi.gov/how-it-works/renewables/)
-    - developed by IA for 2015 Annual Report, added sections for 2017 Annual Report
-  * [Forestry](https://revenuedata.doi.gov/how-it-works/forestry/)
-    - developed by IA for 2017 Annual Report
-* **What laws and regulations govern natural resource extraction in the U.S.?**
-  * [Federal laws and regulations](https://revenuedata.doi.gov/how-it-works/federal-laws/)
+  * [Coal](https://revenuedata.doi.gov/how-it-works/coal/)
     - developed by IA for 2015 Annual Report
-  * [Federal reforms](https://revenuedata.doi.gov/how-it-works/federal-reforms/)
-    - developed by IA for 2015 Annual Report, updated for 2016
-  * [State laws and regulations](https://revenuedata.doi.gov/how-it-works/state-laws-and-regulations/)
+  * [Nonenergy minerals](https://revenuedata.doi.gov/how-it-works/minerals/)
     - developed by IA for 2015 Annual Report
-    - state-specific legal and fiscal governance information was moved to individual state pages in 2016
-  * [Tribal laws and regulations](https://revenuedata.doi.gov/how-it-works/tribal-laws-and-regulations/)
-    - developed by IA for 2015 Annual Report, expanded and restructed for 2017 Annual Report
-* **How are natural resources on tribal land governed?**
-  * [Ownership and governance](https://revenuedata.doi.gov/how-it-works/tribal-ownership-governance/)
-    - developed by IA for 2017 Annual Report
-  * [Production](https://revenuedata.doi.gov/how-it-works/tribal-production/)
-    - developed by IA for 2017 Annual Report
-  * [Tribal revenue](https://revenuedata.doi.gov/how-it-works/tribal-revenue/)
-    - developed by IA for 2017 Annual Report
-  * [Economic impact](https://revenuedata.doi.gov/how-it-works/tribal-economic-impact/)
-    - developed by IA for 2017 Annual Report
-* **How do natural resources result in federal revenue?**
-  * **The production process**
-    * [Oil & gas — Offshore](https://revenuedata.doi.gov/how-it-works/offshore-oil-gas/)
-      - developed by IA for 2015 Annual Report
-    * [Oil & gas — Onshore](https://revenuedata.doi.gov/how-it-works/onshore-oil-gas/)
-      - developed by IA for 2015 Annual Report
-    * [Coal](https://revenuedata.doi.gov/how-it-works/coal/)
-      - developed by IA for 2015 Annual Report
-    * [Nonenergy minerals](https://revenuedata.doi.gov/how-it-works/minerals/)
-      - developed by IA for 2015 Annual Report
-    * [Renewable energy — Onshore](https://revenuedata.doi.gov/how-it-works/onshore-renewables/)
-      - developed by IA for 2015 Annual Report
-    * [Renewable energy — Offshore](https://revenuedata.doi.gov/how-it-works/offshore-renewables/)
-      - developed by IA for 2015 Annual Report
-  * **Understanding federal revenues**
-    * [Learn how revenues work](https://revenuedata.doi.gov/how-it-works/revenues/)
+  * [Renewable energy — Onshore](https://revenuedata.doi.gov/how-it-works/onshore-renewables/)
     - developed by IA for 2015 Annual Report
-    * [Federal revenue by company](https://revenuedata.doi.gov/explore/federal-revenue-by-company/)
-      - Dataset with older filter interaction; doesn't yet include location-based data, but might in the future
-    * [Corporate income tax](https://revenuedata.doi.gov/how-it-works/corporate-income-tax/)
-      - developed by IA for 2015 Annual Report
-    * [Abandoned Mine Land Reclamation Program](https://revenuedata.doi.gov/how-it-works/aml-reclamation-program/)
-      - developed by IA for 2016 Annual Report
-    * [Coal Excise Taxes](https://revenuedata.doi.gov/how-it-works/coal-excise-tax/)
-      - developed by IA for 2016 Annual Report
-    * [Leasing process: offshore oil, gas, and sulphur](https://revenuedata.doi.gov/how-it-works/lease-process-offshore/)
-      - developed by IA for 2017 Annual Report
-    * [Leasing process: onshore oil and gas](https://revenuedata.doi.gov/how-it-works/lease-process-onshore/)
-      - developed by IA for 2017 Annual Report
-* **How does the U.S. ensure accuracy and accountability in natural resource revenues?**
-  * [Audits and assurances](https://revenuedata.doi.gov/how-it-works/audits-and-assurances/)
+  * [Renewable energy — Offshore](https://revenuedata.doi.gov/how-it-works/offshore-renewables/)
+    - developed by IA for 2015 Annual Report
+* **Understanding federal revenues**
+  * [Learn how revenues work](https://revenuedata.doi.gov/how-it-works/revenues/)
+  - developed by IA for 2015 Annual Report
+  * [Federal revenue by company](https://revenuedata.doi.gov/explore/federal-revenue-by-company/)
+    - Dataset with older filter interaction; doesn't yet include location-based data, but might in the future
+  * [Corporate income tax](https://revenuedata.doi.gov/how-it-works/corporate-income-tax/)
+    - developed by IA for 2015 Annual Report
+  * [Abandoned Mine Land Reclamation Program](https://revenuedata.doi.gov/how-it-works/aml-reclamation-program/)
     - developed by IA for 2016 Annual Report
-  * [Reconciliation](https://revenuedata.doi.gov/how-it-works/reconciliation/2016/)
-    - this dataset is highly specific to the EITI Standard, and was gathered and validated by the EITI IA
+  * [Coal Excise Taxes](https://revenuedata.doi.gov/how-it-works/coal-excise-tax/)
+    - developed by IA for 2016 Annual Report
+  * [Leasing process: offshore oil, gas, and sulphur](https://revenuedata.doi.gov/how-it-works/lease-process-offshore/)
+    - developed by IA for 2017 Annual Report
+  * [Leasing process: onshore oil and gas](https://revenuedata.doi.gov/how-it-works/lease-process-onshore/)
+    - developed by IA for 2017 Annual Report
+
+**How does the U.S. ensure accuracy and accountability in natural resource revenues?**
+
+* [Audits and assurances](https://revenuedata.doi.gov/how-it-works/audits-and-assurances/)
+  - developed by IA for 2016 Annual Report
+* [Reconciliation](https://revenuedata.doi.gov/how-it-works/reconciliation/2016/)
+  - this dataset is highly specific to the EITI Standard, and was gathered and validated by the EITI IA
 
 ### Explore data
 
@@ -109,7 +121,7 @@ URL format: `https://revenuedata.doi.gov/explore/TWO_LETTER_STATE_ABBREVIATION/`
 
 _Supplementary custom content for the priority and opt-in states has been provided by the EITI IA and managed in the state-specific markdown files._
 
-* Top Overview
+* Top | Overview
 * Production
   - Entire state Energy production in the entire state of [state]
   - Federal land Production on federal land in [state]
