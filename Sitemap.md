@@ -105,13 +105,13 @@ _This is the most data-driven section of the site. Datasets come from ONRR, EIA,
 
 **State profile pages**
 
-URL format: `https://revenuedata.doi.gov/explore/TWO_LETTER_STATE_ABBREVIATION/`. For example:
+URL format: `https://revenuedata.doi.gov/explore/TWO_LETTER_STATE_ABBREVIATION/`. There are 51 of these pages (one for each state and Washington, DC). For example:
 
 - [Georgia](https://revenuedata.doi.gov/explore/GA/)
 - [Illinois](https://revenuedata.doi.gov/explore/IL/) (priority state)
 - [Wyoming](https://revenuedata.doi.gov/explore/WY/) (opt-in state)
 
-_Supplementary custom content for priority and opt-in states was provided by the EITI IA and is managed in state-specific markdown files._
+_Supplementary custom content for priority and opt-in states was provided by the EITI IA and is manually updated in state-specific Markdown files._
 
 * Top | Overview
 * Production
@@ -140,6 +140,23 @@ _Supplementary custom content for priority and opt-in states was provided by the
   - [Sections vary by state]
   - State agencies (opt-in states)
   - Fiscal costs (opt-in states)
+
+**Offshore area profile pages**
+
+URL format: `https://revenuedata.doi.gov/explore/offshore-area/`. There are four of these pages:
+
+- [Alaska offshore region](https://revenuedata.doi.gov/explore/offshore-alaska/)
+- [Atlantic Ocean](https://revenuedata.doi.gov/explore/offshore-atlantic/)
+- [Gulf of Mexico](https://revenuedata.doi.gov/explore/offshore-gulf/)
+- [Pacific Ocean](https://revenuedata.doi.gov/explore/offshore-pacific/)
+
+_These pages are essentially abbreviated versions of the state pages. All data comes from datasets (none is manually updated via Markdown files)._
+
+* Top | Overview
+* Production
+* Federal revenue
+  - By resource
+  - By offshore area
 
 ### [Case studies](https://revenuedata.doi.gov/case-studies/)
 
