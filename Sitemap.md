@@ -15,7 +15,6 @@ _As of February 2018. This includes a listing of all static pages by structure, 
 
 *This section is primarily contextual narrative content developed by the EITI IA, and the section structure is loosely based on 2015 Annual Report. This section also includes several data pages that are more process-oriented than location-based.*
 
-
 **Who owns land and natural resources in the United States?**
 
 * [Ownership](https://revenuedata.doi.gov/how-it-works/ownership/)
@@ -64,7 +63,7 @@ _All pages in this section were expanded or developed by the EITI IA for the 201
   * [Renewable energy — Offshore](https://revenuedata.doi.gov/how-it-works/offshore-renewables/)
 * **Understanding federal revenues**
   * [Learn how revenues work](https://revenuedata.doi.gov/how-it-works/revenues/)
-  - developed by IA for 2015 Annual Report
+    - developed by IA for 2015 Annual Report
   * [Federal revenue by company](https://revenuedata.doi.gov/explore/federal-revenue-by-company/)
     - Dataset with older filter interaction; doesn't yet include location-based data, but might in the future
   * [Corporate income tax](https://revenuedata.doi.gov/how-it-works/corporate-income-tax/)
