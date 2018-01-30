@@ -41,35 +41,27 @@ _As of February 2018. This includes a listing of all static pages by structure, 
 * [State laws and regulations](https://revenuedata.doi.gov/how-it-works/state-laws-and-regulations/)
   - developed by IA for 2015 Annual Report
   - state-specific legal and fiscal governance information was moved to individual state pages in 2016
-* [Tribal laws and regulations](https://revenuedata.doi.gov/how-it-works/tribal-laws-and-regulations/)
-  - developed by IA for 2015 Annual Report, expanded and restructed for 2017 Annual Report
+* Tribal laws and regulations
+  - developed by IA for 2015 Annual Report; now a redirect to the expanded Tribal section (just below)
 
 **How are natural resources on tribal land governed?**
 
+_All pages in this section were expanded or developed by the EITI IA for the 2017 Annual Report._
+
 * [Ownership and governance](https://revenuedata.doi.gov/how-it-works/tribal-ownership-governance/)
-  - developed by IA for 2017 Annual Report
 * [Production](https://revenuedata.doi.gov/how-it-works/tribal-production/)
-  - developed by IA for 2017 Annual Report
 * [Tribal revenue](https://revenuedata.doi.gov/how-it-works/tribal-revenue/)
-  - developed by IA for 2017 Annual Report
 * [Economic impact](https://revenuedata.doi.gov/how-it-works/tribal-economic-impact/)
-  - developed by IA for 2017 Annual Report
 
 **How do natural resources result in federal revenue?**
 
-* **The production process**
+* **The production process** (aka "diving graphics"): _all pages in this section were developed by the EITI IA for the 2015 Annual Report_
   * [Oil & gas — Offshore](https://revenuedata.doi.gov/how-it-works/offshore-oil-gas/)
-    - developed by IA for 2015 Annual Report
   * [Oil & gas — Onshore](https://revenuedata.doi.gov/how-it-works/onshore-oil-gas/)
-    - developed by IA for 2015 Annual Report
   * [Coal](https://revenuedata.doi.gov/how-it-works/coal/)
-    - developed by IA for 2015 Annual Report
   * [Nonenergy minerals](https://revenuedata.doi.gov/how-it-works/minerals/)
-    - developed by IA for 2015 Annual Report
   * [Renewable energy — Onshore](https://revenuedata.doi.gov/how-it-works/onshore-renewables/)
-    - developed by IA for 2015 Annual Report
   * [Renewable energy — Offshore](https://revenuedata.doi.gov/how-it-works/offshore-renewables/)
-    - developed by IA for 2015 Annual Report
 * **Understanding federal revenues**
   * [Learn how revenues work](https://revenuedata.doi.gov/how-it-works/revenues/)
   - developed by IA for 2015 Annual Report
@@ -119,7 +111,7 @@ URL format: `https://revenuedata.doi.gov/explore/TWO_LETTER_STATE_ABBREVIATION/`
 - [Illinois](https://revenuedata.doi.gov/explore/IL/) (priority state)
 - [Wyoming](https://revenuedata.doi.gov/explore/WY/) (opt-in state)
 
-_Supplementary custom content for the priority and opt-in states has been provided by the EITI IA and managed in the state-specific markdown files._
+_Supplementary custom content for priority and opt-in states was provided by the EITI IA and is managed in state-specific markdown files._
 
 * Top | Overview
 * Production
@@ -151,7 +143,7 @@ _Supplementary custom content for the priority and opt-in states has been provid
 
 ### [Case studies](https://revenuedata.doi.gov/case-studies/)
 
-_Content structure and substance came from the 2015 Annual Report, and was determined by the EITI IA. Numbers and citations were updated for the 2016 and 2017 Annual Reports. Much of this data requires county-level research, which was done by the IA._
+_Content structure and substance came from the 2015 Annual Report, and was developed by the EITI IA. Numbers and citations were updated for the 2016 and 2017 Annual Reports. Much of this data requires county-level research, which was done by the IA._
 
 * [North Slope Borough, Alaska](https://revenuedata.doi.gov/case-studies/north-slope/)
 * [Greenlee County, Arizona](https://revenuedata.doi.gov/case-studies/greenlee/)
