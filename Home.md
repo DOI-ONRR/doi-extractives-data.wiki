@@ -10,7 +10,7 @@ Our team follows [user-centered development practices](http://en.wikipedia.org/w
 - [Product vision](https://github.com/18F/doi-extractives-data/wiki/Product-vision)
 - [Hypotheses](https://github.com/18F/doi-extractives-data/wiki/Hypotheses/)
 - [Research branch](https://github.com/18F/doi-extractives-data/tree/research/research)
-- [User scenarios](https://github.com/18F/doi-extractives-data/tree/research/User-scenarios)
+- [User scenarios](https://github.com/18F/doi-extractives-data/wiki/User-scenarios)
 
 ### Current status
 
