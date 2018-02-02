@@ -1,5 +1,6 @@
 ### Process
 * [Problem statement](Problem-Statement)
+* [Product vision](Product-vision)
 * [Hypotheses](Hypotheses)
 * [User research](https://github.com/18F/doi-extractives-data/tree/research/research)
 
