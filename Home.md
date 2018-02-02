@@ -7,8 +7,10 @@ Our team follows [user-centered development practices](http://en.wikipedia.org/w
 ### Key documents
 
 - [Problem statement](https://github.com/18F/doi-extractives-data/wiki/Problem-Statement/)
-- [Project hypotheses](https://github.com/18F/doi-extractives-data/wiki/Hypotheses/)
+- [Product vision](https://github.com/18F/doi-extractives-data/wiki/Product-vision)
+- [Hypotheses](https://github.com/18F/doi-extractives-data/wiki/Hypotheses/)
 - [Research branch](https://github.com/18F/doi-extractives-data/tree/research/research)
+- [User scenarios](https://github.com/18F/doi-extractives-data/tree/research/User-scenarios)
 
 ### Current status
 
