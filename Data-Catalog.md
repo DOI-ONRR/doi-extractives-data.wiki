@@ -17,7 +17,7 @@ Type | Source | Commodities | Geography | Years
 1. DOI Revenue data describes federal revenue from natural resource extraction on federal land and waters.
   * Revenues are measured in US dollars, and are collected on a calendar year basis.
   * They relate to both onshore (counties) and [offshore areas](#offshore-areas).
-1. They come from the [Department of the Interior]'s Office of Natural Resources Revenue, or [ONRR]. There are two files in CSV format:
+1. They come from the Department of the Interior's Office of Natural Resources Revenue, or [ONRR]. There are two files in CSV format:
   * County revenues (from which we can derive state revenues)
   * Offshore revenues (by region and planning area)
 1. See [the README](https://github.com/18F/doi-extractives-data/tree/master/data/revenue#readme) for information on source columns
