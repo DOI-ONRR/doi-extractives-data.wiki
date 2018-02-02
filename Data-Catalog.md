@@ -7,12 +7,12 @@ This is where we're organizing information about the data. When we're done, ther
 1. Any gotchas or other weirdnesses with the data.
 
 
-## <a name="federal-revenue" href="https://useiti.doi.gov/explore/federal-revenue-by-location">Federal Revenue by Location</a>
+## <a name="federal-revenue" href="https://revenuedata.doi.gov/downloads/federal-revenue-by-location/">Federal Revenue by Location</a>
 _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types._
 
 Type | Source | Commodities | Geography | Years
 :--- | :----- | :---------- | :-------- | :----
-[Federal Revenue by Location](Data-Catalog#federal-revenue) | ONRR | _all_ | states, counties, offshore | 2006-2015
+[Federal Revenue by Location](Data-Catalog#federal-revenue) | ONRR | _all_ | states, counties, offshore | 2006-2017
 
 1. DOI Revenue data describes federal revenue from natural resource extraction on federal land and waters.
   * Revenues are measured in US dollars, and are collected on a calendar year basis.
@@ -29,7 +29,7 @@ Type | Source | Commodities | Geography | Years
   * Revenues may be negative! ONRR refers to these as "adjustments", and they account for revenues from overpayment in previous years.
   * Negative revenues are formatted with parentheses, e.g.: `$ (2,165.80)`
 
-## <a name="company-revenue" href="https://useiti.doi.gov/explore/federal-revenue-by-company">Federal Revenues by Company</a>
+## <a name="company-revenue" href="https://revenuedata.doi.gov/how-it-works/federal-revenue-by-company/2016/">Federal Revenues by Company</a>
 _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types._
 
 Type | Source | Commodities | Geography | Years
@@ -55,12 +55,12 @@ Type | Source | Commodities | Geography | Years
   * We originally had hoped to display company-reported revenues in this same interaction, but it turns out that we didn't ask for the same columns/types of information in the company-reported data so we can't combine the datasets. The company-reported information will be available as a download.
   * Federal corporate income tax payments will be shown elsewhere on the site.
 
-## <a name="disbursements" href="https://useiti.doi.gov/explore/disbursements">Disbursements</a>
+## <a name="disbursements" href="https://revenuedata.doi.gov/downloads/disbursements/">Disbursements</a>
 _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types._
 
 Type | Source | Commodities | Geography | Years
 :--- | :----- | :---------- | :-------- | :----
-Disbursements | ONRR | _n/a_ | Depends on fund, mostly by state | 2012-2015
+Disbursements | ONRR | _n/a_ | Depends on fund, mostly by state | 2014-2017
 
 1. This is the amount of money earned from extraction on federal lands disbursed to various legislated funds.
 1. This is provided by ONRR.
@@ -74,10 +74,10 @@ Disbursements | ONRR | _n/a_ | Depends on fund, mostly by state | 2012-2015
   * Since the buckets of money are mostly legislated amounts, the difference between years is negligible and comparisons across years does not add much value.
   * One tricky point of policy is that for the Land and Water Conservation Act, the bucket amount is legislated, but must be approved for spend by Congress every year. It does not always get approved to their bucket is not a true representation of dollars-to-conservation.
 1. Notes
-  * We have a more detailed breakdown of data for the Land and Water Conservation Act (amounts granted to specific projects in specific states from 2011 - 2014). See [the README](https://github.com/18F/doi-extractives-data/tree/dev/data/disbursements/lwcf) for more information.
+  * We have a more detailed breakdown of data for the Land and Water Conservation Act (amounts granted to specific projects in specific states from 2011 - 2016). See [the README](c) for more information.
   * We have a request out for a similar breakdown for Historic Preservation Act data, but we don't expect it in time for December launch.
 
-## <a name="federal-production" href="https://useiti.doi.gov/explore/federal-production">Production on Federal Lands and Waters</a>
+## <a name="federal-production" href="https://revenuedata.doi.gov/downloads/federal-production/">Production on Federal Lands and Waters</a>
 _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types._
 
 Type | Source | Commodities | Geography | Years
@@ -102,12 +102,12 @@ Type | Source | Commodities | Geography | Years
   * Production volumes can't be summed up across products because they're each measured in different units and have different uses.
   * Some data is withheld at the county level (for example, where there is only one mine per county)
 
-## <a name="all-production" href="https://useiti.doi.gov/explore/all-lands-production">Production on All Lands and Waters</a>
+## <a name="all-production" href="https://revenuedata.doi.gov/downloads/#production">Production on All Lands and Waters</a>
 _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types._
 
 Type | Source | Commodities | Geography | Years
 :--- | :----- | :---------- | :-------- | :----
-[All-lands Production](Data-Catalog#all-production) | EIA | oil, gas, coal, renewables | states, counties (for coal) | 2006-2015
+[All-lands Production](Data-Catalog#all-production) | EIA | oil, gas, coal, renewables | states, counties (for coal) | 2007-2016
 
 1. This is historical production data by state (and county for coal) and offshore area for coal, oil, gas and renewables. This data is different than the previous category in that it doesn't matter who owns the land/water/resources. This data includes the previous category, Production on Federal Lands and Waters. 
 1. The data goes down to the state level, with the exception of Coal, which goes down to the county level.
@@ -128,7 +128,7 @@ Type | Source | Commodities | Geography | Years
   * For Coal, localities were not defined, so County, Parish, Census Area, and Borough were appended to be consistent with the rest of EITI Data.
 
 
-## <a name="exports" href="https://useiti.doi.gov/explore/exports">Exports</a>
+## <a name="exports" href="https://revenuedata.doi.gov/downloads/#exports">Exports</a>
 _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types._
 
 Type | Source | Commodities | Geography | Years
@@ -163,12 +163,12 @@ Type | Source | Commodities | Geography | Years
   * [Final HS6 code mapping, #2031](https://github.com/18F/doi-extractives-data/issues/2031)
 
 
-## <a name="salary-employment" href="https://useiti.doi.gov/explore/jobs">Wage and Salary Employment</a>
+## <a name="salary-employment" href="https://revenuedata.doi.gov/downloads/#jobs">Wage and Salary Employment</a>
 _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types._
 
 Type | Source | Commodities | Geography | Years
 :--- | :----- | :---------- | :-------- | :----
-[Wage & Salary Employment](Data-Catalog#salary-employment) | BLS | NAICS code 21 ("extractives industries") | states (with commodities), counties (no commodities) | 2006-2015
+[Wage & Salary Employment](Data-Catalog#salary-employment) | BLS | NAICS code 21 ("extractives industries") | states (with commodities), counties (no commodities) | 2007-2016
 
 1. This data describes the number of people (full-time and part-time) employed in natural resource extraction that receive wages or salaries from companies.
 1. It comes from the Bureau of Labor Statistics, or [BLS], specifically the Quarterly Census of Employment and Wages. The best way to get this data is from this page: http://www.bls.gov/cew/datatoc.htm and to download CSVs single files annual averages (you will need to load titles). 
@@ -180,7 +180,7 @@ Type | Source | Commodities | Geography | Years
   * [Making clear that one type of jobs data is county-level, but the other isn't, #1492](https://github.com/18F/doi-extractives-data/issues/1462)
   * If we do decide to add renewable commodities (wind, solar, geothermal) later, we will need to pull in the corresponding NAICS code CSVs from the bulk data downloads and add those counts to the extractives totals. See [issue #2168](https://github.com/18F/doi-extractives-data/issues/2168) for more info.
 
-## <a name="self-employment" href="https://useiti.doi.gov/explore/jobs">Self-Employment</a>
+## <a name="self-employment" href="https://revenuedata.doi.gov/downloads/#jobs">Self-Employment</a>
 _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types._
 
 Type | Source | Commodities | Geography | Years
@@ -193,12 +193,12 @@ Type | Source | Commodities | Geography | Years
 1. Gotchas:
   * This data includes some double counting because people appear on multiple tax forms and the county for partnerships is a sample-based calculation. We should note that on the site.
 
-## <a name="gdp" href="https://useiti.doi.gov/explore/gdp">GDP</a>
+## <a name="gdp" href="https://revenuedata.doi.gov/downloads/#gdp">GDP</a>
 _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/wiki/Data-Types) for the level of data available for all data types._
 
 Type | Source | Commodities | Geography | Years
 :--- | :----- | :---------- | :-------- | :----
-[GDP](Data-Catalog#gdp) | BEA | one category called 'extractive industries' that includes everything but renewables | states | 2006-2015
+[GDP](Data-Catalog#gdp) | BEA | one category called 'extractive industries' that includes everything but renewables | states | 2007-2016
 
 1. This data describes the contribution of natural resource extraction activities to national and state-level economic "size", or [gross domestic product][GDP], measured in US dollars.
 1. The data comes from the US Bureau of Economic Analysis, or [BEA], and is accessed via [their API](http://www.bea.gov/API/signup/index.cfm) ([user guide](http://www.bea.gov/API/bea_web_service_api_user_guide.htm)).
