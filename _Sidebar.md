@@ -3,6 +3,7 @@
 * [Product vision](Product-vision)
 * [Hypotheses](Hypotheses)
 * [User research](https://github.com/18F/doi-extractives-data/tree/research/research)
+* [User scenarios](User-scenarios)
 
 ### Development
 * [Preview URLs](Preview-urls)
