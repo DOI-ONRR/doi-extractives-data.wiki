@@ -6,10 +6,10 @@
 </tr>
 <tr>
 <td>Tell people what’s important about it, e.g.: Argue for specific policy; <br> Show data in ways that tell stories supporting specific policy goals</td>
-<td>It’s our job to present the data in such a way as to inform public debate and policy decisions,notto define them. The data and context should be an accurate accounting of activities, not priorities.</td>
+<td>It’s our job to present the data in such a way as to inform public debate and policy decisions, not to define them. The data and context should be an accurate accounting of activities, not priorities.</td>
 </tr>
 <tr>
-<td>We won’t provide data that could expose PII (Personally Identifiable Information) or violate trade secrets or trust responsibilities, e.g.: Granular price data; All data for one lease Payment details Detailed tribal disbursements</td>
+<td>We won’t provide data that could expose PII (Personally Identifiable Information) or violate trade secrets or trust responsibilities, e.g.: Granular price data; All data for one lease Payment details; Detailed tribal disbursements</td>
 <td>Our work needs to comply with federal law in every way. Exposing data that could be used to personally identify individuals, expose trade secrets, or undermine trust responsibility may violate federal law and risks the integrity of the product and the DOI as a whole.</td>
 </tr>
 <tr>
