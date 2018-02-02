@@ -1,6 +1,7 @@
 ### Process
 * [Problem statement](Problem-Statement)
 * [Product vision](Product-vision)
+* [What we're NOT trying to do](What-we're-NOT-trying-to-do)
 * [Hypotheses](Hypotheses)
 * [User research](https://github.com/18F/doi-extractives-data/tree/research/research)
 * [User scenarios](User-scenarios)
