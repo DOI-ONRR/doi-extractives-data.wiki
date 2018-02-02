@@ -1,13 +1,11 @@
 <table class="table table-bordered table-hover table-condensed">
-<tbody><tr>
-<th colspan="2">What are we NOT trying to do?</th>
+<tbody>
+<tr>
+<th>We won’t try to...</td>
+<th>Because...</td>
 </tr>
 <tr>
-<td>We won’t try to...</td>
-<td>Because...</td>
-</tr>
-<tr>
-<td>Tell people what’s important about it, e.g.: Argue for specific policy Show data in ways that tell stories supporting specific policy goals</td>
+<td>Tell people what’s important about it, e.g.: Argue for specific policy; <br> Show data in ways that tell stories supporting specific policy goals</td>
 <td>It’s our job to present the data in such a way as to inform public debate and policy decisions,notto define them. The data and context should be an accurate accounting of activities, not priorities.</td>
 </tr>
 <tr>
