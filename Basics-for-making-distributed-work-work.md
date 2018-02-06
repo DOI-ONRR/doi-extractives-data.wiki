@@ -6,7 +6,8 @@ Overcommunicate, overcommunicate, overcommunicate. When we're working in the sam
 ## Make the work visible
 Use tools that make it possible to see the team’s work (like waffle, trello, or mural) as a whole, so that everyone is aware of what each other is working on.
 
-## Be on time and focused for meetings
+## Remote meetings
+### Be on time and focused
 Treat remote meetings the same way you would treat in-person meetings: be at your workspace and focused on only the meeting. [Occasionally it makes sense to take a meeting from transit, etc, but that should be pretty rare, and only for meetings that don’t involve screensharing, remote collaboration, or presentations.]
 
 Show up to meetings on time! The fact that they’re video meetings doesn’t make them less real.
