@@ -1,11 +1,14 @@
-### Process
+### Product framing
 * [Problem statement](Product-framing#problem-statement)
-* [Product vision](Product-vision)
-* [What we're NOT trying to do](What-we're-NOT-trying-to-do)
-* [Product risks](Product-risks)
-* [Hypotheses](Hypotheses)
+* [Product vision](Product-framing#our-vision)
+* [What we're _not_ trying to do](Product-framing#what-we-are-not-trying-to-do)
+* [Product risks](Product-framing#risks)
+* [User scenarios](Product-framing#key-scenarios)
+
+### User research
 * [User research](https://github.com/18F/doi-extractives-data/tree/research/research)
-* [User scenarios](User-scenarios)
+
+### Working as a distributed team
 * [Working as a distributed team](Basics-for-making-distributed-work-work)
 
 ### Development
@@ -32,3 +35,7 @@
   * [Self-Employment](Data-Catalog#self-employment)
   * [Other useful info](Data-Catalog#other)
 * [Updating the data](Updating-the-Data)
+
+### Archive
+* [Problem statement](Problem-statement)
+* [Hypotheses](Hypotheses)
