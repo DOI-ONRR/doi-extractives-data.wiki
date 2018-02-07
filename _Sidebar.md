@@ -6,6 +6,7 @@
 * [Hypotheses](Hypotheses)
 * [User research](https://github.com/18F/doi-extractives-data/tree/research/research)
 * [User scenarios](User-scenarios)
+* [Working as a distributed team](Basics-for-making-distributed-work-work)
 
 ### Development
 * [Preview URLs](Preview-urls)
