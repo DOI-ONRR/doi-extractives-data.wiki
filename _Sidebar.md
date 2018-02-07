@@ -1,5 +1,5 @@
 ### Process
-* [Problem statement](Problem-Statement)
+* [Problem statement](Product-framing#problem-statement)
 * [Product vision](Product-vision)
 * [What we're NOT trying to do](What-we're-NOT-trying-to-do)
 * [Product risks](Product-risks)
