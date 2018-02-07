@@ -6,7 +6,7 @@
 * [User scenarios](Product-framing#key-scenarios)
 
 ### User research
-* [User research](https://github.com/18F/doi-extractives-data/tree/research/research)
+* [User research branch](https://github.com/18F/doi-extractives-data/tree/research/research)
 
 ### Working as a distributed team
 * [Working as a distributed team](Basics-for-making-distributed-work-work)
