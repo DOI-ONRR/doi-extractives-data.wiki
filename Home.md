@@ -4,14 +4,6 @@ This wiki is home to planning and roadmap documents for the [Natural Resources R
 
 Our team follows [user-centered development practices](http://en.wikipedia.org/wiki/User-centered_design) as best it can. As such, we follow a [hypothesis-driven design and development cycle](http://www.slideshare.net/jseiden/2012-feb-25-agile-ux-nyc-seiden-requirements-to-hypotheses?from=ss_embed).
 
-### Key documents
-
-- [Problem statement](https://github.com/18F/doi-extractives-data/wiki/Problem-Statement/)
-- [Product vision](https://github.com/18F/doi-extractives-data/wiki/Product-vision)
-- [Hypotheses](https://github.com/18F/doi-extractives-data/wiki/Hypotheses/)
-- [Research branch](https://github.com/18F/doi-extractives-data/tree/research/research)
-- [User scenarios](https://github.com/18F/doi-extractives-data/wiki/User-scenarios)
-
 ### Current status
 
 This site was [originally developed and launched](https://github.com/18F/doi-extractives-data/releases/tag/v1.1.0) by [18F](https://18f.gsa.gov/) in 2015 to support the United States’ participation in the [Extractives Industry Transparency Initiative](https://eiti.org/) (EITI). The site served as an interactive annual report for EITI from 2015 to 2017.
