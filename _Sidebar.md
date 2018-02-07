@@ -8,7 +8,7 @@
 ### User research
 * [User research branch](https://github.com/18F/doi-extractives-data/tree/research/research)
 
-### Working as a distributed team
+### How we work
 * [Working as a distributed team](Basics-for-making-distributed-work-work)
 
 ### Development
