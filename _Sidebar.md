@@ -10,6 +10,7 @@
 
 ### How we work
 * [Working as a distributed team](Basics-for-making-distributed-work-work)
+* [Sample retro doc](Sample-retro-doc)
 
 ### Development
 * [Preview URLs](Preview-urls)
@@ -17,9 +18,6 @@
 * [NRRD-flavored Markdown](NRRD-flavored-markdown)
 * [Content guide](Content-guide)
 * [Information architecture](Information-architecture)
-* [Little rules for designing with data](Little-rules-for-designing-with-data)
-* [Outcomes workshop](Outcomes-workshop)
-* [Sample retro doc](Sample-retro-doc)
 
 ### Data
 * [Data overview](Data-Types)
@@ -39,3 +37,5 @@
 ### Archive
 * [Problem statement](Problem-statement)
 * [Hypotheses](Hypotheses)
+* [Outcomes workshop](Outcomes-workshop)
+* [Little rules for designing with data](Little-rules-for-designing-with-data)
