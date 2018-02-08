@@ -249,7 +249,7 @@ _Priority works this way: 1 = mission critical, 2 = valuable, 3 = nice to have_
 <td>Our product reports production and revenue data for extractive activity on federal land, but it is not meant to be a guidebook for navigating the process of bidding and leasing federal land for the purpose of production. Other agencies (viz. BLM and BOEM) manage the bidding and leasing process for extractive activity on federal lands and waters and are in a better position to describe and support that process for interested parties.</td>
 </tr>
 <tr>
-<td>Go beyond energy and minerals revenue (e.g. grazing revenues) or present data from outside of DOI (e.g. forestry, USDA)</td>
+<td>Go beyond energy and minerals revenue (e.g. grazing revenues) or expand the scope of data from outside of DOI (e.g. forestry, USDA)</td>
 <td>It is risky to dilute the focus of the NRRD site beyond extractives because: <ul><li>It becomes increasingly difficult for users to understand and navigate the content</li> <li>We have limited or no access to data outside of ONRR</li></td>
 </tr>
 </tbody></table>
