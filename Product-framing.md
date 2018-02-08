@@ -6,8 +6,6 @@ The American people collectively own federal lands, waters, and the minerals ben
 
 Given that federal land-use data and policy declarations often assume in-depth background knowledge and can be confusing for people who don't work in a related industry, the public relies on intermediaries, such as NGOs, journalists, and elected representatives to contextualize, interpret, and communicate the implications of land-use data. It’s critical these intermediaries are well-informed with reliable and properly contextualized data. 
 
-In order to be useful, federal land-use data must be focused, accurate, and understandable for the audiences who use the data to inform public debate.
-
 ## Our vision
 
 We are informing policy debates and raising public awareness by building the definitive source of timely and useful data about how the government manages federal energy and mineral resources.
