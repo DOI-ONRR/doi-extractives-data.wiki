@@ -62,7 +62,7 @@ _1 = most critical; 5 = least critical_
 </tr>
 <tr>
 <td>Lack of IT support for in-house technology expertise, open source development, and agile/iterative processes.</td>
-<td><ul><li>Make sure our team is involved in other IT projects that affect our work (e.g. data governance)</li> <li>Continue building alliances and relationships across silos Continue to seek creative compromises with IT</li></ul></td>
+<td><ul><li>Make sure our team is involved in other IT projects that affect our work (e.g. data governance)</li> <li>Continue building alliances and relationships across silos</li><li> Continue to seek creative compromises with IT</li></ul></td>
 <td>1</td>
 <td>In progress</td>
 </tr>
