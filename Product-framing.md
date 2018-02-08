@@ -21,11 +21,11 @@ We are informing policy debates and raising public awareness by building the def
 <th>Because...</td>
 </tr>
 <tr>
-<td>Tell people what’s important about it, e.g.: Argue for specific policy; <br> Show data in ways that tell stories supporting specific policy goals</td>
+<td>Tell people what’s important about it, e.g.: <ul><li>Argue for specific policy</li> <li>Show data in ways that tell stories supporting specific policy goals</li></td>
 <td>It’s our job to present the data in such a way as to inform public debate and policy decisions, not to define them. The data and context should be an accurate accounting of activities, not priorities.</td>
 </tr>
 <tr>
-<td>We won’t provide data that could expose PII (Personally Identifiable Information) or violate trade secrets or trust responsibilities, e.g.: Granular price data; All data for one lease Payment details; Detailed tribal disbursements</td>
+<td>We won’t provide data that could expose PII (Personally Identifiable Information) or violate trade secrets or trust responsibilities, e.g.: <ul><li>Granular price data</li><li>All data for one lease Payment details</li><li>Detailed tribal disbursements</li></ul></td>
 <td>Our work needs to comply with federal law in every way. Exposing data that could be used to personally identify individuals, expose trade secrets, or undermine trust responsibility may violate federal law and risks the integrity of the product and the DOI as a whole.</td>
 </tr>
 <tr>
@@ -34,7 +34,7 @@ We are informing policy debates and raising public awareness by building the def
 </tr>
 <tr>
 <td>Go beyond energy and minerals revenue (e.g. grazing revenues) or present data from outside of DOI (e.g. forestry, USDA)</td>
-<td>It is risky to dilute the focus of the NRRD site beyond extractives because: It becomes increasingly difficult for users to understand and navigate the content We have limited or no access to data outside of ONRR</td>
+<td>It is risky to dilute the focus of the NRRD site beyond extractives because: <ul><li>It becomes increasingly difficult for users to understand and navigate the content</li> <li>We have limited or no access to data outside of ONRR</li></td>
 </tr>
 </tbody></table>
 
@@ -50,55 +50,55 @@ _1 = most critical; 5 = least critical_
 </tr>
 <tr>
 <td>Could be challenging for users to discern the scope of the site and what data they can find.</td>
-<td>Make sure everything on the site contributes toward the product vision Be willing to add and remove content as needed to ensure the site accomplishes the product vision</td>
+<td><ul><li>Make sure everything on the site contributes toward the product vision</li> <li>Be willing to add and remove content as needed to ensure the site accomplishes the product vision</li></ul></td>
 <td>1</td>
 <td>In progress</td>
 </tr>
 <tr>
 <td>Project stakeholders treating output as a success measure, rather than outcomes (which leads to content bloat and work against sustainability).</td>
-<td>Proactively tell the story of the product vision and consistently communicate project successes and the value of our approach Identify an archive strategy for older content that will no longer be maintained Make sure our work is responsive to observed user needs Set clear metrics of success and measuring our progress towards them to tell the story of success</td>
+<td><ul><li>Proactively tell the story of the product vision and consistently communicate project successes and the value of our approach</li> <li>Identify an archive strategy for older content that will no longer be maintained Make sure our work is responsive to observed user needs</li> <li>Set clear metrics of success and measuring our progress towards them to tell the story of success</li></ul></td>
 <td>2</td>
 <td>Not started</td>
 </tr>
 <tr>
 <td>Lack of IT support for in-house technology expertise, open source development, and agile/iterative processes.</td>
-<td>Make sure our team is involved in other IT projects that affect our work (e.g. data governance) Continue building alliances and relationships across silos Continue to seek creative compromises with IT</td>
+<td><ul><li>Make sure our team is involved in other IT projects that affect our work (e.g. data governance)</li> <li>Continue building alliances and relationships across silos Continue to seek creative compromises with IT</li></ul></td>
 <td>1</td>
 <td>In progress</td>
 </tr>
 <tr>
 <td>ONRR team being pulled in several directions/having a lot of other responsibilities beyond NRRD.</td>
-<td>One of the product lead's other responsibilities will be coming to an end soon, which should free up more of her time. We’ll be backfilling two FTE roles on the team, which should relieve another team member of some of his other responsibilities</td>
+<td><ul><li>One of the product lead's other responsibilities will be coming to an end soon, which should free up more of her time.</li> <li>We’ll be backfilling two FTE roles on the team, which should relieve another team member of some of his other responsibilities.</li></ul></td>
 <td>2</td>
 <td>In progress</td>
 </tr>
 <tr>
 <td>Silos at ONRR make collaboration challenging, and could reduce support for the project.</td>
-<td>Find small, low-risk opportunities to collaborate and build trust, and build upon those (e.g. trainings/brown bags, joint user research, etc) Advocate to leadership for more collaboration opportunities across parts of the org</td>
+<td><ul><li>Find small, low-risk opportunities to collaborate and build trust, and build upon those (e.g. trainings/brown bags, joint user research, etc)</li> <li>Advocate to leadership for more collaboration opportunities across parts of the org</li></ul></td>
 <td>2</td>
 <td>In progress</td>
 </tr>
 <tr>
 <td>Difficulties obtaining data from other parts of DOI or outside DOI. This will become more of a challenge as we shift towards being a single data portal for DOI.</td>
-<td>Identify what outside data we rely on now, and are likely to in the future, and where we get that data, to assess risk and decide how we strengthen those sources Prioritize what external data we need to achieve our vision in the first place If the DOI data integration effort comes to fruition, that may help Build alliances with other Bureaus</td>
+<td><ul><li>Identify what outside data we rely on now, and are likely to in the future, and where we get that data, to assess risk and decide how we strengthen those sources</li> <li>Prioritize what external data we need to achieve our vision in the first place</li> <li>If the DOI data integration effort comes to fruition, that may help</li> <li>Build alliances with other Bureaus</li></ul></td>
 <td>4</td>
 <td>Not started</td>
 </tr>
 <tr>
 <td>A significant portion of the technical team members are term-limited, and the prospect of hiring new permanent team members is unlikely.</td>
-<td>Continue to train and pair with permanent ONRR team members to build their technical skills and confidence Create alliances with other technical groups within DOI to explore resource-sharing and collaboration Devise a long-term plan for ad-hoc technical support (contractors, etc) Keep the scope of the site small but high-value, to minimize maintenance needs while demonstrating value to the org. Continue to drive home the value of NRRD to help build support for funding and staff.</td>
+<td><ul><li>Continue to train and pair with permanent ONRR team members to build their technical skills and confidence</li> <li>Create alliances with other technical groups within DOI to explore resource-sharing and collaboration</li> <li>Devise a long-term plan for ad-hoc technical support (contractors, etc)</li> <li>Keep the scope of the site small but high-value, to minimize maintenance needs while demonstrating value to the org.</li> <li>Continue to drive home the value of NRRD to help build support for funding and staff.</li></ul></td>
 <td>3</td>
 <td>In progress</td>
 </tr>
 <tr>
 <td>The site already has technical debt - if that continues to grow, the site could become another outdated legacy system.</td>
-<td>Explicitly identify high-risk dependencies &amp; debt, and prioritize mitigation accordingly Reduce complexity wherever possible Upgrade our hardware &amp; software within ONRR more generally so we have a more modern environment to work with Stay up to date on current technologies Invest a substantial amount of development time mitigating technical debt</td>
+<td><ul><li>Explicitly identify high-risk dependencies and debt, and prioritize mitigation accordingly</li> <li>Reduce complexity wherever possible</li> <li>Upgrade our hardware and software within ONRR more generally so we have a more modern environment to work with Stay up to date on current technologies</li> <li>Invest a substantial amount of development time mitigating technical debt</li></ul></td>
 <td>3</td>
 <td>In progress</td>
 </tr>
 <tr>
 <td>Our work on NRRD relies heavily on fundamental support from the specific individuals currently in leadership positions at ONRR. If that leadership were to change, it’s unclear if that support will remain.</td>
-<td>Continue evangelizing the value of what we’re doing to the OLT Identify new opportunities to share successes within the org Show how this work is part of ONRR’s core mission</td>
+<td><ul><li>Continue evangelizing the value of what we’re doing to the OLT</li> <li>Identify new opportunities to share successes within the org</li> <li>Show how this work is part of ONRR’s core mission</li></ul></td>
 <td>1</td>
 <td>In progress</td>
 </tr>
@@ -268,7 +268,7 @@ _Priority works this way: 1 = mission critical, 2 = valuable, 3 = nice to have_
 </tr>
 <tr>
 <td>2</td>
-<td>Henry is among the leadership of atribal nation. He is concerned about the layers of bureaucracy involved in tribal land governance and is working with the federal government to simplify the process for land-use authorization. Henry is able to find information on the tribal leasing process to inform his efforts.</td>
+<td>Henry is among the leadership of a tribal nation. He is concerned about the layers of bureaucracy involved in tribal land governance and is working with the federal government to simplify the process for land-use authorization. Henry is able to find information on the tribal leasing process to inform his efforts.</td>
 <td>2</td>
 <td>I can find an overview of how extraction on tribal land is governed.</td>
 </tr>
