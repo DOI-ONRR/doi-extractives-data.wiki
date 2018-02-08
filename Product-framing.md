@@ -92,7 +92,7 @@ _1 = most critical; 5 = least critical_
 </tr>
 <tr>
 <td>The site already has technical debt - if that continues to grow, the site could become another outdated legacy system.</td>
-<td><ul><li>Explicitly identify high-risk dependencies and debt, and prioritize mitigation accordingly</li> <li>Reduce complexity wherever possible</li> <li>Upgrade our hardware and software within ONRR more generally so we have a more modern environment to work with Stay up to date on current technologies</li> <li>Invest a substantial amount of development time mitigating technical debt</li></ul></td>
+<td><ul><li>Explicitly identify high-risk dependencies and debt, and prioritize mitigation accordingly</li> <li>Reduce complexity wherever possible</li> <li>Upgrade our hardware and software within ONRR more generally so we have a more modern environment to work with</li> <li>Stay up to date on current technologies</li> <li>Invest a substantial amount of development time mitigating technical debt</li></ul></td>
 <td>3</td>
 <td>In progress</td>
 </tr>
