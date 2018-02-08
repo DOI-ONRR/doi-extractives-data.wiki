@@ -56,7 +56,7 @@ _1 = most critical; 5 = least critical_
 </tr>
 <tr>
 <td>Project stakeholders treating output as a success measure, rather than outcomes (which leads to content bloat and work against sustainability).</td>
-<td><ul><li>Proactively tell the story of the product vision and consistently communicate project successes and the value of our approach</li> <li>Identify an archive strategy for older content that will no longer be maintained Make sure our work is responsive to observed user needs</li> <li>Set clear metrics of success and measuring our progress towards them to tell the story of success</li></ul></td>
+<td><ul><li>Proactively tell the story of the product vision and consistently communicate project successes and the value of our approach</li> <li>Identify an archive strategy for older content that will no longer be maintained</li><li>Make sure our work is responsive to observed user needs</li> <li>Set clear metrics of success and measuring our progress towards them to tell the story of success</li></ul></td>
 <td>2</td>
 <td>Not started</td>
 </tr>
