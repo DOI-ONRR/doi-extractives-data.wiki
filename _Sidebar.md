@@ -18,6 +18,7 @@
 * [NRRD-flavored Markdown](NRRD-flavored-markdown)
 * [Content guide](Content-guide)
 * [Information architecture](Information-architecture)
+* [Releasing changes](Releasing-changes-to-production)
 
 ### Data
 * [Data overview](Data-Types)
