@@ -185,7 +185,7 @@ _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/
 
 Type | Source | Commodities | Geography | Years
 :--- | :----- | :---------- | :-------- | :----
-[Self-Employment](Data-Catalog#self-employment) | BEA | one category called 'extractive industries' (21) that includes everything but renewables | states | 2006-2015
+[Self-Employment](Data-Catalog#self-employment) | BEA | one category called 'extractive industries' (21) that includes everything but renewables | states | 2007-2016
 
 1. This data describes the number of people (full-time and part-time) that are self-employed in natural resource extraction. Self-employed people don't receive wages/salary from a company because they own the company, either as a sole proprietor, in a partnership, or in a small business.
 1. It comes from the Bureau of Economic Analysis, or [BEA], but must be calculated, by subtracting SA27N Full- and Part-Time Wage and Salary Employment by NAICS Industry from SA25N Full- and Part-Time Employment by NAICS Industry. These tables are available [here](http://www.bea.gov/itable/iTable.cfm?ReqID=70&step=1#reqid=70&step=1&isuri=1). Once on that page, click on "Annual State Personal Income and Employment" and use tables SA27N and SA25N within that section.
