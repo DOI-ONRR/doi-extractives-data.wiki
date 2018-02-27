@@ -33,3 +33,32 @@ Use the [Federalist preview link for the staging branch](https://federalist-prox
 7. Make sure Federalist successfully built the site and verify that the changes are live as expected (can take 5-10 minutes)
 
 ## Celebrate!
+
+## Appendix: things to check while reviewing changes
+
+**For all of the things below, compare against the live site, looking for NEW issues or bugs introduced with the in-review PR.** If you notice additional bugs that are shared between the live site and new PR, those don't need to be resolved before merging — open a new issue to describe the issue, and prioritize it for future sprints.
+
+- Check that spacing and linebreaks haven't changed (this is an easy way to spot unexpected CSS ramifications).
+- Check that maps are appearing, shaded the same, and have hover behavior.
+- Check several types of location profile pages to ensure data and liquid templates are working as expected. This often includes:
+    + An offshore area
+    + An opt-in state (AK, WY, MT, CO)
+    + Non-opt-in state with lots of extractives (e.g. TX, ND, CA, UT, AZ)
+    + State with some but minimal extractives (anything where extractives account for <1% of GDP)
+    + State with no data in areas (ME, MA, DC)
+- Check bar graphs: is there data? is the data the same? is hover behavior working?
+- Check county/offshore area maps: does hover behavior work? do detail tables open?
+- Open and close glossary links in a few places and test glossary search.
+- Use links, maps, and dropdowns to navigate between pages and validate they all still work.
+- View both tabs of the megachart on state profile pages.
+- Review some content or custom layout pages:
+    + About
+    + How it works
+    + Diving graphics
+    + Case studies overview
+    + Individual case study
+    + Downloads
+- Outlier layouts
+    + Federal revenue by company
+    + Reconciliation
+- Search
