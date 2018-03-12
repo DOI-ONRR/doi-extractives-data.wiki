@@ -17,6 +17,7 @@
 * [How to review a PR](How-to-review-a-pull-request)
 * [NRRD-flavored Markdown](NRRD-flavored-markdown)
 * [Content guide](Content-guide)
+* [Continuous integration tools](Continuous-integration-tools)
 * [Information architecture](Information-architecture)
 * [Releasing changes](Releasing-changes-to-production)
 
