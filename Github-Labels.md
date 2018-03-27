@@ -41,7 +41,8 @@ When using the filter on Waffle, these labels can be used to view the related is
 ### p3
 * Not a show stopper and can be resolved at a later time
 
-# Custom Labels: Use additional labels when we need have a new epic story to track. Please delete them when all stories have been completed.
+# Custom Labels: 
+Use additional labels when we need have a new epic story to track. Please delete them when all stories have been completed.
 * An example of this is the "Transition" label, used for tracking all the tasks 18f had to transition the work to ONRR.
 
 
