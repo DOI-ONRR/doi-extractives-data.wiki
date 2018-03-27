@@ -20,6 +20,7 @@
 * [Continuous integration tools](Continuous-integration-tools)
 * [Information architecture](Information-architecture)
 * [Releasing changes](Releasing-changes-to-production)
+* [Github Labels](Github-Labels)
 
 ### Data
 * [Data overview](Data-Types)
