@@ -1,4 +1,6 @@
-This page is use to help explain how to use the labels in our github to assist in sprint planning.
+This page is use to help explain how to use the labels in our github to assist in sprint planning. 
+
+When using the filter on Waffle, these labels can be used to view the related issues. We tried to define a faux hierarchy by using "text:subtext" format. By typing "bug:" into the filter search box you can see all the bug issues vs just seeing the "bug:visual" issues.
 
 # Core Labels:
 ## Bug Labels: Use for fixing current tech
@@ -11,8 +13,11 @@ This page is use to help explain how to use the labels in our github to assist i
 
 ## Enhancement Labels: Use for enhancing the site/tech not to fix bugs. 
 ### enhancement:visual
+* Same as the bug:visual description
 ### enhancement:content
+* Same as the bug:content description
 ### enhancement:tech
+* Same as the bug:tech description
 
 ## Ongoing Epic Story Labels
 ### data
