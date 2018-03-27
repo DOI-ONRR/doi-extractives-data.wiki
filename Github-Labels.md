@@ -26,6 +26,8 @@ When using the filter on Waffle, these labels can be used to view the related is
 * Use this for tasks that are for research and Proof of Concepts
 ### training
 * Use this for providing training for the website
+### styleguide
+* Use this for updating and maintaining our style guide
 
 ## Special Use Labels
 ### blocked
