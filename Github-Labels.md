@@ -20,7 +20,7 @@ When using the filter on Waffle, these labels can be used to view the related is
 * Same as the bug:tech description
 
 ## Ongoing Epic Story Labels
-### data
+### data-mgmt
 * Use this label for adding and/or updating data on the site. Also can be used for data management tool work.
 ### research
 * Use this for tasks that are for research and Proof of Concepts
