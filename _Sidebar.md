@@ -18,7 +18,7 @@
 * [NRRD-flavored Markdown](NRRD-flavored-markdown)
 * [Content guide](Content-guide)
 * [Continuous integration tools](Continuous-integration-tools)
-* [Information architecture](Information-architecture)
+* [Information architecture](Sitemap)
 * [Releasing changes](Releasing-changes-to-production)
 * [Github Labels](Github-Labels)
 
