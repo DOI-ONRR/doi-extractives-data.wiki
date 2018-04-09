@@ -33,7 +33,7 @@ When using the filter on Waffle, these labels can be used to view the related is
 ### blocked
 * Use this if the issue can not be worked on
 ### help wanted
-* Use this issue to ???
+* Use this issue to flag for help from 18f
 
 ## Priority Labels
 ### p1
