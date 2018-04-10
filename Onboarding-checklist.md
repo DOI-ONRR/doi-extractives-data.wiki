@@ -1,5 +1,5 @@
 When someone new joins the team:
-* Create a new issue in GitHub in the doi-extractives-data repository assigned to the Product Manager called `Onboard [NewPerson] to NRRD website project team`.
+* Create a new GitHub issue in this repository called `Onboard [NewPerson] to NRRD website project team`.
 * View the raw source of this file.
 * Copy everything below the line into the new issue's body.
 * Replace `NewPerson` with the new person's name.
