@@ -9,7 +9,7 @@
 * [User research branch](https://github.com/18F/doi-extractives-data/tree/research/research)
 
 ### How we work
-* [Joining the team] (Joining-the-Natural-Resources-Revenue-Data-(NRRD)-project-team)
+* [Joining the team](Joining-the-Natural-Resources-Revenue-Data-project-team)
 * [Working as a distributed team](Basics-for-making-distributed-work-work)
 * [Sample retro doc](Sample-retro-doc)
 
