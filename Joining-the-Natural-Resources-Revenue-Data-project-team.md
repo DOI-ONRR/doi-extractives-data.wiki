@@ -1,6 +1,6 @@
 # Getting set up
 
-Follow the instructions in the onboarding checklist to create an issue that will guide you through tasks that will lead you through the product orientation and get you up to speed and contributing in no time. Track your progress by checking the boxes as you complete tasks.
+Follow the instructions in the [onboarding checklist](Onboarding-checklist) to create an issue that will guide you through tasks that will lead you through the product orientation and get you up to speed and contributing in no time. Track your progress by checking the boxes as you complete tasks.
 
 ## Products we maintain
 
