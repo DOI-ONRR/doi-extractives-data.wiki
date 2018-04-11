@@ -6,8 +6,8 @@
 * [Product risks](Product-framing#risks)
 
 ### User research
+* [Research norms and processes](Research-norms-and-processes) 
 * [Design and research in the federal government](What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)
-* [User research branch](https://github.com/18F/doi-extractives-data/tree/research/research)
 
 ### How we work
 * [Joining the team](Joining-the-Natural-Resources-Revenue-Data-project-team)
