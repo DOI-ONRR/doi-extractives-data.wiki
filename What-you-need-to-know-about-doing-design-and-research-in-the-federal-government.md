@@ -59,7 +59,7 @@ This was an update to the policies surrounding public websites and digital servi
 
 This was a [2010 memo](https://obamawhitehouse.archives.gov/sites/default/files/omb/assets/inforeg/SocialMediaGuidance_04072010.pdf) that provides guidance on how PRA relates to social media. Much of the content of this memo has implications on our approach to recruiting user research participants.
 
-In short, you are free to use a recruiting screener to recruit participants directly from your site, or from social media, but certain rules and restrictions apply. [This document](https://docs.google.com/document/d/1rft4bE8xiMsimNEaFaR4NtMHE-6UWLm_tC4vm9ibxeg/edit) developed by 18F does a great job of explaining the [kinds of questions](https://docs.google.com/document/d/1rft4bE8xiMsimNEaFaR4NtMHE-6UWLm_tC4vm9ibxeg/edit#heading=h.fv0xqdlqpr6w) you can ask in your screener to stay in compliance with PRA, as well as [how you can recruit](https://docs.google.com/document/d/1rft4bE8xiMsimNEaFaR4NtMHE-6UWLm_tC4vm9ibxeg/edit#heading=h.nhf7534sgkji) via Twitter, blogs, and email listservs. Just keep in mind that this doc is written for an internal 18F audience, and that **PRA interpretations vary by agency, so be sure to make friends with DOI’s PRA officer**. 
+In short, you are free to use a recruiting screener to recruit participants directly from your site, or from social media, but certain rules and restrictions apply. **PRA interpretations vary by agency, so be sure to make friends with DOI’s PRA officer**. 
 
 ## Getting informed consent
 
