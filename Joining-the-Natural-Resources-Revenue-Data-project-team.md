@@ -30,8 +30,8 @@ The regular cadence of sprint activities. Each meeting has a video call link in 
 
 Meeting             | Description | Regularity | Duration
 ------------------- | ----------- | ---------- | --- 
-**Sprint planning** | _Description to come_ | First Monday of each new sprint | 1 hour 
-**Sprint demo**     | _Description to come_ | Second Thursday of each sprint | 1 hour 
-**Sprint retro**    | _Description to come_ | Second Thursday of each sprint | 30 minutes
-**Standup**         | _Description to come_ | Every day _except_ the first Monday of the sprint and the second Thursday of each sprint (the days with sprint planning and demo/retro meetings) | 30 minutes or less 
+**Sprint planning** | At sprint planning meetings, the tasks that the team agrees they can complete over the course of the sprint are prioritized and assigned for completion. | First Monday of each new sprint | 1 hour 
+**Sprint demo**     | Sprint demos allow the team to present work that was completed in the sprint to other team members and stakeholders. They also create opportunities to others to ask clarifying questions. | Second Thursday of each sprint | 1 hour 
+**Sprint retro**    | Retrospectives allow the team to reflect on the sprint that just finished and discuss what's working and what's not. This allows the team to identify areas to improve. | Second Thursday of each sprint | 30 minutes
+**Standup**         | Daily standup meetings allow team members to share progress on assigned tasks and surface any blockers to their work. | Every day _except_ the first Monday of the sprint and the second Thursday of each sprint (the days with sprint planning and demo/retro meetings) | 30 minutes or less 
 
