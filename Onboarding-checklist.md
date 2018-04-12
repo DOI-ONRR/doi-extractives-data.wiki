@@ -78,6 +78,9 @@ GitHub is traditionally a development tool, not a design tool. It may take some 
 
 - [ ] **Learn about [what you need to know about doing design and research in the federal government](What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)**  
 
+- [ ] **Get access to Adobe design tools so that you can access the design files if you need them**  
+The visual assets and layouts for the site were originally designed by the 18F team using a tool called Sketch, which is only compatible with Mac operating systems. The NRRD team uses Windows operating systems, and Adobe design products. Over the course of the  product’s transition from 18F to NRRD, we’ve been converting files to Adobe Illustrator as needed. For now, the native design files live in [Google Drive](https://drive.google.com/open?id=10-NddNUSmWZz8NEymAXj6kgZknMMOMmG), until a better approach can be identified.
+
 - [ ] **Join the UX Community of Practice email listserv** (optional)  
 A mailing list of fellow UX designers across government. Useful for sharing resources and learning about challenges shared by other practitioners. Anyone with a government email address can join by sending a request to UX-COP-request@LISTSERV.GSA.GOV
 
