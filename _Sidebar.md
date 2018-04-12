@@ -1,22 +1,22 @@
-### Product framing
+#### Product framing
 * [Problem statement](Product-framing#problem-statement)
 * [Product vision](Product-framing#our-vision)
 * [User scenarios](Product-framing#key-scenarios)
 * [What we're _not_ trying to do](Product-framing#what-we-are-not-trying-to-do)
 * [Product risks](Product-framing#risks)
 
-### How we work
+#### How we work
 * [Joining the team](Joining-the-Natural-Resources-Revenue-Data-project-team)
 * [Onboarding checklist](Onboarding-checklist)
 * [Working as a distributed team](Basics-for-making-distributed-work-work)
 * [Sample retro doc](Sample-retro-doc)
 
-### User research
+#### User research
 * [Research norms and processes](Research-norms-and-processes) 
 * [Design and research in the federal government](What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)
 * [Observing user research](Observing-user-research)
 
-### Development
+#### Development
 * [Preview URLs](Preview-urls)
 * [How to review a PR](How-to-review-a-pull-request)
 * [NRRD-flavored Markdown](NRRD-flavored-markdown)
@@ -26,7 +26,7 @@
 * [Releasing changes](Releasing-changes-to-production)
 * [Github Labels](Github-Labels)
 
-### Data
+#### Data
 * [Data overview](Data-Types)
 * [Data catalog](Data-Catalog)
   * [Federal revenue by location](Data-Catalog#federal-revenue)
@@ -41,7 +41,7 @@
   * [Other useful info](Data-Catalog#other)
 * [Updating the data](Updating-the-Data)
 
-### Archive
+#### Archive
 * [Problem statement](Problem-statement)
 * [Hypotheses](Hypotheses)
 * [Outcomes workshop](Outcomes-workshop)
