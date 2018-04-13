@@ -2,10 +2,11 @@ The biggest difference about being a design or research practitioner in the fede
 
 ## Accessibility
 
-The federal government is accountable for making all of its digital products conform with [Section 508](https://section508.gov/content/learn/laws-and-policies) of the Rehabilitation Act, which means everything we make (or buy) needs to be accessible to all users, regardless of their abilities or disabilities. This usually means making sure our products can be used with screen readers and alternate input devices, and that they’re logically easy to follow. 
+The federal government is accountable for making all of its digital products conform with [Section 508](https://section508.gov/content/learn/laws-and-policies) of the Rehabilitation Act, which means everything we make (or buy) needs to be accessible to all users, regardless of their abilities or disabilities. This usually means making sure our products can be used with screen readers and alternate input devices, and that they’re logically easy to follow. Here are a few of the many available resources around accessibility practices:
 
 * [18F’s Accessibility Guide](https://accessibility.18f.gov/)
 * [Udacity Web Accessibility Training](https://www.udacity.com/course/web-accessibility--ud891) (free!)
+* [A11yWeekly newsletter](http://a11yweekly.com/)
 
 ## Research with members of the public
 
