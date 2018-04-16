@@ -13,11 +13,11 @@ When using the filter on Waffle, these labels can be used to view the related is
 
 ## Enhancement Labels: Use for enhancing the site/tech not to fix bugs. 
 ### enhancement:visual
-* Same as the bug:visual description
+* Use this label for colors, alignment, font size, icons. This is for a new feature.
 ### enhancement:content
-* Same as the bug:content description
+* Use this adding new data, articles
 ### enhancement:tech
-* Same as the bug:tech description
+* Use this issue for refactoring or adding new tech improvements.
 
 ## Ongoing Epic Story Labels
 ### data-mgmt
