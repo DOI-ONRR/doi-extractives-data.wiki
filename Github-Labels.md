@@ -17,7 +17,7 @@ When using the filter on Waffle, these labels can be used to view the related is
 ### enhancement:content
 * Use this adding new data, articles
 ### enhancement:tech
-* Use this issue for refactoring or adding new tech improvements.
+* Use this issue for usability improvements, refactoring or adding new tech improvements.
 
 ## Ongoing Epic Story Labels
 ### data-mgmt
