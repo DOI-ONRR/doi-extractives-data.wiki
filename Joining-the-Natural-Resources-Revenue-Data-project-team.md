@@ -16,7 +16,7 @@ Contains design documentation and components for the website. The design buildin
 * Jennifer Malcolm, DC — product manager
 * Ryan Johnson, Portland, OR — content strategist (joined October 2017)
 * Jeff Keene, DC — front-end developer (joined Feb 2018)
-*  shannon Mcharg, Maine — Web Designer (joined April 2018)
+* Shannon Mcharg, Maine — Web Designer (joined April 2018)
 * Chris Mentasti, DC — subject matter expert, data liaison 
 * Judy Wilson, DC — executive sponsor, advocate (the site’s original product owner)
 
