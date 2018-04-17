@@ -19,22 +19,22 @@ In order to get `[NewPerson]` productively contributing to the NRRD website team
 
 ## Learn about the project background and how the team works
 
-- [ ] Read the [Product Framing](product-framing) document
+- [ ] Read the [Product Framing](https://github.com/18F/doi-extractives-data/wiki/product-framing) document
 
-- [ ] Read about the current status of the project on the [homepage of the wiki](home)
+- [ ] Read about the current status of the project on the [homepage of the wiki](https://github.com/18F/doi-extractives-data/wiki/home)
 
-- [ ] `Buddy`: Add `NewPerson` to the [project team](Joining-the-Natural-Resources-Revenue-Data-project-team#current-project-team) list
+- [ ] `Buddy`: Add `Newperson` to the [project team](https://github.com/18F/doi-extractives-data/wiki/Joining-the-Natural-Resources-Revenue-Data-project-team#current-project-team) list
 
-- [ ] Read the [Basics for making distributed work work](Basics-for-making-distributed-work-work)
+- [ ] Read the [Basics for making distributed work work](https://github.com/18F/doi-extractives-data/wiki/Basics-for-making-distributed-work-work)
 
 - [ ] Meet with the Product Manager for an introduction to project routines, expectations, and rituals
-  - [ ] Discuss [NRRD project meetings](Joining-the-Natural-Resources-Revenue-Data-project-team#meetings): what they are, how they are run, and how the new person is expected to participate at each
+  - [ ] Discuss [NRRD project meetings](https://github.com/18F/doi-extractives-data/wiki/Joining-the-Natural-Resources-Revenue-Data-project-team#meetings): what they are, how they are run, and how the new person is expected to participate at each
   - [ ] Review the most recent [NRRD project roadmap](https://app.mural.ly/t/gsa6/m/gsa6/1517848877792/f45f99f44093ff10a347988b4fbabff36221e315) to get a high-level view of recently-completed, in-progress, and upcoming features
 
 ## Get access to tools and services
 
-- [ ] `Buddy`: **Ask the 18F team PM to invite `NewPerson` to the #nrrd-partners slack channel**
-  - [ ] `NewPerson`: Accept the slack invitation via email,  and set up your Slack account with 2-factor authentication. Set up your profile with your name, location, and any other information you wish to provide.
+- [ ] `Chris`: **Ask the 18F team PM to invite `Shannon` to the #nrrd-partners slack channel**
+  - [ ] `Shannon`: Accept the slack invitation via email,  and set up your Slack account with 2-factor authentication. Set up your profile with your name, location, and any other information you wish to provide.
 
 - [ ] **Create a GitHub account that you can use for government work**  
 GitHub is a platform for collaborative web development. The NRRD website’s repository is currently housed under 18F’s GitHub organization, but in the future it will be transferred to ONRR. While it’s under 18F, accounts must follow 18F’s GitHub profile guidelines in order for team members to be added to it.
@@ -52,7 +52,7 @@ On the front page of the [style guide](https://revenuedata.doi.gov/styleguide/)
 
 - [ ] **Learn about our user research practice**  
 Our research plans and findings are documented in the open as part of our GitHub repository. You can find the research at any time by changing the branch in the repo to the “research” branch.
-  - [ ] Read about our NRRD's [Research norms and processes](Research-norms-and-processes)
+  - [ ] Read about our NRRD's [Research norms and processes](https://github.com/18F/doi-extractives-data/wiki/Research-norms-and-processes)
   - [ ] Read through the research work from a few recent sprints. Each sprint has its own folder that contains a plan and the results:
     * [Research and findings from sprint 14](https://github.com/18F/doi-extractives-data/tree/research/research/14_sprint-inquisitive-impala)
     * [Research and findings from sprint 13](https://github.com/18F/doi-extractives-data/tree/research/research/13_sprint-preposterous-puffin)
@@ -60,12 +60,12 @@ Our research plans and findings are documented in the open as part of our GitHub
 
   You can find everything together in the branch index: https://github.com/18F/doi-extractives-data/tree/research  
 
-- [ ] **Read about [how to design with NRRD data](Little-rules-for-designing-with-data)**  
+- [ ] **Read about [how to design with NRRD data](https://github.com/18F/doi-extractives-data/wiki/Little-rules-for-designing-with-data)**  
 
 - [ ] **Review the [NRRD design system](https://revenuedata.doi.gov/styleguide/index.html) and style guide**  
 A collection of interaction and design patterns used across the site and the style rules that determine the site’s visual identity. 
 
-- [ ] **Review the [content guide](Content-guide)** to get a sense of how to write and talk about NRRD content
+- [ ] **Review the [content guide](https://github.com/18F/doi-extractives-data/wiki/Content-guide)** to get a sense of how to write and talk about NRRD content
 
 - [ ] **If you are new to GitHub, learn about how it works, and how to make it work for you**  
 GitHub is traditionally a development tool, not a design tool. It may take some time and experimenting to figure out how to work within its framework as a designer. Some places to start:
@@ -76,7 +76,7 @@ GitHub is traditionally a development tool, not a design tool. It may take some 
   * **Understand the basics of writing in [Markdown](https://guides.github.com/features/mastering-markdown/)**  
     Markdown is a lightweight way of creating formatting for text. Using certain characters tells the text to render as headlines, bullets, etc. It will be helpful to know the basics of Markdown because GitHub uses it as the default syntax for writing issues (although they have recently implemented a WYSIWYG toolbar that helps!)
 
-- [ ] **Learn about [what you need to know about doing design and research in the federal government](What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)**  
+- [ ] **Learn about [what you need to know about doing design and research in the federal government](https://github.com/18F/doi-extractives-data/wiki/What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)**  
 
 - [ ] **Get access to Adobe design tools so that you can access the design files if you need them**  
 The visual assets and layouts for the site were originally designed by the 18F team using a tool called Sketch, which is only compatible with Mac operating systems. The NRRD team uses Windows operating systems, and Adobe design products. Over the course of the  product’s transition from 18F to NRRD, we’ve been converting files to Adobe Illustrator as needed. For now, the native design files live in [Google Drive](https://drive.google.com/open?id=10-NddNUSmWZz8NEymAXj6kgZknMMOMmG), until a better approach can be identified.
