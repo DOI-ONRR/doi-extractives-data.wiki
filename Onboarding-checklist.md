@@ -23,7 +23,7 @@ In order to get `[NewPerson]` productively contributing to the NRRD website team
 
 - [ ] Read about the current status of the project on the [homepage of the wiki](https://github.com/18F/doi-extractives-data/wiki/home)
 
-- [ ] `Buddy`: Add `Newperson` to the [project team](https://github.com/18F/doi-extractives-data/wiki/Joining-the-Natural-Resources-Revenue-Data-project-team#current-project-team) list
+- [ ] `Buddy`: Add `NewPerson` to the [project team](https://github.com/18F/doi-extractives-data/wiki/Joining-the-Natural-Resources-Revenue-Data-project-team#current-project-team) list
 
 - [ ] Read the [Basics for making distributed work work](https://github.com/18F/doi-extractives-data/wiki/Basics-for-making-distributed-work-work)
 
@@ -33,8 +33,8 @@ In order to get `[NewPerson]` productively contributing to the NRRD website team
 
 ## Get access to tools and services
 
-- [ ] `Chris`: **Ask the 18F team PM to invite `Shannon` to the #nrrd-partners slack channel**
-  - [ ] `Shannon`: Accept the slack invitation via email,  and set up your Slack account with 2-factor authentication. Set up your profile with your name, location, and any other information you wish to provide.
+- [ ] `Buddy`: **Ask the 18F team PM to invite `NewPerson` to the #nrrd-partners slack channel**
+  - [ ] `NewPerson`: Accept the slack invitation via email,  and set up your Slack account with 2-factor authentication. Set up your profile with your name, location, and any other information you wish to provide.
 
 - [ ] **Create a GitHub account that you can use for government work**  
 GitHub is a platform for collaborative web development. The NRRD website’s repository is currently housed under 18F’s GitHub organization, but in the future it will be transferred to ONRR. While it’s under 18F, accounts must follow 18F’s GitHub profile guidelines in order for team members to be added to it.
