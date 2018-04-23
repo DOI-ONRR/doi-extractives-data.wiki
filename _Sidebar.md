@@ -11,10 +11,11 @@
 * [Working as a distributed team](Basics-for-making-distributed-work-work)
 * [Sample retro doc](Sample-retro-doc)
 
-#### User research
+#### Design & user research
 * [Research norms and processes](Research-norms-and-processes) 
 * [Design and research in the federal government](What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)
 * [Observing user research](Observing-user-research)
+* [Little rules for designing with data](Little-rules-for-designing-with-data)
 
 #### Development
 * [Preview URLs](Preview-urls)
@@ -42,7 +43,6 @@
 * [Updating the data](Updating-the-Data)
 
 #### Archive
-* [Problem statement](Problem-statement)
-* [Hypotheses](Hypotheses)
-* [Outcomes workshop](Outcomes-workshop)
-* [Little rules for designing with data](Little-rules-for-designing-with-data)
+* [Problem statement (2016)](Problem-statement)
+* [Hypotheses (2016)](Hypotheses)
+* [Outcomes workshop (2017)](Outcomes-workshop)
