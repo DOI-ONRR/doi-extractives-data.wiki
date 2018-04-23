@@ -1,6 +1,6 @@
 ## Research plans and findings for this project
 
-Our research plans and findings are documented in the open as part of our GitHub repository. You can find the research at any time by changing the branch in the repository to the `Research` branch and navigating into the ["Research" folder](https://github.com/18F/doi-extractives-data/tree/research/research).
+Our research plans and findings are documented in the open as part of our GitHub repository. You can find the research at any time by changing the branch in the repository to the `Research` branch and navigating into the ["Research" branch](https://github.com/18F/doi-extractives-data/tree/research/research).
 
 ## NRRD's user research practice
 
