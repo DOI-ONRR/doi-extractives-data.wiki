@@ -47,3 +47,4 @@
 * [Hypotheses (2016)](Hypotheses)
 * [Outcomes workshop (2017)](Outcomes-workshop)
 * [Transition goals (2018)](Transition-goals)
+* [Product management training (2018)](Product-management-training)
