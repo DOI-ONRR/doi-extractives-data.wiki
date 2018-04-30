@@ -10,7 +10,7 @@ As a part of [18F](https://18f.gsa.gov/)’s work to [transition ownership of th
 
 ### Running an agile team
 - Scrum overview
-- Running sprint meetings
+- [Running sprint meetings](https://github.com/18F/doi-extractives-data/wiki/Running-sprint-meetings)
 - Managing product risk
 
 ### Communication & stakeholder management
