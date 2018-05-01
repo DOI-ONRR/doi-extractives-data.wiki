@@ -16,4 +16,4 @@ As a part of [18F](https://18f.gsa.gov/)’s work to [transition ownership of th
 ### Communication & stakeholder management
 - [Crafting a central product narrative](https://www.slideshare.net/AlexPandel/crafting-a-central-product-narrative)
 - [Broadcasting your product narrative](https://www.slideshare.net/AlexPandel/broadcasting-your-product-narrative)
-- [Visibility & continuous updates](https://www.slideshare.net/AlexPandel/visibility-and-continuous-updates)
+- [Visibility & continuous updates](https://www.slideshare.net/AlexPandel/visibility-and-continuous-updates-95609763)
