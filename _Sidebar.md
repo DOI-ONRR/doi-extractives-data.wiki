@@ -12,6 +12,7 @@
 * [Sample retro doc](Sample-retro-doc)
 
 #### Design & user research
+* [User centered design process](User-Centered-Design-Process)
 * [Research norms and processes](Research-norms-and-processes) 
 * [Design and research in the federal government](What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)
 * [Observing user research](Observing-user-research)
