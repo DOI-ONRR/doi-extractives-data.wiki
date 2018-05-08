@@ -1,5 +1,5 @@
 # Process Diagram
-![User Centered Design Process](https://docs.google.com/a/onrr.gov/drawings/d/e/2PACX-1vQnspdU_MrbR6O8XsYsAhXHVpYugvnW_rPuoEOgK5aAHk8kIk54zOODjTjPPjoRALP29U4Jl1Ewc_bB/pub?w=960&h=720)
+_Need to figure out how to add an image._
 # Problem
 Clearly identify problems to ensure we're solving for real user needs.
 ## Identify Problems
