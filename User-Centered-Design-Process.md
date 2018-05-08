@@ -1,5 +1,5 @@
 # Process Diagram
-This is the high level process for ensuring we're designing with our users.  See sections below for more details about each step.
+This is the high level process to ensure we're designing with our users.  See sections below for details about each step.
 ![User Centered Design Process Diagram](https://github.com/18F/doi-extractives-data/blob/research/assets/img/UCD%20Process.png)
 # Problem
 Clearly identify problems to ensure we're solving for real user needs.
