@@ -1,5 +1,6 @@
 # Process Diagram
-_Need to figure out how to add an image._
+This is the high level process for ensuring we're designing with our users.  See sections below for more details about each step.
+![User Centered Design Process Diagram](https://github.com/18F/doi-extractives-data/blob/research/assets/img/UCD%20Process.png)
 # Problem
 Clearly identify problems to ensure we're solving for real user needs.
 ## Identify Problems
@@ -42,6 +43,7 @@ Example methods:
 * Create journey maps or personas out of the research findings
 
 # Solution
+Explore solutions to the problem that was identified in the previous stage.
 ## Generate and Test Solutions
 ### Brainstorm possible solutions
 Coming up with ideas to solve the identifies problem(s).
@@ -75,6 +77,7 @@ Balance:
 * Timeline
 * Other constraints
 # Build & Validate
+Build the solution and make sure it works for users.
 ## Build Solution
 ### Flesh out design details and build using agile
 * Detailed design to fill in what’s missing from concept.  Go through all the details of what happens when you click on each link and making sure it works with all the nuances of the data.
