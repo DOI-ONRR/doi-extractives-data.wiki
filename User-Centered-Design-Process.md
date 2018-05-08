@@ -1,0 +1,102 @@
+# Process Diagram
+_Need to figure out how to get an image in here._
+
+# Problem
+Clearly identify problems to ensure we're solving for real user needs.
+## Identify Problems
+
+### Sources of problems
+* Previous user research
+* Calls/emails to Data Retrieval or Data Display
+* FOIA requests
+* Analytics
+### Levels of problems to solve
+* Bug 
+* Easy, obvious fix - Features we’ve heard a lot about from users and there is a quick way to provide some relief.  We should monitor the quick fix to probe if a major change is needed.
+* Medium level problem to an existing piece of functionality without a clear fix 
+* New Feature
+
+## Formulate & Validate Hypotheses
+### Understand the current state process and problems
+* How well do we understand the current state process?
+* How well do we understand the problem?
+* Do we know for sure it is a problem?
+* How obvious is the solution?
+
+### Put ourselves in the shoes of the user
+* Think through the user's current state process.
+* Map the user's journey. 
+
+### Talk about team’s hunches
+* State assumptions and ideas we have going in.
+
+### Incorporate problems and hunches into hypotheses to test
+* Formulate hypotheses, so we know what type of user research we need to conduct.
+
+### Exploratory research with users to identify real user needs
+Example methods:
+* Interviews
+* Analogous feature review (Could be competitors or could be best in class sites using the type of feature we’re considering designing for)
+* Formative usability testing (testing current state)
+* Testing competitors site with users
+* Card sorting
+* Create journey maps or personas out of the research findings
+
+# Solution
+## Generate and Test Solutions
+### Brainstorm possible solutions
+Coming up with ideas to solve the identifies problem(s).
+* Grouping exercises to identify themes and patterns in research
+* Writing 
+* Sketching 
+* Thinking from different perspectives (6 thinking hats)
+* Dot voting to pick best ideas
+* 2x2 spectrums
+### Communicate ideas to users to get feedback 
+Showing ideas that we come up with using whatever makes sense to communicate. 
+* Hand drawn sketches
+* Storyboards
+* Using competitor sites
+* Static mockups
+* Clickable prototypes
+* Tree testing if testing information architectures
+
+### Synthesize and analyze feedback
+### Review what we learned with the team
+### Iterate as needed (to make sure we’re on the right path to a building the right thing)
+Conditions that let us know we need to iterate?
+* Finding out something that’s missing from the design
+* Finding out that pieces of different designs work but we haven’t tested them together and there is more than one way we could fit them together. 
+* If we find out that we’re not solving the problem at all or creating new problems with the mockups shown in interviews
+
+## Select Final Solution
+Balance:
+* User needs
+* Technical constraints
+* Timeline
+* Other constraints
+# Build & Validate
+## Build Solution
+### Flesh out design details and build using agile
+* Detailed design to fill in what’s missing from concept.  Go through all the details of what happens when you click on each link and making sure it works with all the nuances of the data.
+* Concurrent build activities
+* Reviewing design and built feature to make sure essence of design is correctly captured. 
+
+### Iterate as necessary 
+* Modify design as needed to meet constraints discovered during build process.
+* Ensure the build works at all viewport sizes and modify the design, as needed.
+
+## Validate Built Product
+### Usability testing
+* Test the built product with users
+* Synthesize and analyze the findings
+
+### Iterate design/build as needed or feed into future problem identification
+* Determine whether findings necessitate a change to the current product or if they are new problems we need to solve later.
+* Determine plan for making changes.
+
+
+
+
+
+
