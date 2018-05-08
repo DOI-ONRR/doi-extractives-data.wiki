@@ -8,7 +8,7 @@ The federal government is accountable for making all of its digital products con
 * [Udacity Web Accessibility Training](https://www.udacity.com/course/web-accessibility--ud891) (free!)
 * [A11yWeekly newsletter](http://a11yweekly.com/)
 
-## Research with members of the public
+## Regulations for research with members of the public
 
 The federal government goes to great lengths to ensure that government agencies and services aren’t creating barriers for people to access information, and that information is protected whenever it is solicited. The law that most impacts government designers’ day-to-day work is the [Paperwork Reduction Act of 1995](https://www.gpo.gov/fdsys/pkg/PLAW-104publ13/html/PLAW-104publ13.htm) (PRA). It's worth investing the time to get to know this law and its nuances enough to be able to confidently clear up any misconceptions you may encounter related to its implications on user research in government. In short:
 > The PRA is a law designed to “maximize the practical utility of and public benefit from information collected by or for the Federal Government,” specifically to:
@@ -27,7 +27,7 @@ _Read this blog post in its entirely for a plain-language explainer on some of t
 
 The following are a few authoritative resources that provide evidence for and further explanation of the PRA exceptions and flexibilities that are relevant to the type of user research we do.
 
-### A. [18F Method Cards](https://methods.18f.gov/)
+### A. [18F Method Cards Show Regulations Specific to Each Method](https://methods.18f.gov/)
 These cards describe many of the methods and tools our teams use to put human-centered design into practice. They were created to benefit our organization, our federal colleagues, and the public. These cards ensure our values are well documented throughout our organization, and they serve to help instruct future hires on how we work. Also, they are open to any and all organizations - and our federal partners - to help employ human-centered design on their own projects.
  
 **We can definitively say that GSA and OMB attorneys reviewed these cards before we published them publicly.**
@@ -36,7 +36,7 @@ One method card in particular is the most directly applicable (but please review
 
 > No PRA implications. The PRA explicitly exempts direct observation and non-standardized conversation, 5 CFR 1320.3(h)3.
 
-### B. [5 CFR 1320.3(h)3](https://obamawhitehouse.archives.gov/sites/default/files/omb/inforeg/memos/2014/appendix-data-search-tools-calculators.pdf)
+### B. Paperwork Reduction Act Definition of Information [5 CFR 1320.3(h)3](https://obamawhitehouse.archives.gov/sites/default/files/omb/inforeg/memos/2014/appendix-data-search-tools-calculators.pdf)
 
 This is the CFR citation from the Stakeholder and user interviews method card. The language in this section in and of itself, and out of context, is a little wonky, but it's basically a specific sub-definition of "information" as it's applied to PRA. Emphasis ours.
  
