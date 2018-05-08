@@ -4,7 +4,7 @@
 You will have a chance to either ask questions directly at specific points during the interview, or send the moderator questions that they may weave in through a back channel.  
 
 **Take notes**   
-Write down as much as possible as quickly as possible, using the user’s own words and phrases (don’t paraphrase). This is critical because it allows us to capture quotes, which can be really helpful in conveying what we discovered to other stakeholders. If it’s a remote test, you probably want to turn off your microphone to mute the keyboard noises. 
+Write down as much as possible as quickly as possible, using the user’s own words and phrases (don’t paraphrase). This is critical because it allows us to capture quotes, which can be really helpful in conveying what we discovered to other stakeholders. If it’s a remote test, you probably want to turn off your microphone to mute the keyboard noises and video camera to not overwhelm the participant with observers. 
 
 ## Specific tips
 
