@@ -63,9 +63,16 @@ Showing ideas that we come up with using whatever makes sense to communicate.
 * Tree testing if testing information architectures
 
 ### Synthesize and analyze feedback
+* Review notes with observers right after each session and identify key themes
+* Consolidate notes across participants and identify trends
+* Tie findings back to goals of the study
+* Prioritize consolidated findings and come up with recommendations
 ### Review what we learned with the team
+* Present findings and recommendations to the project team
+* Discuss findings to gain consensus on next steps
+* Decide whether to iterate (and what) or to start building (and what)
 ### Iterate as needed (to make sure we’re on the right path to a building the right thing)
-Conditions that let us know we need to iterate?
+Conditions that let us know we need to iterate:
 * Finding out something that’s missing from the design
 * Finding out that pieces of different designs work but we haven’t tested them together and there is more than one way we could fit them together. 
 * If we find out that we’re not solving the problem at all or creating new problems with the mockups shown in interviews
@@ -74,6 +81,8 @@ Conditions that let us know we need to iterate?
 Balance:
 * User needs
 * Technical constraints
+* Data constraints
+* Business priotities
 * Timeline
 * Other constraints
 # Build & Validate
