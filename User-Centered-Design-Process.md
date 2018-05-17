@@ -3,14 +3,15 @@ This is the high level process to ensure we're designing with our users.  See se
 ![User Centered Design Process Diagram](https://github.com/18F/doi-extractives-data/blob/research/assets/img/UCD%20Process.png)
 # Problem
 Clearly identify problems to ensure we're solving for real user needs.
-## Identify Problems
+## Identify Problems and Enhancements
 
-### Sources of problems
+### Sources of problems and enhancements
 * Previous user research
 * Calls/emails to Data Retrieval or Data Display
 * FOIA requests
 * Analytics
 * Internal contacts who interact with customers
+* Outreach efforts to discover new users and their needs
 ### Levels of problems to solve
 * Bug 
 * Easy, obvious fix - Features we’ve heard a lot about from users and there is a quick way to provide some relief.  We should monitor the quick fix to probe if a major change is needed.
