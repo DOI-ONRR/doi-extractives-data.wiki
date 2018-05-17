@@ -10,12 +10,16 @@ Clearly identify problems to ensure we're solving for real user needs.
 * Calls/emails to Data Retrieval or Data Display
 * FOIA requests
 * Analytics
+* Internal contacts who interact with customers
 ### Levels of problems to solve
 * Bug 
 * Easy, obvious fix - Features we’ve heard a lot about from users and there is a quick way to provide some relief.  We should monitor the quick fix to probe if a major change is needed.
 * Medium level problem to an existing piece of functionality without a clear fix 
 * New Feature
+### Priority of problems to solve
 * Balance against product framing document to prioritize
+* Technical difficulty
+* Resource constraints
 
 ## Formulate & Validate Hypotheses
 ### Understand the current state process and problems
