@@ -12,6 +12,10 @@ Clearly identify problems to ensure we're solving for real user needs.
 * Analytics
 * Internal contacts who interact with customers
 * Outreach efforts to discover new users and their needs
+* Best practices (accessibility, heuristic reviews, technical etc.)
+* Regulatory requirements
+* Internal stakeholder requests
+
 ### Levels of problems to solve
 * Bug 
 * Easy, obvious fix - Features we’ve heard a lot about from users and there is a quick way to provide some relief.  We should monitor the quick fix to probe if a major change is needed.
