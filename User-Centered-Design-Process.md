@@ -48,6 +48,11 @@ Example methods:
 * Card sorting
 * Create journey maps or personas out of the research findings
 
+### Solidification of user needs we're solving for
+* Group needs by user type
+* Prioritize groups
+* Decide what to go after
+
 # Solution
 Explore solutions to the problem that was identified in the previous stage.
 ## Generate and Test Solutions
