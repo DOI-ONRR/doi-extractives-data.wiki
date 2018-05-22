@@ -40,7 +40,7 @@
   * [GDP](Data-Catalog#gdp)
   * [Wage & Salary Employment](Data-Catalog#salary-employment)
   * [Self-Employment](Data-Catalog#self-employment)
-  * [Other useful info](Data-Catalog#other)
+  * [Other information](Data-Catalog#other)
 * [Updating the data](Updating-the-Data)
 
 #### Archive
