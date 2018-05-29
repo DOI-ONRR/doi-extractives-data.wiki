@@ -63,7 +63,7 @@
 ### Hyperlinks
 
 - Keep hyperlinks as content rich as possible.
-- When a term with an acronym is hyperlinked (i.e. `Multi-Stakeholder Group (MSG)`), only the main term should be part of the hyperlink.
+- When a term with an acronym is hyperlinked (e.g., `Multi-Stakeholder Group (MSG)`), only the main term should be part of the hyperlink.
 
 ### Numbers
 
@@ -154,7 +154,7 @@
 
 **USEITI**: no periods or spaces
 
-**West**: capitalize regions (i.e. "the West")
+**West**: capitalize regions (e.g., "the West")
 
 ### Company names
 
