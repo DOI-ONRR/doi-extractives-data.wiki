@@ -128,6 +128,8 @@
 * nonenergy minerals may refer to hardrock mining or locatable hardrock mining for specificity
 * "product" or "commodity" may be used to refer to more specific products that result from natural resource extraction (e.g., "natural gas liquids")
 
+**nonenergy** instead of "non-energy"
+
 **offshore** or federal waters (not federal lands or federal sealands), or the Outer Continental Shelf
 
 **Outer Continental Shelf**: avoid OCS so the reader doesn’t think it’s a government agency or law
