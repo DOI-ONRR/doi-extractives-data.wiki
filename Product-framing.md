@@ -148,6 +148,27 @@ _Priority works this way: 1 = mission critical, 2 = valuable, 3 = nice to have_
 <td>3</td>
 <td>I can tell how much land is allocated for extractive activities.</td>
 </tr>
+<td rowspan="5">1</td>
+<td rowspan="5">Joe is an external liaison for ONRR.  He frequently fields questions from the public and congress for questions that could be answered on the site.  He looks in his databases for the answer to question first, but uses the site to verify the answer or for things he knows he can find more quickly on the site.</td>
+<td>1</td>
+<td>I can find a specific number.</td>
+</tr>
+<tr>
+<td>1</td>
+<td>The data is accurate.</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Once I find a number, the scope and source of that number is apparent.</td>
+</tr>
+<tr>
+<td>1</td>
+<td>I don’t have to pull numbers that are available on the site.</td>
+</tr>
+<tr>
+<td>1</td>
+<td>I have an easy way to share the numbers I find with the question asker.</td>
+</tr>
 <tr>
 <td rowspan="3">2</td>
 <td rowspan="3">Henry is among the leadership of a tribal nation. He is concerned about the layers of bureaucracy involved in tribal land governance and is working with the federal government to simplify the process for land-use authorization. Henry is able to find information on the tribal leasing process to inform his efforts.</td>
