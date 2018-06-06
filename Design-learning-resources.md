@@ -42,7 +42,7 @@ In [issue #2861](https://github.com/18F/doi-extractives-data/issues/2861) the te
    - [Learning Data Visualization](https://www.lynda.com/Design-Infographics-tutorials/Data-Visualization-Fundamentals/153776-2.html)
    - [Designing a Data Visualization](https://www.lynda.com/Illustrator-tutorials/Designing-Data-Visualization/175720-2.html)
    - [Data Visualization: Storytelling](https://www.lynda.com/Excel-tutorials/Data-Visualization-Storytelling-Essentials/435230-2.html)
-- [Presenting Data and Information])(https://www.edwardtufte.com/tufte/courses) A one-day course by Edward Tufte | In-person training, but held in multiple locations across the country. $380, includes copies of 4 books
+- [Presenting Data and Information](https://www.edwardtufte.com/tufte/courses) A one-day course by Edward Tufte | In-person training, but held in multiple locations across the country. $380, includes copies of 4 books
 - Many colleges and universities also offer certificate programs or one-day workshops for introduction to data visualization theory
 #### 2. Join communities of practice (gov/non-gov)
 - [Meetups for Data Visualization](https://www.meetup.com/topics/data-visualization/?_cookie-check=7UMO_4t63xeyZhtE) (in many locations nationwide)  
