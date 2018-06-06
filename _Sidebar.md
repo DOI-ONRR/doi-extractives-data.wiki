@@ -17,6 +17,7 @@
 * [Design and research in the federal government](What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)
 * [Observing user research](Observing-user-research)
 * [Little rules for designing with data](Little-rules-for-designing-with-data)
+* [Design learning resources](Design-learning-resources)
 
 #### Development
 * [Preview URLs](Preview-urls)
