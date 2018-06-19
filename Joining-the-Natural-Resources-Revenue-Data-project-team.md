@@ -18,6 +18,7 @@ Contains design documentation and components for the website. The design buildin
 * Jeff Keene, DC — front-end developer (joined Feb 2018)
 * Shannon McHarg, Maine — UX Designer (joined April 2018)
 * Chris Mentasti, DC — subject matter expert, data liaison 
+* Maroya Faied, Denver, CO — subject matter expert, data liaison 
 * Judy Wilson, DC — executive sponsor, advocate (the site’s original product owner)
 
 ### 18F/TTS
