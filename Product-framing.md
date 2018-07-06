@@ -13,6 +13,8 @@ We are informing policy debates and raising public awareness by building the def
 
 
 ## Key scenarios
+For more about what we know about our users from user research see our [user types](https://github.com/ONRR/doi-extractives-data/blob/research/research/00_UserTypes/00_UserTypes.md).
+
 _Priority works this way: 1 = mission critical, 2 = valuable, 3 = nice to have_
 
 <table>
