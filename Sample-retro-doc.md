@@ -6,7 +6,7 @@ This an example of how one might structure a sprint retrospective. This document
 - We have actions. We want to try to mitigate or solve the issues raised, not just air grievances. The point of retro is process improvement.
 
 
-## EITI Retro ~ [date]
+## NRRD Retro ~ [date]
 
 _Retro Prime Directive: Regardless of what we discover, we understand and truly believe that everyone did the best job they could, given what they knew at the time, their skills and abilities, the resources available, and the situation at hand._
 
