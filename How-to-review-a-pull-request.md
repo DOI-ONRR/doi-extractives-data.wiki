@@ -24,8 +24,8 @@ For PRs that are potentially ready for merging, there are some steps we generall
 
 - click "Add your review" and approve the changes
 - or comment to say it looks good
-- and/or merge the PR
-- If you merge the PR, delete the temporary/working branch (unless it’s `dev` or `staging`, which don’t get deleted)
+- and/or merge the PR (should be done by product manager or acting product manager)
+- After the PR is merged, delete the temporary/working branch (unless it’s `dev` or `staging`, which don’t get deleted)
 
 **If you see something that needs work, or you think it needs additional review, you might:**
 
