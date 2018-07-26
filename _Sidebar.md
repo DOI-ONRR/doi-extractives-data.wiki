@@ -21,7 +21,7 @@
 
 #### Development
 * [Preview URLs](Preview-urls)
-* [How to prepare and review PRs](How-to-prepare-and-review-a-pull-request)
+* [How to prepare and review PRs](How-to-prepare-and-review-pull-requests)
 * [NRRD-flavored Markdown](NRRD-flavored-markdown)
 * [Content guide](Content-guide)
 * [Continuous integration tools](Continuous-integration-tools)
