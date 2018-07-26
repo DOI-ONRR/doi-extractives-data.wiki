@@ -1,44 +1,73 @@
-We aim to release changes to the live site (https://revenuedata.doi.gov/) regularly. This generally follows a pretty simple process:
+We aim to release changes to the [live site](https://revenuedata.doi.gov/) once a sprint, with rare [ad hoc releases](https://github.com/ONRR/doi-extractives-data/wiki/Releasing-changes-to-production/#ad-hoc-or-emergency-releases) as necessary. This generally follows a pretty simple process.
 
-## Decide to release
+### Regular releases 
 
-We often decide to release at the end of a sprint, when a new feature is ready to go live, or when a bug has been fixed. Before starting the release process, make sure any pull requests that should be part of the release are merged.
+For our regular releases, we follow this process:
 
-## Release to staging
+1. Before starting the release process, make sure any PRs that should be part of the release are merged into ‘dev’.
+2. Under the ‘dev’ branch, change the version number in `_config.yml`. Refer to the current version and the [Semantic Versioning Site](https://semver.org/) to determine which version number to use. Here are some examples from our site that relate to the semantic versioning:
+     - A bug with icon presentation in IE 11 would be a patch. 
+     - A routine data update would be a minor version.
+     - Re-branding the website from USEITI to NRRD was a major version.
+3. Open a PR from `dev` to `master`(usually done by the product manager or someone acting for her).
 
-1. Change the version number in `_config.yml`
-1. Open a PR from `dev` to `staging`
-2. Review changes, commits, and the preview to make sure everything looks as expected
-3. Fill in the PR description with a list of changes (with links to each of the issues the changes address)
-4. Once all looks well, merge!
 
-## Review the site on staging
 
-_Sometimes this review happens concurrently with the prior and/or following steps._
+4. Fill in the PR description with a list of major changes changes. 
 
-Use the [Federalist preview link for the staging branch](https://federalist-proxy.app.cloud.gov/preview/18f/doi-extractives-data/staging/) to carefully review the site and make sure only the expected things have changed.
 
-- It can be helpful to have the live site open in another window for visual regression testing.
-- Check different layouts and interactions, including the homepage, [explore data pages](https://federalist-proxy.app.cloud.gov/preview/18f/doi-extractives-data/staging/explore/), and a [range](https://federalist-proxy.app.cloud.gov/preview/18f/doi-extractives-data/staging/how-it-works/offshore-oil-gas/) of [other](https://federalist-proxy.app.cloud.gov/preview/18f/doi-extractives-data/staging/how-it-works/federal-revenue-by-company/2016/) [templates](https://federalist-proxy.app.cloud.gov/preview/18f/doi-extractives-data/staging/case-studies/).
-- Make sure data is still present and unchanged (or changed only in expected ways).
 
-## Release to the live site
+5. Draft [a new release](https://github.com/ONRR/doi-extractives-data/releases), drawing heavily from your list of changes/issues.
+     - Fill in the box for tag version with a “v” and your release number (no spaces). 
+     - Select the master branch for the target branch. This is the branch where the release will be published.
+     - Fill in the version number (with a “v”) and the date for the release title.
+     - Save the release as a draft.
 
-1. Open a pull request from `staging` to `master`
-2. Copy your list of changes and issues from the PR to `staging`
-3. Do a final review of changes, commits, and the Federalist preview to make sure everything still looks as expected
-4. Draft [a release](https://github.com/18F/doi-extractives-data/releases), drawing heavily from your list of changes/issues
-5. Merge to `master`
-6. Publish your release
-7. Make sure Federalist successfully built the site and verify that the changes are live as expected (can take 5-10 minutes)
 
-## Celebrate!
+
+
+
+6. Use the [Federalist preview link for the dev branch](https://federalist-proxy.app.cloud.gov/preview/ONRR/doi-extractives-data/dev/) to carefully review the site and make sure only the expected things have changed.
+     - It can be helpful to have the live site open in another window for visual regression testing.
+     - Check different layouts and interactions, including the homepage, [explore data pages](https://federalist-proxy.app.cloud.gov/preview/ONRR/doi-extractives-data/dev/explore/), and a [range](https://federalist-proxy.app.cloud.gov/preview/ONRR/doi-extractives-data/dev/how-it-works/offshore-oil-gas/) of [other](https://federalist-proxy.app.cloud.gov/preview/ONRR/doi-extractives-data/staging/how-it-works/federal-revenue-by-company/2016/) [templates](https://federalist-proxy.app.cloud.gov/preview/ONRR/doi-extractives-data/staging/case-studies/).
+     - Make sure data is still present and unchanged (or changed only in expected ways).
+
+7. Based on their knowledge and skill sets, assign at least two other team members to review the PR.
+
+8. The assigned team members should [review changes](https://github.com/ONRR/doi-extractives-data/wiki/How-to-review-a-pull-request), commits, and the preview to make sure everything looks as expected.
+
+9. Once the assigned team members have reviewed and approved the PR, the project manager – or the team member acting in that capacity – will review and merge the PRs to the live site.
+
+
+
+10. Publish your draft GitHub release that you set up in step 5.
+
+
+
+11. Make sure Federalist successfully built the site and verify that the changes are live as expected (can take 5-10 minutes).
+
+
+
+### Celebrate!
+
+
+
+## Ad Hoc or Emergency Releases
+
+Occasionally, we may have a situation, such as an urgent bug fix or data update, that necessitates an ad hoc release. If we have an urgent PR that needs to be released directly into production without going through the process of reviewing and merging all commits in dev, the project manager or a person acting in that capacity can decide to do an ad hoc release. In this case, we will follow the procedures for a release, with these key changes:
+1. Change the version number in `_config.yml` and **select your current branch** for this change. 
+2. Set the PR up to go from your current branch directly into the 'master' branch.
+3. Use the Federalist preview link for your branch to carefully review the site and make sure only the expected things have changed.
+4. Assign at least two other team members to review the PR:
+     - Code-related changes **must** have the developer and/or content strategist review them.
+     - Content-related changes **must** have the content strategist, project manager, or program analysts review them.
+     - PRs related to new designs **must** have the user experience designer review them (although these PRs probably will not be urgent and should just go through the normal release process).
+     - Visual design-related PRs **must** have the content strategist or user experience designer review them.
 
 ## Appendix: things to check while reviewing changes
 
-**For all of the things below, compare against the live site, looking for NEW issues or bugs introduced with the in-review PR.** If you notice additional bugs that are shared between the live site and new PR, those don't need to be resolved before merging — open a new issue to describe the issue, and prioritize it for future sprints.
-
-- Check that spacing and linebreaks haven't changed (this is an easy way to spot unexpected CSS ramifications).
+**For all of the things below, compare against the live site, looking for NEW issues or bugs introduced with the in-review PR.** If you notice additional bugs that are shared between the live site and new PR, those don't need to be resolved before merging — open a new GitHub issue to describe the issue, and prioritize it for future sprints.
+- Check that spacing and line breaks haven't changed (this is an easy way to spot unexpected CSS ramifications).
 - Check that maps are appearing, shaded the same, and have hover behavior.
 - Check several types of location profile pages to ensure data and liquid templates are working as expected. This often includes:
     + An offshore area
