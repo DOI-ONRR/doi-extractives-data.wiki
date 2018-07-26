@@ -40,7 +40,7 @@ For our regular releases, we follow this process:
 
 
 
-10. Publish your draft GitHub release that you set up in step 5.
+10. Publish the draft GitHub release that you set up in step 5.
 
 
 
