@@ -4,6 +4,25 @@ We use PRs to review, validate, and discuss work. We sometimes use work-in-progr
 
 For PRs that are potentially ready for merging, there are some steps we generally follow to make sure all goes well.
 
+## Preparing a Pull Request (PR) for Review
+
+1. Set the PR up to go from your current branch into the 'dev' branch. Ensure that you have selected the branch that you intend to merge under the “compare” dropdown. The ‘dev’ branch is the base default, so you don’t need to change that.
+
+
+
+
+2. Following the PR template, fill in the PR with the GitHub issue(s) it addresses, a preview link, and a description of the changes.
+
+
+
+
+3. Assign at least one other team member to review that PR. You should assign the team member(s) with the most relevant knowledge and skill set:
+- Code related changes should have at least either the developer or content strategist review them.
+- Content related changes should have at least the content strategist, project manager, or program analysts review them.
+- PRs related to a new design should have the user experience designer review them.
+- Visual design related PRs should have at least the content strategist or user experience designer review them.
+4. After the PR has been reviewed and approved, the project manager or the team member acting in her capacity will review and merge the PRs to the 'dev' branch. 
+
 ## Reviewing a PR
 
 ### Basic steps
