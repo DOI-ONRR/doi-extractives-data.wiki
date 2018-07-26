@@ -13,11 +13,11 @@ For our regular releases, we follow this process:
 
 
 
-4. Fill in the PR description with a list of major changes in that release as well as a preview link to the 'dev' branch. 
+4. Fill in the PR description with a list of major changes in that release as well as a preview link. 
 
 
 
-5. Draft [a new release](https://github.com/ONRR/doi-extractives-data/releases), drawing heavily from your list of changes/issues.
+5. Draft [a new release](https://github.com/ONRR/doi-extractives-data/releases), drawing heavily from your list of changes/issues in your release PR.
      - Fill in the box for tag version with a “v” and your release number (no spaces). 
      - Select the master branch for the target branch. This is the branch where the release will be published.
      - Fill in the version number (with a “v”) and the date for the release title.
