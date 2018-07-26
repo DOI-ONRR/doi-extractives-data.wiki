@@ -4,7 +4,7 @@ We aim to release changes to the [live site](https://revenuedata.doi.gov/) once 
 
 For our regular releases, we follow this process:
 
-1. Before starting the release process, make sure any PRs that should be part of the release are merged into ‘dev’.
+1. Before starting the release process, make sure any PRs that should be part of the release are merged into `dev`.
 2. Under the ‘dev’ branch, change the version number in `_config.yml`. Refer to the current version and the [Semantic Versioning Site](https://semver.org/) to determine which version number to use. Here are some examples from our site that relate to the semantic versioning:
      - A bug with icon presentation in IE 11 would be a patch. 
      - A routine data update would be a minor version.
@@ -19,7 +19,7 @@ For our regular releases, we follow this process:
 
 5. Draft [a new release](https://github.com/ONRR/doi-extractives-data/releases), drawing heavily from your list of changes/issues in your release PR.
      - Fill in the box for tag version with a “v” and your release number (no spaces). 
-     - Select the master branch for the target branch. This is the branch where the release will be published.
+     - Select master for the target branch. This is the branch where the release will be published.
      - Fill in the version number (with a “v”) and the date for the release title.
      - Save the release as a draft.
 
@@ -56,7 +56,7 @@ For our regular releases, we follow this process:
 
 Occasionally, we may have a situation, such as an urgent bug fix or data update, that necessitates an ad hoc release. If we have an urgent PR that needs to be released directly into production without going through the process of reviewing and merging all commits in dev, the product manager or a person acting in that capacity can decide to do an ad hoc release. In this case, we will follow the procedures for a release, with these key changes:
 1. Change the version number in `_config.yml` and **select your current branch** for this change. 
-2. Set the PR up to go from your current branch directly into the 'master' branch.
+2. Set the PR up to go from your current branch directly into the `master`.
 3. Use the Federalist preview link for your branch to carefully review the site and make sure only the expected things have changed.
 4. Assign at least two other team members to review the PR:
      - Code-related changes **must** have the developer and/or content strategist review them.
