@@ -56,7 +56,7 @@ For our regular releases, we follow this process:
 
 Occasionally, we may have a situation, such as an urgent bug fix or data update, that necessitates an ad hoc release. If we have an urgent PR that needs to be released directly into production without going through the process of reviewing and merging all commits in dev, the product manager or a person acting in that capacity can decide to do an ad hoc release. In this case, we will follow the procedures for a release, with these key changes:
 1. Change the version number in `_config.yml` and **select your current branch** for this change. 
-2. Set the PR up to go from your current branch directly into the `master`.
+2. Set the PR up to go from your current branch directly into `master`.
 3. Use the Federalist preview link for your branch to carefully review the site and make sure only the expected things have changed.
 4. Assign at least two other team members to review the PR:
      - Code-related changes **must** have the developer and/or content strategist review them.
