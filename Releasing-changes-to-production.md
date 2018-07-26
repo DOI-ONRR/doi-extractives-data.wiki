@@ -34,7 +34,7 @@ For our regular releases, we follow this process:
 
 7. Based on their knowledge and skill sets, assign at least two other team members to review the PR.
 
-8. The assigned team members should [review changes](https://github.com/ONRR/doi-extractives-data/wiki/How-to-review-a-pull-request), commits, and the preview to make sure everything looks as expected.
+8. The assigned team members should [review changes](https://github.com/onrr/doi-extractives-data/wiki/Releasing-changes-to-production#appendix-things-to-check-while-reviewing-changes), commits, and the preview to make sure everything looks as expected.
 
 9. Once the assigned team members have reviewed and approved the PR, the product manager – or the team member acting in that capacity – will review and merge the PRs to the live site.
 
