@@ -27,7 +27,7 @@ For our regular releases, we follow this process:
 
 
 
-6. Use the [Federalist preview link for the dev branch](https://federalist-proxy.app.cloud.gov/preview/ONRR/doi-extractives-data/dev/) to carefully review the site and make sure only the expected things have changed.
+6. Use the [Federalist preview link for the dev branch](https://federalist-proxy.app.cloud.gov/preview/onrr/doi-extractives-data/dev/) to carefully review the site and make sure only the expected things have changed.
      - It can be helpful to have the live site open in another window for visual regression testing.
      - Check different layouts and interactions, including the homepage, [explore data pages](https://federalist-proxy.app.cloud.gov/preview/ONRR/doi-extractives-data/dev/explore/), and a [range](https://federalist-proxy.app.cloud.gov/preview/ONRR/doi-extractives-data/dev/how-it-works/offshore-oil-gas/) of [other](https://federalist-proxy.app.cloud.gov/preview/ONRR/doi-extractives-data/staging/how-it-works/federal-revenue-by-company/2016/) [templates](https://federalist-proxy.app.cloud.gov/preview/ONRR/doi-extractives-data/staging/case-studies/).
      - Make sure data is still present and unchanged (or changed only in expected ways).
