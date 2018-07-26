@@ -21,7 +21,6 @@ For PRs that are potentially ready for merging, there are some steps we generall
 - Content related changes should have at least the content strategist, project manager, or program analysts review them.
 - PRs related to a new design should have the user experience designer review them.
 - Visual design related PRs should have at least the content strategist or user experience designer review them.
-4. After the PR has been reviewed and approved, the project manager or the team member acting in her capacity will review and merge the PRs to the 'dev' branch. 
 
 ## Reviewing a PR
 
@@ -43,7 +42,8 @@ For PRs that are potentially ready for merging, there are some steps we generall
 
 - click "Add your review" and approve the changes
 - or comment to say it looks good
-- and/or merge the PR (should be done by product manager or acting product manager)
+
+**After the PR has been reviewed and approved, the product manager or the team member acting in her capacity will review and merge the PRs to the 'dev' branch.**
 - After the PR is merged, delete the temporary/working branch (unless it’s `dev` or `staging`, which don’t get deleted)
 
 **If you see something that needs work, or you think it needs additional review, you might:**
