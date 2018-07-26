@@ -9,7 +9,7 @@ For our regular releases, we follow this process:
      - A bug with icon presentation in IE 11 would be a patch. 
      - A routine data update would be a minor version.
      - Re-branding the website from USEITI to NRRD was a major version.
-3. Open a PR from `dev` to `master`(usually done by the product manager or someone acting for her).
+3. Open a PR from `dev` to `master`(usually done by the product manager or someone acting in that role).
 
 
 
