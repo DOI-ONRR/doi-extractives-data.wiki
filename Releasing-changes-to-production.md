@@ -36,7 +36,7 @@ For our regular releases, we follow this process:
 
 8. The assigned team members should [review changes](https://github.com/ONRR/doi-extractives-data/wiki/How-to-review-a-pull-request), commits, and the preview to make sure everything looks as expected.
 
-9. Once the assigned team members have reviewed and approved the PR, the project manager – or the team member acting in that capacity – will review and merge the PRs to the live site.
+9. Once the assigned team members have reviewed and approved the PR, the product manager – or the team member acting in that capacity – will review and merge the PRs to the live site.
 
 
 
@@ -54,13 +54,13 @@ For our regular releases, we follow this process:
 
 ## Ad Hoc or Emergency Releases
 
-Occasionally, we may have a situation, such as an urgent bug fix or data update, that necessitates an ad hoc release. If we have an urgent PR that needs to be released directly into production without going through the process of reviewing and merging all commits in dev, the project manager or a person acting in that capacity can decide to do an ad hoc release. In this case, we will follow the procedures for a release, with these key changes:
+Occasionally, we may have a situation, such as an urgent bug fix or data update, that necessitates an ad hoc release. If we have an urgent PR that needs to be released directly into production without going through the process of reviewing and merging all commits in dev, the product manager or a person acting in that capacity can decide to do an ad hoc release. In this case, we will follow the procedures for a release, with these key changes:
 1. Change the version number in `_config.yml` and **select your current branch** for this change. 
 2. Set the PR up to go from your current branch directly into the 'master' branch.
 3. Use the Federalist preview link for your branch to carefully review the site and make sure only the expected things have changed.
 4. Assign at least two other team members to review the PR:
      - Code-related changes **must** have the developer and/or content strategist review them.
-     - Content-related changes **must** have the content strategist, project manager, or program analysts review them.
+     - Content-related changes **must** have the content strategist, product manager, or program analysts review them.
      - PRs related to new designs **must** have the user experience designer review them (although these PRs probably will not be urgent and should just go through the normal release process).
      - Visual design-related PRs **must** have the content strategist or user experience designer review them.
 
