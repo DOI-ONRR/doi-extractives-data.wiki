@@ -13,7 +13,7 @@ For our regular releases, we follow this process:
 
 
 
-4. Fill in the PR description with a list of major changes changes. 
+4. Fill in the PR description with a list of major changes in that release as well as a preview link to the 'dev' branch. 
 
 
 
