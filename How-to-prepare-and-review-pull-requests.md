@@ -8,19 +8,19 @@ For PRs that are potentially ready for merging, there are some steps we generall
 
 1. Set the PR up to go from your current branch into `dev`. Ensure that you have selected the branch that you intend to merge under the “compare” dropdown. The `dev` branch is the base default, so you don’t need to change that.
 
-
-
+![utility to merge a branch into the dev branch](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/open-pr.PNG)
 
 2. Following the PR template, fill in the PR with the GitHub issue(s) it addresses, a preview link, and a description of the changes.
 
-
-
+![Pull request template interface](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/pr-template.PNG)
 
 3. Assign at least one other team member to review that PR. You should assign the team member(s) with the most relevant knowledge and skill set:
      - Code related changes should have at least either the developer or content strategist review them.
      - Content related changes should have at least the content strategist, project manager, or program analysts review them.
      - PRs related to a new design should have the user experience designer review them.
      - Visual design related PRs should have at least the content strategist or user experience designer review them.
+
+![pull request review interface to select another team member](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/pr-review.PNG)
 
 ## Reviewing a PR
 
