@@ -11,11 +11,11 @@ For our regular releases, we follow this process:
      - Re-branding the website from USEITI to NRRD was a major version.
 3. Open a PR from `dev` to `master`(usually done by the product manager or someone acting in that role).
 
-
+![interface to select a release from dev into master](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/pr-dev-master.PNG)
 
 4. Fill in the PR description with a list of major changes in that release as well as a preview link. 
 
-
+![Template for release description in pull request](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/pr-release-description.PNG)
 
 5. Draft [a new release](https://github.com/onrr/doi-extractives-data/releases), drawing heavily from your list of changes/issues in your release PR.
      - Fill in the box for tag version with a “v” and your release number (no spaces). 
@@ -23,9 +23,7 @@ For our regular releases, we follow this process:
      - Fill in the version number (with a “v”) and the date for the release title.
      - Save the release as a draft.
 
-
-
-
+![Tab layout showing placement and number of releases](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/release-tab.PNG)
 
 6. Use the [Federalist preview link for the dev branch](https://federalist-proxy.app.cloud.gov/preview/onrr/doi-extractives-data/dev/) to carefully review the site and make sure only the expected things have changed.
      - It can be helpful to have the live site open in another window for visual regression testing.
@@ -38,19 +36,19 @@ For our regular releases, we follow this process:
 
 9. Once the assigned team members have reviewed and approved the PR, the product manager – or the team member acting in that capacity – will review and merge the PRs to the live site.
 
-
+![Pull request merge button](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/merge-button.PNG)
 
 10. Publish the draft GitHub release that you set up in step 5.
 
-
+![Release interface to describe this release](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/release.PNG)
 
 11. Make sure Federalist successfully built the site and verify that the changes are live as expected (can take 5-10 minutes).
 
-
+![Federalist build confirmation panel](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/federalist-build.PNG)
 
 ### Celebrate!
 
-
+![An emoji corgi parade to celebrate](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/corgi-parade.PNG)
 
 ## Ad Hoc or Emergency Releases
 
