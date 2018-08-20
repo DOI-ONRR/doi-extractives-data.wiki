@@ -144,6 +144,8 @@
 * corporate income taxes (never just _federal revenues_, since this can include DOI revenues)
 * DOI revenues (never just _revenues_ or _federal revenues_, since this can include corporate income taxes)
 
+**rights-of-way** for plural usage instead of "right-of-ways" or "rights of way"
+
 **state**
 
 **subnational**, not sub-national
