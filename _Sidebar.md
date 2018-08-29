@@ -11,7 +11,7 @@
 * [Working as a distributed team](Basics-for-making-distributed-work-work)
 * [Sample retro doc](Sample-retro-doc)
 
-#### Writing and content management
+#### Writing & content management
 * [Content guide](Content-guide)
 * [NRRD-flavored Markdown](NRRD-flavored-markdown)
 * [Information architecture](Sitemap)
