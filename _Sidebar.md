@@ -11,6 +11,11 @@
 * [Working as a distributed team](Basics-for-making-distributed-work-work)
 * [Sample retro doc](Sample-retro-doc)
 
+#### Writing and content management
+* [Content guide](Content-guide)
+* [NRRD-flavored Markdown](NRRD-flavored-markdown)
+* [Information architecture](Sitemap)
+
 #### Design & user research
 * [User centered design process](User-Centered-Design-Process)
 * [Research norms and processes](Research-norms-and-processes) 
@@ -22,10 +27,7 @@
 #### Development
 * [Preview URLs](Preview-urls)
 * [How to prepare and review PRs](How-to-prepare-and-review-pull-requests)
-* [NRRD-flavored Markdown](NRRD-flavored-markdown)
-* [Content guide](Content-guide)
 * [Continuous integration tools](Continuous-integration-tools)
-* [Information architecture](Sitemap)
 * [Releasing changes](Releasing-changes-to-production)
 * [Github Labels](Github-Labels)
 
