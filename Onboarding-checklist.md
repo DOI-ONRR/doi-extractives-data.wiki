@@ -65,7 +65,7 @@ Our research plans and findings are documented in the open as part of our GitHub
   You can find everything together in the branch index: https://github.com/18F/doi-extractives-data/tree/research  
 
 - [ ] **Read the design principles for the NRRD site**  
-The design principles are on the front page of the [styleguide](https://revenuedata.doi.gov/styleguide). The styleguide is a collection of interaction and design patterns used across the site and the style rules that determine the site’s visual identity. 
+The design principles are on the front page of the [styleguide](https://revenuedata.doi.gov/patterns). The styleguide is a collection of interaction and design patterns used across the site and the style rules that determine the site’s visual identity. 
 
 - [ ] **Review the [content guide](https://github.com/18F/doi-extractives-data/wiki/Content-guide)** to get a sense of how to write and talk about NRRD content
 
