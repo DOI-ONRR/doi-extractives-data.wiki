@@ -7,8 +7,10 @@ Follow the instructions in the [onboarding checklist](Onboarding-checklist) to c
 ### [Natural Resources Revenue Data website](https://revenuedata.doi.gov/)
 This site provides open data about natural resource management on federal lands and waters in the United States, including oil, gas, coal, and other extractive industries.
 
-### [Styleguide](https://revenuedata.doi.gov/styleguide) for the Natural Resources Revenue Data website
+### [Styleguide](https://revenuedata.doi.gov/patterns/) for the Natural Resources Revenue Data website
 Contains design documentation and components for the website. The design building blocks of the site, from basics like typography and colors to more intricate components like javascript-generated charts and maps.
+
+We're in the process of migrating the style guide from Fractal to a React-based pattern library.
 
 ## Current project team
 
