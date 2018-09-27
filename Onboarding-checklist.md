@@ -4,6 +4,7 @@ When someone new joins the team:
 * Copy everything below the line into the new issue's body.
 * Replace `NewPerson` with the new person's name.
 * Replace `Buddy` with the onboarding buddy's name.
+* Update links to recent research with the two most recent studies. [Full list of research here](https://github.com/ONRR/doi-extractives-data/tree/research/research)
 * Delete any checklists irrelevant for the new person's skill domain.
 * Submit the issue.
 * Assign the issue to the person who volunteered to be the new person's Onboarding Buddy.
