@@ -24,12 +24,6 @@ We're in the process of migrating the style guide from Fractal to a React-based 
 * Chris Mentasti, DC — subject matter expert, data liaison  
 * Judy Wilson, DC — executive sponsor, advocate (the site’s original product owner)
 
-### 18F/TTS
-* Alex Pandel, San Francisco, CA — 18F project lead (full-time through May 10), 
-* Qituwra Anderson, DC — UX/interaction design transition support (full-time through end of May)
-* Ben Peterson, Boston, MA — UX/interaction design transition support (half-time through end of May)
-* Jennifer Thibault, NYC — visual design transition support (half-time through end of May)
-
 ## Meetings
 The regular cadence of sprint activities. Each meeting has a video call link in the calendar event. The product manager will invite you to each.
 
