@@ -16,11 +16,12 @@ We're in the process of migrating the style guide from Fractal to a React-based 
 
 ### ONRR
 * Jennifer Malcolm, DC — product manager
+* Maroya Faied, Denver, CO — subject matter expert, data liaison
+* Lindsay Goldstein, Palm Springs, CA – subject matter expert, program analyst
 * Ryan Johnson, Portland, OR — content strategist (joined October 2017)
 * Jeff Keene, DC — front-end developer (joined Feb 2018)
 * Shannon McHarg, Maine — UX Designer (joined April 2018)
-* Chris Mentasti, DC — subject matter expert, data liaison 
-* Maroya Faied, Denver, CO — subject matter expert, data liaison 
+* Chris Mentasti, DC — subject matter expert, data liaison  
 * Judy Wilson, DC — executive sponsor, advocate (the site’s original product owner)
 
 ### 18F/TTS
