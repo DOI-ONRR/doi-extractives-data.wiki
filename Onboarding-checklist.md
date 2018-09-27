@@ -57,9 +57,10 @@ Select the “Public Repos Only” option when prompted to log in. We use Waffle
 - [ ] **Learn about our user research practice**  
 Our research plans and findings are documented in the open as part of our GitHub repository. You can find the research at any time by changing the branch in the repo to the “research” branch.
   - [ ] Read about our NRRD's [Research norms and processes](https://github.com/18F/doi-extractives-data/wiki/Research-norms-and-processes)
+  - [ ] Learn about our [user types](https://github.com/ONRR/doi-extractives-data/blob/research/research/00_UserTypes/00_UserTypes.md)
   - [ ] Read through the research work from a few recent sprints. Each sprint has its own folder that contains a plan and the results:
-    * [Research and findings from sprint 14](https://github.com/18F/doi-extractives-data/tree/research/research/14_sprint-inquisitive-impala)
-    * [Research and findings from sprint 13](https://github.com/18F/doi-extractives-data/tree/research/research/13_sprint-preposterous-puffin)
+    * [Research and findings from Obilvious Orangutan](https://github.com/ONRR/doi-extractives-data/tree/research/research/21_obliviousorangutan)
+    * [Research and findings from Fledgling Fox](https://github.com/ONRR/doi-extractives-data/tree/research/research/20_fledglingfox)
     * Read through the rest at your own pace  
 
   You can find everything together in the branch index: https://github.com/18F/doi-extractives-data/tree/research  
