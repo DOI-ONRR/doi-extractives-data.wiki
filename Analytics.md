@@ -1,9 +1,10 @@
 This page is to track site analytics.
 # Monthly Reports
 ## Page Views
-| Month | Total | DOI Users | Other Fed Gov | State and County | Academics | Congressional | Report |
-| :----- | :----- | :--------- | :------------- | :---------------- | :--------- | :------------- | :------ |
-| September 2018| 15,774 | 1,741 | 208 | 482 | 662 | 44 | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews_092018.pdf) | 
+| Month | Total | DOI Users | Other Fed Gov | State and County | Academics | Congressional | Companies | Report |
+| :----- | :----- | :--------- | :------------- | :---------------- | :--------- | :------------- | :--------- | :------ |
+| August 2018| 12,452 | 2,598 | 152 | 322 | 877 | 189 | 179 | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews_092018.pdf) | 
+| September 2018| 15,774 | 1,741 | 208 | 482 | 1,865 | 281 | 128 | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews_092018.pdf) | 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ | 
