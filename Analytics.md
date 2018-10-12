@@ -11,10 +11,11 @@ This page is to track site analytics.
 | April 2018 | 15,260 | 2,503 |  |  |  | 429 | 28 | 38 |  |
 | March 2018 | 14,108 | 2,163 |  |  |  |  |  |  |  |
 | February 2018 | 12,864 | 1,773 |  |  |  |  |  |  |  |
-| January 2018 |  |  |  |  |  |  |  |  |  |
-| December 2017 |  |  |  |  |  |  |  |  |  |
-| November 2017 |  |  |  |  |  |  |  |  |  |
-| October 2017 |  |  |  |  |  |  |  |  |  |
+| January 2018 | 8,786 | 1,182 |  |  |  |  |  |  |  |
+| December 2017 | 4,864 | 961 |  |  |  |  |  |  |  |
+| November 2017 (NRRD) | 4,201 | 870 |  |  |  |  |  |  |  |
+| November 2017 (useiti) | 1,276 | 482 |  |  |  |  |  |  |  |
+| October 2017 (useiti) | 2,951 | 802 |  |  |  |  |  |  |  |
 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
@@ -27,10 +28,11 @@ This page is to track site analytics.
 | April 2018| 98 | gomesa (6), royalties (3) |  |
 | March 2018| 82 | roaylties (3) |  |
 | February 2018| 83 | gomesa (10) |  |
-| January 2018| | gomesa () |  |
-| December 2017| | gomesa () |  |
-| November 2017| | gomesa () |  |
-| October 2017| | gomesa () |  |
+| January 2018| 27 | by company (2) |  |
+| December 2017| 59 | tribal (3) |  |
+| November 2017 (NRRD) | 40 | Hydro electric oklahoma Kerr (2) |  |
+| November 2017 (useiti)| 1 | rins (1) |  |
+| October 2017 (useiti)| 52 | "other revenuws (2), disbursement (2), drilling permits (2), EIA (2) |  |
 
 ## Referring Pages
 | Month | Top Landing Page | Sessions | Source | Report |
@@ -43,10 +45,11 @@ This page is to track site analytics.
 | April 2018| [Explore Data](https://revenuedata.doi.gov/explore/) | 189 | onrr.gov |  | 
 | March 2018| [Home](https://revenuedata.doi.gov/) | 205 | Direct |  | 
 | February 2018| [AML](https://revenuedata.doi.gov/how-it-works/aml-reclamation-program/) | 182 | Google |  | 
-| January 2018| [Explore Data](https://revenuedata.doi.gov/explore/) |  | onrr.gov |  | 
-| December 2017| [Explore Data](https://revenuedata.doi.gov/explore/) |  | onrr.gov |  | 
-| November 2017| [Explore Data](https://revenuedata.doi.gov/explore/) |  | onrr.gov |  | 
-| October 2017| [Explore Data](https://revenuedata.doi.gov/explore/) |  | onrr.gov |  | 
+| January 2018| [Home](https://revenuedata.doi.gov/) | 159 | useiti.doi.gov |  | 
+| December 2017| [Home](https://revenuedata.doi.gov/) | 147 | useiti.doi.gov |  | 
+| November 2017 (NRRD) | [Home](https://revenuedata.doi.gov/) | 234 | useiti.doi.gov |  | 
+| November 2017 (useiti) | [Home](https://useiti.doi.gov/) | 90 | Direct|  | 
+| October 2017 (useiti) | [Ownership](https://useiti.doi.gov/how-it-works/ownership/) | 171 | Google |  | 
 
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
@@ -59,26 +62,28 @@ This page is to track site analytics.
 | April 2018| 77.83% | 6.55% | 15.62% | |
 | March 2018| 78.75% | 6.14% | 15.10% | |
 | February 2018| 78.29% | 5.13% | 16.58% | |
-| January 2018| % | % | % | |
-| December 2017| % | % | % | |
-| November 2017| % | % | % | |
-| October 2017| % | % | % | |
+| January 2018| 78.51% | 5.92% | 15.57% | |
+| December 2017| 80.02% | 4.16% | 15.82% | |
+| November 2017 (NRRD) | 82.07% | 4.48% | 13.45% | |
+| November 2017 (useiti) | 88.26% | 3.96% | 7.77% | |
+| October 2017 (useiti) | 85.35% | 5.66% | 8.98% | |
 
 ## Locations
 | Month | Top U.S. Locations | Top Countries (page views) | Report |
 | :----- | :------------------ | :------------- | :------ | 
 | September 2018| Washington (7.97%), Lakewood (5.44%), Denver (3.34%) | India (183), United Kingdom (141), China (111)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Locations_092018.pdf) |
 | August 2018| Herndon (7.26%), Lakewood (6.40%), Washington (6.26%) | United Kingdom (203), India (136), Australia (54) | |
-| July 2018| Washington(11.54%), Lakewood (8.38%), Herndon (6.3%) | United Kingdom (140), India (126), Germany (82) | |
-| June 2018| Washington(11.14%), Herndon (7.97%), Lakewood (5.86%) | Canada (158), Ukraine (155), United Kingdom (152) | |
-| May 2018| Washington(9.28%), Lakewood (5.33%), Beavercreek (3.81%) | Canada (213), United Kingdom (172), Lebanon (118) | |
-| April 2018| Washington(11.91%), Lakewood (4.69%), Beavercreek (3.99%) | India (164), Canada (124), United Kingdom (110) | |
-| March 2018| Washington(14.52%), Lakewood (6.74%), Beavercreek (3.39%) | Canada (104), Philippines (92), Senegal (92) | |
-| February 2018| Washington(15.69%), Lakewood (6.94%), San Francisco (3.59%) | China (136), Philippines (127), India (114) | |
-| January 2018| Washington(%), Lakewood (%), Beavercreek (%) |  | |
-| December 2017| Washington(%), Lakewood (%), Beavercreek (%) |  | |
-| November 2017| Washington(%), Lakewood (%), Beavercreek (%) |  | |
-| October 2017| Washington(%), Lakewood (%), Beavercreek (%) |  | |
+| July 2018| Washington (11.54%), Lakewood (8.38%), Herndon (6.3%) | United Kingdom (140), India (126), Germany (82) | |
+| June 2018| Washington (11.14%), Herndon (7.97%), Lakewood (5.86%) | Canada (158), Ukraine (155), United Kingdom (152) | |
+| May 2018| Washington (9.28%), Lakewood (5.33%), Beavercreek (3.81%) | Canada (213), United Kingdom (172), Lebanon (118) | |
+| April 2018| Washington (11.91%), Lakewood (4.69%), Beavercreek (3.99%) | India (164), Canada (124), United Kingdom (110) | |
+| March 2018| Washington (14.52%), Lakewood (6.74%), Beavercreek (3.39%) | Canada (104), Philippines (92), Senegal (92) | |
+| February 2018| Washington (15.69%), Lakewood (6.94%), San Francisco (3.59%) | China (136), Philippines (127), India (114) | |
+| January 2018| Washington (16.28%), Lakewood (7.29%), Portland (6.07%) | Bulgaria (180), Ukraine (95), United Kingdom (76) | |
+| December 2017| Washington (12.92%), Lakewood (8.78%), Portland (7.14%) | United Kingdom (48), Philippines (39), India (34) | |
+| November 2017 (NRRD)| Washington (13.96%), Portland (9.28%), Lakewood (9.14%) | Germany (32), United Kingdom (26), Canada (24) | |
+| November 2017 (useiti) | Washington (21.78%), Houston (5.17%), Lakewood (4.95%) | United Kingdom (26), Norway (23), Colombia (22) | |
+| October 2017 (useiti) | Washington (12.91%), San Francisco (6.46%), Lakewood (6.27%) | Colombia (59), United Kingdom (55), Germany (51) | |
 
 # DAP Report
 If you have a DAP account, you can use this link to import our NRRD Portal report.
