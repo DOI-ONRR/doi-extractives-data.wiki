@@ -8,14 +8,17 @@ This page is to track site analytics.
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ | 
+| August 2018| 104 | gomesa (6), oil (5) |  |
 | September 2018| 111 | gomesa (5) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/SiteSearches_092018.pdf) |
 ## Referring Pages
 | Month | Top Landing Page | Sessions | Source | Report |
-| :----- | :---------------- | :-------- | :------ | :------ | 
+| :----- | :---------------- | :-------- | :------ | :------ |
+| August 2018| [Explore Data](https://revenuedata.doi.gov/explore/) | 196 | onrr.gov |  | 
 | September 2018| [Tribal Governance](https://revenuedata.doi.gov/how-it-works/tribal-ownership-governance/) | 268 | Google | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/ReferringPages_092018.pdf) |
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ | 
+| August 2018| 69.66% | 5.32% | 25.02% | |
 | September 2018| 71.24% | 5.73% | 23.03% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Devices_092018.pdf) |
 ## Locations
 | Month | Washington | Lakewood | Next 3 Locations | Report |
