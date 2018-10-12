@@ -24,6 +24,7 @@
 * [Observing user research](Observing-user-research)
 * [Little rules for designing with data](Little-rules-for-designing-with-data)
 * [Design learning resources](Design-learning-resources)
+* [Data visualization examples](Data-Visualization-Examples)
 
 #### Development
 * [Preview URLs](Preview-urls)
