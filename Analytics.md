@@ -32,7 +32,7 @@ This page is to track site analytics.
 | December 2017| 59 | tribal (3) |  |
 | November 2017 (NRRD) | 40 | Hydro electric oklahoma Kerr (2) |  |
 | November 2017 (useiti)| 1 | rins (1) |  |
-| October 2017 (useiti)| 52 | "other revenuws (2), disbursement (2), drilling permits (2), EIA (2) |  |
+| October 2017 (useiti)| 52 | "other revenues" (2), disbursement (2), drilling permits (2), EIA (2) |  |
 
 ## Referring Pages
 | Month | Top Landing Page | Sessions | Source | Report |
