@@ -39,7 +39,7 @@ This page is to track site analytics.
 | August 2018| [Explore Data](https://revenuedata.doi.gov/explore/) | 196 | onrr.gov |  | 
 | July 2018| [Explore Data](https://revenuedata.doi.gov/explore/) | 238 | onrr.gov |  | 
 | June 2018| [Explore Data](https://revenuedata.doi.gov/explore/) | 175 | onrr.gov |  | 
-| May 2018| [Wyoming](https://revenuedata.doi.gov/explore/wy/) | 252 | Google |  | 
+| May 2018| [Wyoming](https://revenuedata.doi.gov/explore/WY/) | 252 | Google |  | 
 | April 2018| [Explore Data](https://revenuedata.doi.gov/explore/) |  | onrr.gov |  | 
 | March 2018| [Explore Data](https://revenuedata.doi.gov/explore/) |  | onrr.gov |  | 
 | February 2018| [Explore Data](https://revenuedata.doi.gov/explore/) |  | onrr.gov |  | 
