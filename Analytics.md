@@ -1,8 +1,26 @@
 This page is to track site analytics.
 # Monthly Reports
-| Month | Page Views | Locations | Site Searches | Referring Pages | Devices |
-| :----- | :---------- | :--------- | :------------- | :--------------- | :------- |
-| September 2018| View PDF | View PDF | View PDF | View PDF | View PDF |
+## Page Views
+| Month | Total | DOI Users | Other Fed Gov | State and County | Academics | Congressional | Report |
+| :----- | :----- | :--------- | :------------- | :---------------- | :--------- | :------------- | :------ |
+| September 2018| 15,774 | 1,741 | 208 | 482 | 662 | 44 | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews_092018.pdf) | 
+## Site Searches
+| Month | Total Unique Searches | Top Terms | Report | 
+| :----- | :--------------------- | :--------- | :------ | 
+| September 2018| 111 | gomesa (5) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/SiteSearches_092018.pdf) |
+## Referring Pages
+| Month | Top Landing Page | Sessions | Source | Report |
+| :----- | :---------------- | :-------- | :------ | :------ | 
+| September 2018| [Tribal Governance](https://revenuedata.doi.gov/how-it-works/tribal-ownership-governance/) | 268 | Google | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/ReferringPages_092018.pdf) |
+## Devices
+| Month | Desktop | Tablet | Mobile | Report |
+| :----- | :------- | :------ | :------ | :------ | 
+| September 2018| 71.24% | 5.73% | 23.03% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Devices_092018.pdf) |
+## Locations
+| Month | Washington | Lakewood | Next 3 Locations | Report |
+| :----- | :---------- | :-------- | :---------------- | :------ | 
+| September 2018| 7.97% | 5.44% | Denver (3.34%), Herndon (3.31%), New York (2.99%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Locations_092018.pdf)
+
 # DAP Report
 If you have a DAP account, you can use this link to import our NRRD Portal report.
 https://analytics.google.com/analytics/web/template?uid=FPBNMAKPT86228-jPCF_QA
