@@ -3,27 +3,32 @@ This page is to track site analytics.
 ## Page Views & Users
 | Month | Total Page Views | Total Users | DOI Users | Other Fed Gov | State and County | Academics | Congressional | Companies | Report |
 | :----- | :--------------- | :----------- | :--------- | :------------- | :---------------- | :--------- | :------------- | :--------- | :------ |
+| July 2018 | 14,187 | 1,910 | 199 | 33 | 30 | 95 | 49 | 28 |  | 
 | August 2018| 12,452 | 2,482 | 177 | 34 | 63 | 270 | 29 | 34 |  | 
 | September 2018| 15,774 | 3,962 | 169 | 29 | 107 | 662 | 44 | 36 | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews_092018.pdf) | 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ | 
+| July 2018| 98 | gomesa (11), oil (5), wyoming (4) |  |
 | August 2018| 104 | gomesa (6), oil (5) |  |
 | September 2018| 111 | gomesa (5) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/SiteSearches_092018.pdf) |
 ## Referring Pages
 | Month | Top Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| July 2018| [Explore Data](https://revenuedata.doi.gov/explore/) | 238 | onrr.gov |  | 
 | August 2018| [Explore Data](https://revenuedata.doi.gov/explore/) | 196 | onrr.gov |  | 
 | September 2018| [Tribal Governance](https://revenuedata.doi.gov/how-it-works/tribal-ownership-governance/) | 268 | Google | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/ReferringPages_092018.pdf) |
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ | 
+| July 2018| 75.25% | 4.44% | 20.31% | |
 | August 2018| 69.66% | 5.32% | 25.02% | |
 | September 2018| 71.24% | 5.73% | 23.03% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Devices_092018.pdf) |
 ## Locations
 | Month | Top Location | Location 2 | Location 3 | Location 4 | Location 5 | Report |
 | :----- | :------------ | :---------- | :---------- | :---------- |:---------- |:------ | 
-| August 2018| Harndon (7.26%) | Lakewood (6.40%) | Washington (6.26%) | Beavercreek (4.39%) | Denver (3.95%) | |
+| July 2018| Washington(11.54%) | Lakewood (8.38%) | Herndon (6.3%) | Denver (6.11%) | Beavercreek (5.5%) | |
+| August 2018| Herndon (7.26%) | Lakewood (6.40%) | Washington (6.26%) | Beavercreek (4.39%) | Denver (3.95%) | |
 | September 2018| Washington (7.97%) | Lakewood (5.44%) | Denver (3.34%) | Herndon (3.31%) | New York (2.99%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Locations_092018.pdf) |
 
 # DAP Report
