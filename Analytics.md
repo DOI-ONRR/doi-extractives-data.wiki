@@ -9,8 +9,8 @@ This page is to track site analytics.
 | June 2018 | 12,211 | 2,078 | 146 | 34 | 66 | 174 | 32 | 26 |  | 
 | May 2018 | 17,029 | 3,571 | 179 | 20 | 166 | 766 | 17 | 40 |  |
 | April 2018 | 15,260 | 2,503 |  |  |  | 429 | 28 | 38 |  |
-| March 2018 |  |  |  |  |  |  |  |  |  |
-| February 2018 |  |  |  |  |  |  |  |  |  |
+| March 2018 | 14,108 | 2,163 |  |  |  |  |  |  |  |
+| February 2018 | 12,864 | 1,773 |  |  |  |  |  |  |  |
 | January 2018 |  |  |  |  |  |  |  |  |  |
 | December 2017 |  |  |  |  |  |  |  |  |  |
 | November 2017 |  |  |  |  |  |  |  |  |  |
@@ -25,8 +25,8 @@ This page is to track site analytics.
 | June 2018| 69 | gomesa (9), lease (3) |  |
 | May 2018| 109 | gomesa (6), texas (5), oil (4) |  |
 | April 2018| 98 | gomesa (6), royalties (3) |  |
-| March 2018| | gomesa () |  |
-| February 2018| | gomesa () |  |
+| March 2018| 82 | roaylties (3) |  |
+| February 2018| 83 | gomesa (10) |  |
 | January 2018| | gomesa () |  |
 | December 2017| | gomesa () |  |
 | November 2017| | gomesa () |  |
@@ -41,8 +41,8 @@ This page is to track site analytics.
 | June 2018| [Explore Data](https://revenuedata.doi.gov/explore/) | 175 | onrr.gov |  | 
 | May 2018| [Wyoming](https://revenuedata.doi.gov/explore/WY/) | 252 | Google |  | 
 | April 2018| [Explore Data](https://revenuedata.doi.gov/explore/) | 189 | onrr.gov |  | 
-| March 2018| [Explore Data](https://revenuedata.doi.gov/explore/) |  | onrr.gov |  | 
-| February 2018| [Explore Data](https://revenuedata.doi.gov/explore/) |  | onrr.gov |  | 
+| March 2018| [Home](https://revenuedata.doi.gov/) | 205 | Direct |  | 
+| February 2018| [AML](https://revenuedata.doi.gov/how-it-works/aml-reclamation-program/) | 182 | Google |  | 
 | January 2018| [Explore Data](https://revenuedata.doi.gov/explore/) |  | onrr.gov |  | 
 | December 2017| [Explore Data](https://revenuedata.doi.gov/explore/) |  | onrr.gov |  | 
 | November 2017| [Explore Data](https://revenuedata.doi.gov/explore/) |  | onrr.gov |  | 
@@ -57,8 +57,8 @@ This page is to track site analytics.
 | June 2018| 75.57% | 4.76% | 19.67% | |
 | May 2018| 76.18% | 8.29% | 15.54% | |
 | April 2018| 77.83% | 6.55% | 15.62% | |
-| March 2018| % | % | % | |
-| February 2018| % | % | % | |
+| March 2018| 78.75% | 6.14% | 15.10% | |
+| February 2018| 78.29% | 5.13% | 16.58% | |
 | January 2018| % | % | % | |
 | December 2017| % | % | % | |
 | November 2017| % | % | % | |
@@ -67,18 +67,18 @@ This page is to track site analytics.
 ## Locations
 | Month | Top U.S. Locations | Top Countries (page views) | Report |
 | :----- | :------------------ | :------------- | :------ | 
-| September 2018| Washington (7.97%), Lakewood (5.44%), Denver (3.34%) | | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Locations_092018.pdf) |
-| August 2018| Herndon (7.26%), Lakewood (6.40%), Washington (6.26%) |  | |
-| July 2018| Washington(11.54%), Lakewood (8.38%), Herndon (6.3%) | | |
-| June 2018| Washington(11.14%), Herndon (7.97%), Lakewood (5.86%) |  | |
-| May 2018| Washington(9.28%), Lakewood (5.33%), Beavercreek (3.81%) |  | |
+| September 2018| Washington (7.97%), Lakewood (5.44%), Denver (3.34%) | India (183), United Kingdom (141), China (111)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Locations_092018.pdf) |
+| August 2018| Herndon (7.26%), Lakewood (6.40%), Washington (6.26%) | United Kingdom (203), India (136), Australia (54) | |
+| July 2018| Washington(11.54%), Lakewood (8.38%), Herndon (6.3%) | United Kingdom (140), India (126), Germany (82) | |
+| June 2018| Washington(11.14%), Herndon (7.97%), Lakewood (5.86%) | Canada (158), Ukraine (155), United Kingdom (152) | |
+| May 2018| Washington(9.28%), Lakewood (5.33%), Beavercreek (3.81%) | Canada (213), United Kingdom (172), Lebanon (118) | |
 | April 2018| Washington(11.91%), Lakewood (4.69%), Beavercreek (3.99%) | India (164), Canada (124), United Kingdom (110) | |
-| March 2018| Washington(9.28%), Lakewood (5.33%), Beavercreek (3.81%) |  | |
-| February 2018| Washington(9.28%), Lakewood (5.33%), Beavercreek (3.81%) |  | |
-| January 2018| Washington(9.28%), Lakewood (5.33%), Beavercreek (3.81%) |  | |
-| December 2017| Washington(9.28%), Lakewood (5.33%), Beavercreek (3.81%) |  | |
-| November 2017| Washington(9.28%), Lakewood (5.33%), Beavercreek (3.81%) |  | |
-| October 2017| Washington(9.28%), Lakewood (5.33%), Beavercreek (3.81%) |  | |
+| March 2018| Washington(14.52%), Lakewood (6.74%), Beavercreek (3.39%) | Canada (104), Philippines (92), Senegal (92) | |
+| February 2018| Washington(15.69%), Lakewood (6.94%), San Francisco (3.59%) | China (136), Philippines (127), India (114) | |
+| January 2018| Washington(%), Lakewood (%), Beavercreek (%) |  | |
+| December 2017| Washington(%), Lakewood (%), Beavercreek (%) |  | |
+| November 2017| Washington(%), Lakewood (%), Beavercreek (%) |  | |
+| October 2017| Washington(%), Lakewood (%), Beavercreek (%) |  | |
 
 # DAP Report
 If you have a DAP account, you can use this link to import our NRRD Portal report.
