@@ -21,9 +21,10 @@ This page is to track site analytics.
 | August 2018| 69.66% | 5.32% | 25.02% | |
 | September 2018| 71.24% | 5.73% | 23.03% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Devices_092018.pdf) |
 ## Locations
-| Month | Washington | Lakewood | Next 3 Locations | Report |
-| :----- | :---------- | :-------- | :---------------- | :------ | 
-| September 2018| 7.97% | 5.44% | Denver (3.34%), Herndon (3.31%), New York (2.99%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Locations_092018.pdf)
+| Month | Top Location | Location 2 | Location 3 | Location 4 | Location 5 | Report |
+| :----- | :------------ | :---------- | :---------- | :---------- |:---------- |:------ | 
+| August 2018| Harndon (7.26%) | Lakewood (6.40%) | Washington (6.26%) | Beavercreek (4.39%) | Denver (3.95%) | |
+| September 2018| Washington (7.97%) | Lakewood (5.44%) | Denver (3.34%) | Herndon (3.31%) | New York (2.99%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Locations_092018.pdf) |
 
 # DAP Report
 If you have a DAP account, you can use this link to import our NRRD Portal report.
