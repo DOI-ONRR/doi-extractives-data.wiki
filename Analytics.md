@@ -8,7 +8,7 @@ This page is to track site analytics.
 | July 2018 | 14,187 | 1,910 | 199 | 33 | 30 | 95 | 49 | 28 |  | 
 | June 2018 | 12,211 | 2,078 | 146 | 34 | 66 | 174 | 32 | 26 |  | 
 | May 2018 | 17,029 | 3,571 | 179 | 20 | 166 | 766 | 17 | 40 |  |
-| April 2018 |  |  |  |  |  |  |  |  |  |
+| April 2018 | 15,260 | 2,503 |  |  |  | 429 | 28 | 38 |  |
 | March 2018 |  |  |  |  |  |  |  |  |  |
 | February 2018 |  |  |  |  |  |  |  |  |  |
 | January 2018 |  |  |  |  |  |  |  |  |  |
@@ -24,7 +24,7 @@ This page is to track site analytics.
 | July 2018| 98 | gomesa (11), oil (5), wyoming (4) |  |
 | June 2018| 69 | gomesa (9), lease (3) |  |
 | May 2018| 109 | gomesa (6), texas (5), oil (4) |  |
-| April 2018| | gomesa () |  |
+| April 2018| 98 | gomesa (6), royalties (3) |  |
 | March 2018| | gomesa () |  |
 | February 2018| | gomesa () |  |
 | January 2018| | gomesa () |  |
@@ -40,7 +40,7 @@ This page is to track site analytics.
 | July 2018| [Explore Data](https://revenuedata.doi.gov/explore/) | 238 | onrr.gov |  | 
 | June 2018| [Explore Data](https://revenuedata.doi.gov/explore/) | 175 | onrr.gov |  | 
 | May 2018| [Wyoming](https://revenuedata.doi.gov/explore/WY/) | 252 | Google |  | 
-| April 2018| [Explore Data](https://revenuedata.doi.gov/explore/) |  | onrr.gov |  | 
+| April 2018| [Explore Data](https://revenuedata.doi.gov/explore/) | 189 | onrr.gov |  | 
 | March 2018| [Explore Data](https://revenuedata.doi.gov/explore/) |  | onrr.gov |  | 
 | February 2018| [Explore Data](https://revenuedata.doi.gov/explore/) |  | onrr.gov |  | 
 | January 2018| [Explore Data](https://revenuedata.doi.gov/explore/) |  | onrr.gov |  | 
@@ -56,7 +56,7 @@ This page is to track site analytics.
 | July 2018| 75.25% | 4.44% | 20.31% | |
 | June 2018| 75.57% | 4.76% | 19.67% | |
 | May 2018| 76.18% | 8.29% | 15.54% | |
-| April 2018| % | % | % | |
+| April 2018| 77.83% | 6.55% | 15.62% | |
 | March 2018| % | % | % | |
 | February 2018| % | % | % | |
 | January 2018| % | % | % | |
@@ -65,14 +65,14 @@ This page is to track site analytics.
 | October 2017| % | % | % | |
 
 ## Locations
-| Month | Top U.S. Locations | Top Countries | Report |
+| Month | Top U.S. Locations | Top Countries (page views) | Report |
 | :----- | :------------------ | :------------- | :------ | 
 | September 2018| Washington (7.97%), Lakewood (5.44%), Denver (3.34%) | | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Locations_092018.pdf) |
 | August 2018| Herndon (7.26%), Lakewood (6.40%), Washington (6.26%) |  | |
 | July 2018| Washington(11.54%), Lakewood (8.38%), Herndon (6.3%) | | |
 | June 2018| Washington(11.14%), Herndon (7.97%), Lakewood (5.86%) |  | |
 | May 2018| Washington(9.28%), Lakewood (5.33%), Beavercreek (3.81%) |  | |
-| April 2018| Washington(9.28%), Lakewood (5.33%), Beavercreek (3.81%) |  | |
+| April 2018| Washington(11.91%), Lakewood (4.69%), Beavercreek (3.99%) | India (164), Canada (124), United Kingdom (110) | |
 | March 2018| Washington(9.28%), Lakewood (5.33%), Beavercreek (3.81%) |  | |
 | February 2018| Washington(9.28%), Lakewood (5.33%), Beavercreek (3.81%) |  | |
 | January 2018| Washington(9.28%), Lakewood (5.33%), Beavercreek (3.81%) |  | |
