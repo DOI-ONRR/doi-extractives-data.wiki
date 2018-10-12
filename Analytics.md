@@ -14,8 +14,8 @@ This page is to track site analytics.
 | January 2018 | 8,786 | 1,182 |  |  |  |  |  |  |  |
 | December 2017 | 4,864 | 961 |  |  |  |  |  |  |  |
 | November 2017 (NRRD) | 4,201 | 870 |  |  |  |  |  |  |  |
-| November 2017 (useiti) | 1,276 | 482 |  |  |  |  |  |  |  |
-| October 2017 (useiti) | 2,951 | 802 |  |  |  |  |  |  |  |
+| November 2017 (useiti) | 1,276 | 482 | 58 | 13 | 12 | 43 | 5 | 20 |  |
+| October 2017 (useiti) | 2,951 | 802 | 81 | 21 | 21 | 162 | 13 | 16 |  |
 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
