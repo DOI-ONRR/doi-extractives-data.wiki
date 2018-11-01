@@ -20,7 +20,7 @@ Type | Source | Commodities | Geography | Years
 1. They come from the Department of the Interior's Office of Natural Resources Revenue, or [ONRR]. There are two files in CSV format:
   * County revenues (from which we can derive state revenues)
   * Offshore revenues (by region and planning area)
-1. See [the README](https://github.com/18F/doi-extractives-data/tree/master/data/revenue#readme) for information on source columns
+1. See [the README](https://github.com/onrr/doi-extractives-data/tree/master/data/revenue#readme) for information on source columns
 1. Revenue is organized geographically:
   * Onshore by state and county
   * Offshore by region, planning area, and protraction
@@ -60,7 +60,7 @@ _Note: see our [data type overview](https://github.com/18F/doi-extractives-data/
 
 Type | Source | Commodities | Geography | Years
 :--- | :----- | :---------- | :-------- | :----
-Disbursements | ONRR | _n/a_ | Depends on fund, mostly by state | 2014-2017
+Disbursements | ONRR | _n/a_ | Depends on fund, mostly by state | 2003-2018
 
 1. This is the amount of money earned from extraction on federal lands disbursed to various legislated funds.
 1. This is provided by ONRR.
