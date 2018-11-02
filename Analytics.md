@@ -3,7 +3,7 @@ This page is to track site analytics.
 ## Page Views & Users
 | Month | Total Page Views | Total Users | DOI Users | Other Fed Gov | State and County | Academics | Congressional | Companies | Report |
 | :----- | :--------------- | :----------- | :--------- | :------------- | :---------------- | :--------- | :------------- | :--------- | :------ |
-| October 2018| 21,839 | 5,278 | 166 | OFG | 141 | 915 | CG | CO | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews_102018.pdf) | 
+| October 2018| 21,839 | 5,278 | 166 | 43 | 141 | 915 | 35 | 53 | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews_102018.pdf) | 
 | **FY 2018 Totals** | **135,963** | **24,739** | **1,881** | **328** | **834** | **3,435** | **308** | **374** |  | 
 | September 2018| 15,774 | 3,962 | 169 | 29 | 107 | 662 | 44 | 36 | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews_092018.pdf) | 
 | August 2018| 12,452 | 2,482 | 177 | 34 | 63 | 270 | 29 | 34 |  | 
@@ -23,7 +23,7 @@ This page is to track site analytics.
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ | 
 | October 2018| 165 | gomesa (18), disbursements (5), lwcf (4), oil (4), tribal (4) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Searches_102018.pdf) |
-| **FY 2018 Totals** | |  |  |
+| **FY 2018 Totals** | 933 | gomesa (53), oil (9), royalties (6) |  |
 | September 2018| 111 | gomesa (5) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/SiteSearches_092018.pdf) |
 | August 2018| 104 | gomesa (6), oil (5) |  |
 | July 2018| 98 | gomesa (11), oil (5), wyoming (4) |  |
@@ -42,7 +42,7 @@ This page is to track site analytics.
 | Month | Top Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
 | October 2018| [Colorado](https://revenuedata.doi.gov/explore/CO/) <br> [Tribal Governance](https://revenuedata.doi.gov/how-it-works/tribal-ownership-governance/) <br> [Explore Data](https://revenuedata.doi.gov/explore/) | 546 <br> 314 <br> 256 | Google <br> Google <br> onrr.gov | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/ReferringPages_102018.pdf) |
-| **FY 2018 Totals** |  | | |  |
+| **FY 2018 Totals** <br> NRRD portal only | [Explore Data](https://revenuedata.doi.gov/explore/) <br> [Home](https://revenuedata.doi.gov/) <br> [Home](https://revenuedata.doi.gov/) | onrr.gov <br> Direct <br> Google | 1,701 <br> 1,542 <br> 1,390 |  |
 | September 2018| [Tribal Governance](https://revenuedata.doi.gov/how-it-works/tribal-ownership-governance/) | 268 | Google | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/ReferringPages_092018.pdf) |
 | August 2018| [Explore Data](https://revenuedata.doi.gov/explore/) | 196 | onrr.gov |  | 
 | July 2018| [Explore Data](https://revenuedata.doi.gov/explore/) | 238 | onrr.gov |  | 
@@ -61,7 +61,7 @@ This page is to track site analytics.
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ | 
 | October 2018| 69.18% | 6.55% | 24.27% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Devices_102018.pdf) |
-| **FY 2018 Totals** |  |  |  |  |
+| **FY 2018 Totals** <br> NRRD portal only | **74.66%** | **6.02%** | **19.33%** |  |
 | September 2018| 71.24% | 5.73% | 23.03% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Devices_092018.pdf) |
 | August 2018| 69.66% | 5.32% | 25.02% | |
 | July 2018| 75.25% | 4.44% | 20.31% | |
@@ -80,7 +80,7 @@ This page is to track site analytics.
 | Month | Top U.S. Locations | Top Countries (page views) | Report |
 | :----- | :------------------ | :------------- | :------ | 
 | October 2018| Washington (6.23%), Denver (5.42%), Lakewood (4.13%) | United Kingdom (141), India (129), Canada (111)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Locations_102018.pdf) |
-| **FY 2018 Totals** |  |  |  |
+| **FY 2018 Totals** <br> NRRD portal only | Washington (11.37%), Lakewood (6.52%), Herndon (3.41%) | United Kingdom, Canada, India <br> Note: Could only get sampled country data for the whole FY, so don't have accurate numbers. |  |
 | September 2018| Washington (7.97%), Lakewood (5.44%), Denver (3.34%) | India (183), United Kingdom (141), China (111)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Locations_092018.pdf) |
 | August 2018| Herndon (7.26%), Lakewood (6.40%), Washington (6.26%) | United Kingdom (203), India (136), Australia (54) | |
 | July 2018| Washington (11.54%), Lakewood (8.38%), Herndon (6.3%) | United Kingdom (140), India (126), Germany (82) | |
