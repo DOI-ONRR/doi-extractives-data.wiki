@@ -1,1 +1,14 @@
 Instructions for updating the data are described in each of the dataset-specific subdirectories under [the data directory](/18F/doi-extractives-data/tree/master/data).
+
+Updating Data on the NRRD website with excel files:
+1. Review file and ensure the following names match:
+    * File Name
+    * Sheet Name
+    * Column Names
+    * Data values that are strings (Example: Onshore, Offshore, Oil & Gas, etc...)
+1. Create a new branch in our github repository from the dev branch
+1. Update the excel file with the new file
+1. Commit and Push Changes
+1. Review Changes on Federalist
+1. If changes look correct, create a pull request to merge the branch into dev and add your reviewers
+1. Once approved merge the changes
