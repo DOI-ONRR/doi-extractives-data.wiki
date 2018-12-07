@@ -22,7 +22,8 @@ This page is to track site analytics.
 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
-| :----- | :--------------------- | :--------- | :------ | 
+| :----- | :--------------------- | :--------- | :------ |
+| November 2018| 129 | gomesa (8), oil (4), production (4) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Searches_112018.pdf) | 
 | October 2018| 165 | gomesa (18), disbursements (5), lwcf (4), oil (4), tribal (4) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Searches_102018.pdf) |
 | **FY 2018 Totals** | 933 | gomesa (53), oil (9), royalties (6) |  |
 | September 2018| 111 | gomesa (5) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/SiteSearches_092018.pdf) |
