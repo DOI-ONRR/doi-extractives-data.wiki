@@ -15,6 +15,7 @@
 * [Content guide](Content-guide)
 * [NRRD-flavored Markdown](NRRD-flavored-markdown)
 * [Information architecture](Sitemap)
+* [Publishing a blog post](Publishing-a-blog-post)
 
 #### Design & user research
 * [User centered design process](User-Centered-Design-Process)
