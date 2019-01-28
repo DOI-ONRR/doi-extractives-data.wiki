@@ -66,6 +66,7 @@ This page is to track site analytics.
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ | 
+| December 2018| 72.47% | 5.92% | 21.60% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Devices_122018.pdf) |
 | November 2018| 73.48% | 6.10% | 20.43% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Devices_112018.pdf) |
 | October 2018| 69.18% | 6.55% | 24.27% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Devices_102018.pdf) |
 | **FY 2018 Totals** <br> NRRD portal only | **74.66%** | **6.02%** | **19.33%** |  |
