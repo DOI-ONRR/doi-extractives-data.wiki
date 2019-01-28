@@ -87,6 +87,7 @@ This page is to track site analytics.
 ## Locations
 | Month | Top U.S. Locations | Top Countries (page views) | Report |
 | :----- | :------------------ | :------------- | :------ | 
+| December 2018| Washington (4.98%), New York (3.91%), Denver (2.87%) | India (268), Pakistan (148), Canada (123)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Locations_122018.pdf) |
 | November 2018| Lakewood (7.75%), Washington (5.28%), Denver (3.53%) | United Kingdom (262), Canada (252), China (177)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Locations_112018.pdf) |
 | October 2018| Washington (6.23%), Denver (5.42%), Lakewood (4.13%) | United Kingdom (141), India (129), Canada (111)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Locations_102018.pdf) |
 | **FY 2018 Totals** <br> NRRD portal only | Washington (11.37%), Lakewood (6.52%), Herndon (3.41%) | United Kingdom, Canada, India <br> Note: Could only get sampled country data for the whole FY, so don't have accurate numbers. |  |
