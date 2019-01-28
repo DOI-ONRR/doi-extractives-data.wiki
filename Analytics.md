@@ -105,6 +105,12 @@ This page is to track site analytics.
 | November 2017 (useiti) | Washington (21.78%), Houston (5.17%), Lakewood (4.95%) | United Kingdom (26), Norway (23), Colombia (22) | |
 | October 2017 (useiti) | Washington (12.91%), San Francisco (6.46%), Lakewood (6.27%) | Colombia (59), United Kingdom (55), Germany (51) | |
 
+# Browsers
+Percentages are percentages of total users.
+| Month | Desktop Browsers | Mobile Browsers | Tablet Browsers| Report |
+| :----- | :------------------ | :------------- | :------ | :------ | 
+| December 2018| Chrome (55.35%) <br> Safari (5.60%) <br> Internet Explorer (5.23%) <br> Firefox (3.24%) <br> Edge (2.81%) <br> Opera (0.24%) | Safari (12.87%) <br> Chrome (7.5%) <br> Samsung Internet (0.8%) <br> Firefox (0.16%) <br> Safari (in-app) (0.11%) <br> Android Webview (0.08%)| Safari (3.73%) <br> Internet Explorer (1.07%) <br> Chrome (0.96%) <br> Amazon Silk (0.13%) <br>Safari (in-app) (0.03%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Browsers_122018.pdf) |
+
 # DAP Report
 If you have a DAP account, you can use this link to import our NRRD Portal report.
 https://analytics.google.com/analytics/web/template?uid=FPBNMAKPT86228-jPCF_QA
