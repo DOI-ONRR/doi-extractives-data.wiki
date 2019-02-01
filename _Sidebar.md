@@ -21,6 +21,7 @@
 * [User centered design process](User-Centered-Design-Process)
 * [Research norms and processes](Research-norms-and-processes) 
 * [Research folder](https://github.com/ONRR/doi-extractives-data/tree/research/research)
+* [Usability testing process](Usability-Testing-Process)
 * [Design and research in the federal government](What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)
 * [Observing user research](Observing-user-research)
 * [Little rules for designing with data](Little-rules-for-designing-with-data)
