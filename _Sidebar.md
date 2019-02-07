@@ -4,6 +4,7 @@
 * [User scenarios](Product-framing#key-scenarios)
 * [What we're _not_ trying to do](Product-framing#what-we-are-not-trying-to-do)
 * [Product risks](Product-framing#risks)
+* [Prioritization scale](Prioritization-Scale)
 
 #### How we work
 * [Joining the team](Joining-the-Natural-Resources-Revenue-Data-project-team)
