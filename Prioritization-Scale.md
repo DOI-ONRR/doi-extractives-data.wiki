@@ -10,7 +10,7 @@ Work on this immediately. Must-have for next release.
 This doesn’t prevent the site from being used, but needs to be addressed in the near term. This issue affects a majority of users and impacts user goals or causes significant pain for users. May also include researching features we know users value or we’re going to implement, or outreach work that has an approaching deadline.
 
 ### Examples: 
-* bug or usability issue in a high volume browser the obstructs user navigation
+* bug or usability issue in a high volume browser that obstructs user navigation
 * writing a conference proposal due within the next sprint
 
 ## P3: Medium
