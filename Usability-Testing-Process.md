@@ -1,7 +1,7 @@
 # Planning a study
 * Decide on the goals of the study
 * Decide on the right method and participants needed to meet the goals
-* Write [study plan](https://github.com/ONRR/doi-extractives-data/blob/research/research/22_QuietQuail/ResearchPlan.md)
+* Write [study plan](https://github.com/ONRR/doi-extractives-data/blob/research/research/22_QuietQuail_sept2018_homepage/ResearchPlan.md)
 * Have product owner review the plan
 * Figure out where to find participants
 # Recruiting participants
@@ -11,7 +11,7 @@
 * Choose an interview time for people who accept
 * Send [meeting maker] (https://docs.google.com/document/d/1HRLBy-IigoNGlcAD9eY7pQKq9T95HL1NTLfiGLwsDg4/edit) (limited access) for interview and debrief
 # Writing the study guide
-* Write [study guide](https://github.com/ONRR/doi-extractives-data/blob/research/research/23_timelyturkey/Guide.md)
+* Write [study guide](https://github.com/ONRR/doi-extractives-data/blob/research/research/23_timelyturkey_oct2018_interim_interviews/Guide.md)
 * Ensure any prototypes meet the needs of the guide (i.e. you can get to everything users might encounter when completing the tasks)
 * Have product owner review the guide
 * Post guide to GitHub
@@ -29,7 +29,7 @@
 * Pull out the highest frequency findings or things that answer specific questions asked in the study plan and create a [findings presentation](https://docs.google.com/presentation/d/1MBxfAKT3CsUYq1Zb5Mf1puD1AA_cEislaNubHYeitZw/edit#slide=id.g3a96d6048a_0_22) (limited access)
 * Review findings with Data Display and Data Retrieval teams
 * Add issues to GitHub to address findings
-* Put bulleted [summary of findings](https://github.com/ONRR/doi-extractives-data/blob/research/research/22_QuietQuail/Results.md) on GitHub
+* Put bulleted [summary of findings](https://github.com/ONRR/doi-extractives-data/blob/research/research/22_QuietQuail_sept2018_homepage/Results.md) on GitHub
 # Updating ongoing findings documentation
 * Update [user types on GitHub](https://github.com/ONRR/doi-extractives-data/blob/research/research/00_UserTypes/00_UserTypes.md) with the new participants and make any adjustments to the scenarios, if needed.
 * Add findings to the findings by topic [spreadsheet](https://docs.google.com/spreadsheets/d/1CnQVlDRCnstzw0SqQfpRAj8u4-af2qp4ycE6jNgKXIw/edit#gid=0) (limited access) and [github page](https://github.com/ONRR/doi-extractives-data/blob/research/research/researchfindingsbytopic.md).
