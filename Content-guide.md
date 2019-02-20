@@ -22,6 +22,10 @@
 ## General rules 
 - Avoid duplication. If another government agency or part of the NRRD site already has the information, link to it directly.
 
+- For annual reports or frequently changing content, try to find landing pages instead of linking to a specific year's report
+
+- Content in the ['How it works'](https://revenuedata.doi.gov/how-it-works/) section should be relatively static explanatory or contextual content. With few exceptions, it should not contain content that requires routine manual updates. In some cases, it may make sense to place variables within the content that automatically reference data, but those figures should be reviewed for accuracy when the site data is updated.
+
 ## Style guidelines 
 
 ### Abbreviations and acronyms
