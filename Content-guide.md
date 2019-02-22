@@ -163,8 +163,11 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 **Multi-Stakeholder Group** (MSG): always spell out on first use
 
-**Native American**, not American Indian, Indian, or Tribal (unless the latter specifically refers to a Tribe), 'Native American' does not substitute for 'Alaska Native', [H.R. 4238](https://www.congress.gov/bill/114th-congress/house-bill/4238/text) provides guidance on terms
-- Does not replace proper names of agencies or programs (e.g., Bureau of Indian Affairs)
+**Native American**, not American Indian, Indian, or Tribal (unless the latter specifically refers to a Tribe)
+
+- 'Native American' does not substitute for 'Alaska Native'
+- 'Native American' does not substitute in the case of proper names of agencies or programs (e.g., Bureau of Indian Affairs)
+- [H.R. 4238](https://www.congress.gov/bill/114th-congress/house-bill/4238/text) provides legal guidance on terms
 
 **natural resource**, not resource, sector, or extractive
 
