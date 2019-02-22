@@ -97,7 +97,7 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 ### Links
 
-- Keep links as content rich as possible. Use descriptive links (see [Accessibility](#accessibility) section).
+- Keep links as content rich as possible. Use descriptive links (see the [accessibility](#accessibility) section).
 - When a term with an acronym is hyperlinked (e.g., `Multi-Stakeholder Group (MSG)`), only the main term should be part of the hyperlink.
 
 ### Numbers
@@ -121,7 +121,9 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 **Alaska Native**, not Alaskan Native
 
-**data set**, not dataset
+**Congress** and U.S. Congress, capitalize when used as a proper noun, do not capitalize "congressional"
+
+**dataset**, not data set
 
 **department**, not dept.
 
@@ -145,6 +147,8 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 **forests**, not timber
 
+**GOMESA**, not GoMESA or gomesa: The Gulf of Mexico Energy Security Act of 2006
+
 **general fund**, unless referring to the federal General Fund of the Treasury
 
 **government**: do not capitalize
@@ -159,6 +163,9 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 **Multi-Stakeholder Group** (MSG): always spell out on first use
 
+**Native American**, not American Indian, Indian, or Tribal (unless the latter specifically refers to a Tribe), 'Native American' does not substitute for 'Alaska Native', [H.R. 4238](https://www.congress.gov/bill/114th-congress/house-bill/4238/text) provides guidance on terms
+- Does not replace proper names of agencies or programs (e.g., Bureau of Indian Affairs)
+
 **natural resource**, not resource, sector, or extractive
 
 * the three broad categories of natural resources are: fossil fuels, renewables, and nonenergy minerals
@@ -167,7 +174,7 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 **nonenergy** instead of "non-energy"
 
-**offshore** or federal waters (not federal lands or federal sealands), or the Outer Continental Shelf
+**offshore** or federal waters, (not federal lands or federal sealands) or the Outer Continental Shelf
 
 **Outer Continental Shelf**: avoid OCS so the reader doesn’t think it’s a government agency or law
 
@@ -175,11 +182,7 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 **reclamation**, not remediation
 
-**revenues** refers to both corporate income taxes and DOI revenues from extraction on federal lands and waters
-
-* company payments and government revenues
-* corporate income taxes (never just _federal revenues_, since this can include DOI revenues)
-* DOI revenues (never just _revenues_ or _federal revenues_, since this can include corporate income taxes)
+**revenues** refers to Department of the Interior revenues from extraction on federal lands and waters
 
 **rights-of-way** for plural usage instead of "right-of-ways" or "rights of way"
 
@@ -187,7 +190,7 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 **subnational**, not sub-national
 
-**surface mining** or **subsurface mining**, not underground mining (when discussing types of mines, “open pits” and “underground” are acceptable)
+**surface mining** or **subsurface mining**, not underground mining (when discussing types of mines, “open pit” and “underground” are acceptable)
 
 **U.S.**, not US. Abbreviate except on the homepage and site header.
 
@@ -195,7 +198,7 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 **USEITI**: no periods or spaces
 
-**West**: capitalize regions (e.g., "the West")
+**north, south, east, west**: Do not capitalize directions _except_ when referring to specific regions (e.g., "the West")
 
 ### Company names
 
