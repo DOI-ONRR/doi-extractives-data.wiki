@@ -81,7 +81,7 @@ The numbers cannot be separated by other elements. This auto-ordering behavior w
 
 ### Footnotes
 
-Avoid using footnotes if another pattern can be used to achieve the same or similar results. If the footnote is simply a link to the source of the information, simply link in the main text to the source. If the footnote provides contextual or explanatory text, link to the text elsewhere, if possible. If the footnote content is a definition of a term, especially if the term is used elsewhere on the site, add the term to the site's glossary instead of using a footnote.
+_Avoid using footnotes if another pattern can be used to achieve the same or similar results._ If the footnote is a URL linking to the source of the information, simply link in the main text to the source instead of using a footnote. If the footnote provides contextual or explanatory text, link to the text elsewhere, if possible. If the footnote content is a definition of a term – especially if the term is used elsewhere on the site – add the term to the site's glossary instead of using a footnote.
 
 - Do not include a period at the end of the citation.
 - Use p. for page numbers, not pg.
@@ -89,6 +89,7 @@ Avoid using footnotes if another pattern can be used to achieve the same or simi
 
 ### Glossary items
 
+- Balance the user benefit of using multiple glossary terms with the overall readability of the text. In other words, multiple glossary terms in a paragraph may make that paragraph more difficult to read, as the pattern adds an underline and icon for each instance.
 - For most terms with associated acronyms or abbreviations, include the full term *and* abbreviation in the term listing (e.g. `Multi-Stakeholder Group (MSG)`).
 - In general, we don't define agency names, but for acronyms commonly used to refer to agencies that may be unfamiliar to users, we do define the acronym. In those cases, use the acronym as the full term listing (e.g. `OSMRE`) but spell out the full agency title within the term definition.
 
