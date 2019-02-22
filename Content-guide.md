@@ -73,13 +73,15 @@ The numbers cannot be separated by other elements. This auto-ordering behavior w
 
 ### Capitalization
 
-- Use title case for page titles and brief h1s (use sentence case if the title of a page is a full-length sentences with punctuation).
-- Use sentence case for other titles, headings, and subheadings (h2-h4).
+- Use title case for page titles and brief `h1`s (use sentence case if the title of a page is a full-length sentences with punctuation).
+- Use sentence case for other titles, headings, and subheadings (`h2`–`h4`).
 - Unless starting a sentence, do not capitalize “the” before a proper noun. For example: the Department of the Interior.
 - Do not capitalize the words _state_, _county_, or _borough_ unless part of a full proper name.
 - Capitalize the titles of taxes (e.g., Coal Severance Tax, Waste Coal Tax).
 
 ### Footnotes
+
+Avoid using footnotes if another pattern can be used to achieve the same or similar results. If the footnote is simply a link to the source of the information, simply link in the main text to the source. If the footnote provides contextual or explanatory text, link to the text elsewhere, if possible. If the footnote content is a definition of a term, especially if the term is used elsewhere on the site, add the term to the site's glossary instead of using a footnote.
 
 - Do not include a period at the end of the citation.
 - Use p. for page numbers, not pg.
