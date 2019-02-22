@@ -147,7 +147,7 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 **forests**, not timber
 
-**GOMESA**, not GoMESA or gomesa: The Gulf of Mexico Energy Security Act of 2006
+**GOMESA**, not GoMESA or gomesa
 
 **general fund**, unless referring to the federal General Fund of the Treasury
 
