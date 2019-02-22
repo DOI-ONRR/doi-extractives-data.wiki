@@ -93,25 +93,27 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 - For most terms with associated acronyms or abbreviations, include the full term *and* abbreviation in the term listing (e.g. `Multi-Stakeholder Group (MSG)`).
 - In general, we don't define agency names, but for acronyms commonly used to refer to agencies that may be unfamiliar to users, we do define the acronym. In those cases, use the acronym as the full term listing (e.g. `OSMRE`) but spell out the full agency title within the term definition.
 
-### Hyperlinks
+### Links
 
-- Keep hyperlinks as content rich as possible.
+- Keep links as content rich as possible. Use descriptive links (see [Accessibility](#accessibility) section).
 - When a term with an acronym is hyperlinked (e.g., `Multi-Stakeholder Group (MSG)`), only the main term should be part of the hyperlink.
 
 ### Numbers
 
 - Write out “million” and “billion” (e.g., $2.4 billion).
 - Spell out numbers under ten in running text, as well as ordinals (e.g., "third").
+- Do not start a sentence with a number.
 - Use numerals to represent all numbers over ten, and any numbers representing data (e.g. in automatically-generated sentences, charts, or tables)
 - Use the % sign instead of spelling out "percent."
-- 10-day is fine for numbers that are adjectives.
+- 10-day is fine for numbers that take the form of compound adjectives. Using the number in this context is more concise and recognizable than spelling the number out.
 
 ### Punctuation
 
 - Use the oxford comma.
-- Avoid using ampersands and slashes. 
+- Avoid using ampersands and slashes. Only use an ampersand when it is part of a proper noun or official name.  
 - Add a single space after each period.
-- Put periods at the end of each sentence in data availability tables.
+- Punctuate imperative sentences (e.g., 'Help us improve this website.'), _unless_ the imperative sentence is a call-to-action link ('Learn more about this thing →'). Punctuation on imperative links can appear stylistically messy and be [perceived as unnecessarily demanding or rude](https://newrepublic.com/article/115726/period-our-simplest-punctuation-mark-has-become-sign-anger) by users.
+- 
 
 ## Specific words and phrases
 
