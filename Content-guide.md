@@ -24,7 +24,7 @@
 
 - For annual reports or frequently changing content, try to find landing pages instead of linking to a specific year's report
 
-- Content in the ['How it works'](https://revenuedata.doi.gov/how-it-works/) section should be relatively static explanatory or contextual content. With few exceptions, the 'How it works' section should not contain content that requires routine manual updates. In some cases, it may make sense to place variables within the content that automatically pull in data, but those figures should be reviewed for accuracy when the site data is updated.
+- Content in the [How it works](https://revenuedata.doi.gov/how-it-works/) section of the site should be mostly static explanatory or contextual narrative. With few exceptions, the 'How it works' section should not contain content that requires routine manual updates. In some cases, it may make sense to place variables within the content that automatically pull in data, but those figures should be reviewed for accuracy when the site data is updated.
 
 ## Style guidelines 
 
@@ -33,14 +33,16 @@
 - For acronyms that are more than three words long or used more than three times on a page, use the full term on first mention on every page – with the acronym in parentheses – and use the acronym on subsequent mentions.
 - For acronyms that are only used once or twice on a page, or are very short, do not use the acronym.
 - Do not include the definite article ("the") in front of abbreviated government agencies (use _DOI_, not _the DOI_).
+- Try to limit the use of acronyms, especially several in a row. If you are writing in the voice of an agency or bureau – and the origin of that voice is obvious to users – write 'we' instead of the distant and formal acronym.
 
-### Accessibility 
+### Accessibility
 
 - Government websites are accessed by people with all backgrounds. It’s important to be inclusive in language and design. 
 - “See” and “view” assume sightedness. Many users read websites with screen readers. Instead, use words like “show,” and “open.” 
 - Avoid directional words like “above” and “below,” which hold no meaning to users reading on a screenreader.
 - Use descriptive links instead of 'click here' or 'read more.' People using screenreaders can survey just the links on the page, and could hear "Link, click here" over and over again. Use descriptive links instead, such as '[See this year's revenue data,](https://revenuedata.doi.gov/explore/#revenue)' instead of 'To see this year's revenue data, [click here](https://revenuedata.doi.gov/explore/#revenue).'
 - Use [semantic markup](https://accessibility.18f.gov/headings/) to create tables, flowcharts, and other site content, even if the original is an image. Text in images isn't accessible and often requires extensive `alt` text to make accessible.
+- Use `alt` text for all images that convey meaningful information. `Alt` text can be omitted in cases where images or icons are visually decorative and provide no meaningful information to the user (in those cases, you should ask if the image or icon is worth using at all).
 - Try not to publish content in the form of PDF files if there's an alternative. The content in PDF documents is not predictably structured, since they can be generated from multiple source documents using various software. PDFs comprised of scanned pages are _not_ accessible, unless they have been processed with [text recognition](https://en.wikipedia.org/wiki/Optical_character_recognition).
 
 ### Bulleted lists
@@ -50,8 +52,7 @@
 
 - When listing single items, use lower case (unless the item is a proper noun), for example:
   - oil
-  - gas
-
+  - natural gas
 
 ### About ordered lists
 Much of the content on the site is in [markdown](https://www.markdownguide.org/). Markdown will auto-generate your ordered list (1, 2, 3...) when you list them each starting with 1. For example:
@@ -68,7 +69,7 @@ This will render as:
 1. another thing
 1. yet another thing
 
-The numbers cannot be separated by other elements. This auto-ordering behavior will only work if the list items follow each other without other elements in between.
+The numbers cannot be separated by other elements. This auto-ordering behavior will only work if the list items follow each other without other elements in between (such as an unordered list).
 
 ### Capitalization
 
