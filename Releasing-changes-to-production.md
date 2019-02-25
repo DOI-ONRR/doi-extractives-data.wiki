@@ -68,40 +68,40 @@ Occasionally, we may have a situation, such as an urgent bug fix or data update,
 
 Navigate between pages
 - [ ] Check several types of location profile page to ensure data and liquid templates are working as expected
-- [ ]Check links are working correctly
-- [ ]Check drop downs menu and validate they work 
+- [ ] Check links are working correctly
+- [ ] Check drop downs menu and validate they work 
 Text
-- [ ]No mispilling
-- [ ]Correct spacing
-- [ ]Correct format
+- [ ] No mispilling
+- [ ] Correct spacing
+- [ ] Correct format
 Accurate dates displayed
-- [ ]Maps
-- [ ]Appears on the page
-- [ ]Shaded correctly
-- [ ]Hover behavior works
-- [ ]county/offshore area maps: hover behavior and do detail tables open
-Data (Click here for more detailed instructions)
-- [ ]Analyst 1 verified 5-10 sample lines of data--against source data and relevant charts (different months/years and commodities)
-- [ ]Analyst 2 verified 5-10 sample lines of data--against source data and relevant charts (different months/years and commodities)
+- [ ] Maps
+- [ ] Appears on the page
+- [ ] Shaded correctly
+- [ ] Hover behavior works
+- [ ] county/offshore area maps: hover behavior and do detail tables open
+Data 
+- [ ] Review 1 verified 5-10 sample lines of data--against source data and relevant charts (Assigned commodities)
+- [ ] Review 2 verified 5-10 sample lines of data--against source data and relevant charts (Assigned commodities)
 Bar Charts
-- [ ]Hover behavior is working 
-- [ ]Data displayed is correct
-- [ ]Chart changes if you select yearly or monthly
+- [ ] Hover behavior is working 
+- [ ] Data displayed is correct
+- [ ] Chart changes if you select yearly or monthly
 Check all browsers
-- [ ]Chrome
-- [ ]Internet Explorer
-- [ ]Safari
-- [ ]Firefox
-- [ ]Edge
+- [ ] Chrome
+- [ ] Internet Explorer
+- [ ] Safari
+- [ ] Firefox
+- [ ] Edge
 Check all devices
-- [ ]Dell Laptop
-- [ ]Chromebook
-- [ ]Macbook
-- [ ]iPad
-- [ ]iPhones
-- [ ]Samsung phones
+- [ ] Dell Laptop
+- [ ] Chromebook
+- [ ] Macbook
+- [ ] iPad
+- [ ] iPhones
+- [ ] Samsung phones
 Check all responsive breakpoints
-- [ ]< 480 px (switches to one-column layout)
-- [ ]600 px (changes bar chart layout from three column to accordion with one column)
-- [ ]768 px (converts side navigation from separate column to the right to a select list)
-- [ ]> 768 (full site layout)
+- [ ] < 480 px (switches to one-column layout)
+- [ ] 600 px (changes bar chart layout from three column to accordion with one column)
+- [ ] 768 px (converts side navigation from separate column to the right to a select list)
+- [ ] > 768 (full site layout)
