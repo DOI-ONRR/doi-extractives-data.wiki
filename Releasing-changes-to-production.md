@@ -71,7 +71,7 @@ Navigate between pages
 - [ ] Check links are working correctly
 - [ ] Check drop downs menu and validate they work 
 Text
-- [ ] No mispilling
+- [ ] No misspelling
 - [ ] Correct spacing
 - [ ] Correct format
 Accurate dates displayed
