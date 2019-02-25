@@ -65,27 +65,43 @@ Occasionally, we may have a situation, such as an urgent bug fix or data update,
 ## Appendix: things to check while reviewing changes
 
 **For all of the things below, compare against the live site, looking for NEW issues or bugs introduced with the in-review PR.** If you notice additional bugs that are shared between the live site and new PR, those don't need to be resolved before merging — open a new GitHub issue to describe the issue, and prioritize it for future sprints.
-- Check that spacing and line breaks haven't changed (this is an easy way to spot unexpected CSS ramifications).
-- Check that maps are appearing, shaded the same, and have hover behavior.
-- Check several types of location profile pages to ensure data and liquid templates are working as expected. This often includes:
-    + An offshore area
-    + An opt-in state (AK, WY, MT, CO)
-    + Non-opt-in state with lots of extractives (e.g. TX, ND, CA, UT, AZ)
-    + State with some but minimal extractives (anything where extractives account for <1% of GDP)
-    + State with no data in areas (ME, MA, DC)
-- Check bar graphs: is there data? is the data the same? is hover behavior working?
-- Check county/offshore area maps: does hover behavior work? do detail tables open?
-- Open and close glossary links in a few places and test glossary search.
-- Use links, maps, and dropdowns to navigate between pages and validate they all still work.
-- View both tabs of the megachart on state profile pages.
-- Review some content or custom layout pages:
-    + About
-    + How it works
-    + Diving graphics
-    + Case studies overview
-    + Individual case study
-    + Downloads
-- Outlier layouts
-    + Federal revenue by company
-    + Reconciliation
-- Search
+
+Navigate between pages
+- [ ] Check several types of location profile page to ensure data and liquid templates are working as expected
+- [ ]Check links are working correctly
+- [ ]Check drop downs menu and validate they work 
+Text
+- [ ]No mispilling
+- [ ]Correct spacing
+- [ ]Correct format
+Accurate dates displayed
+- [ ]Maps
+- [ ]Appears on the page
+- [ ]Shaded correctly
+- [ ]Hover behavior works
+- [ ]county/offshore area maps: hover behavior and do detail tables open
+Data (Click here for more detailed instructions)
+- [ ]Analyst 1 verified 5-10 sample lines of data--against source data and relevant charts (different months/years and commodities)
+- [ ]Analyst 2 verified 5-10 sample lines of data--against source data and relevant charts (different months/years and commodities)
+Bar Charts
+- [ ]Hover behavior is working 
+- [ ]Data displayed is correct
+- [ ]Chart changes if you select yearly or monthly
+Check all browsers
+- [ ]Chrome
+- [ ]Internet Explorer
+- [ ]Safari
+- [ ]Firefox
+- [ ]Edge
+Check all devices
+- [ ]Dell Laptop
+- [ ]Chromebook
+- [ ]Macbook
+- [ ]iPad
+- [ ]iPhones
+- [ ]Samsung phones
+Check all responsive breakpoints
+- [ ]< 480 px (switches to one-column layout)
+- [ ]600 px (changes bar chart layout from three column to accordion with one column)
+- [ ]768 px (converts side navigation from separate column to the right to a select list)
+- [ ]> 768 (full site layout)
