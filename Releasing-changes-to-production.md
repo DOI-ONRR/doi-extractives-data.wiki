@@ -70,29 +70,35 @@ Navigate between pages
 - [ ] Check several types of location profile page to ensure data and liquid templates are working as expected
 - [ ] Check links are working correctly
 - [ ] Check drop downs menu and validate they work 
+
 Text
 - [ ] No misspelling
 - [ ] Correct spacing
 - [ ] Correct format
+
 Accurate dates displayed
 - [ ] Maps
 - [ ] Appears on the page
 - [ ] Shaded correctly
 - [ ] Hover behavior works
 - [ ] county/offshore area maps: hover behavior and do detail tables open
+
 Data 
 - [ ] Review 1 verified 5-10 sample lines of data--against source data and relevant charts (Assigned commodities)
 - [ ] Review 2 verified 5-10 sample lines of data--against source data and relevant charts (Assigned commodities)
+
 Bar Charts
 - [ ] Hover behavior is working 
 - [ ] Data displayed is correct
 - [ ] Chart changes if you select yearly or monthly
+
 Check all browsers
 - [ ] Chrome
 - [ ] Internet Explorer
 - [ ] Safari
 - [ ] Firefox
 - [ ] Edge
+
 Check all devices
 - [ ] Dell Laptop
 - [ ] Chromebook
@@ -100,6 +106,7 @@ Check all devices
 - [ ] iPad
 - [ ] iPhones
 - [ ] Samsung phones
+
 Check all responsive breakpoints
 - [ ] < 480 px (switches to one-column layout)
 - [ ] 600 px (changes bar chart layout from three column to accordion with one column)
