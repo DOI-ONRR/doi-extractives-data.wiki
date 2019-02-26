@@ -75,9 +75,9 @@ Text
 - [ ] No misspelling
 - [ ] Correct spacing
 - [ ] Correct format
+- [ ] Accurate dates displayed
 
-Accurate dates displayed
-- [ ] Maps
+Maps
 - [ ] Appears on the page
 - [ ] Shaded correctly
 - [ ] Hover behavior works
