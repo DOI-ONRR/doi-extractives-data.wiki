@@ -83,7 +83,7 @@ Maps
 - [ ] Hover behavior works
 - [ ] county/offshore area maps: hover behavior and do detail tables open
 
-Data 
+Data [Detailed instructions (limited access) ](https://docs.google.com/document/d/1ypXgw9yEETx9T-ZlDOTULeysaws3qKsfRLV6mOygB3I/edit)
 - [ ] Review 1 verified 5-10 sample lines of data--against source data and relevant charts (Assigned commodities)
 - [ ] Review 2 verified 5-10 sample lines of data--against source data and relevant charts (Assigned commodities)
 
