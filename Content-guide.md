@@ -115,7 +115,6 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 - Avoid using ampersands and slashes. Only use an ampersand when it is part of a proper noun or official name.  
 - Add a single space after each period.
 - Punctuate imperative sentences (e.g., 'Help us improve this website.'), _unless_ the imperative sentence is a call-to-action link ('Learn more about this thing →'). Punctuation on imperative links can appear stylistically messy and be [perceived as unnecessarily demanding or rude](https://newrepublic.com/article/115726/period-our-simplest-punctuation-mark-has-become-sign-anger) by users.
-- 
 
 ## Specific words and phrases
 
