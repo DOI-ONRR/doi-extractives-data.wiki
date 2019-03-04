@@ -162,7 +162,7 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 **Multi-Stakeholder Group** (MSG): always spell out on first use
 
-**Native American**, not American Indian, Indian, or Tribal (unless the latter specifically refers to a Tribe)
+**Native American**, not American Indian, Indian, or tribal (unless the latter specifically refers to a tribe)
 
 - 'Native American' does not substitute for 'Alaska Native'
 - 'Native American' does not substitute in the case of proper names of agencies or programs (e.g., Bureau of Indian Affairs)
