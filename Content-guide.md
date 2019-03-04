@@ -194,6 +194,8 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 **surface mining** or **subsurface mining**, not underground mining (when discussing types of mines, “open pit” and “underground” are acceptable)
 
+**tribe** and tribal, not Tribe and Tribal, unless referencing a specific tribe (a proper noun)
+
 **U.S.**, not US. Abbreviate except on the homepage and site header.
 
 **U.S. government**
