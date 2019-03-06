@@ -16,8 +16,19 @@ _Goals and metrics_
   - General user feelings about website
   - Path analysis - referrals from target audiences
   - Analysis of search terms of NRRD
-  - Number of confused emails to DD or DR
+  - Number of confused emails to Data Display or Data Retrieval
   - Ask on page "Did you find what you were looking for?"
   - Screener for user research
 5. Users can understand the data and information presented on site (comprehension)
   - Target reading grade level - grade 10
+
+### Timely/efficient business and technical processes
+6. Efficient, documented, replicable processes to update and maintain data and content on the website. (Business/technical)
+  - Amount of Data Display/Data Retrieval time used to update data and perform routine maintenance on the site
+    - Number of issues closed related to bugs vs. maintenance/data updates vs. enhancements
+    - Time Data Retrieval spends compiling data for us
+  - Number of updates that are made on schedule—timeline from when data is available to when data makes it on the website
+  - Ability for more than one member of the NRRD team to update data (with ONRR-furnished equipment)
+  - Number of manual steps vs. automated steps in update process
+  - How much manually curated content vs. data-driven content
+  - Load time (Technical/user experience)
