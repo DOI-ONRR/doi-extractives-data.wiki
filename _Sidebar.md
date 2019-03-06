@@ -12,6 +12,9 @@
 * [Working as a distributed team](Basics-for-making-distributed-work-work)
 * [Sample retro doc](Sample-retro-doc)
 
+#### Measurement and evaluation
+* [Goals and metrics](Goals-and-metrics)
+
 #### Writing & content management
 * [Content guide](Content-guide)
 * [NRRD-flavored Markdown](NRRD-flavored-markdown)
