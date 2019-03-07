@@ -3,11 +3,12 @@ This page is to track site analytics.
 ## Page Views & Users
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Academics**|**DOI Users**|**State and County**|**Other Fed Gov**|**Congressional**|**Companies**|**Report**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+February 2019|22,090|6,344|5,273|982|214|182|44|31|58|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_022019.pdf)
 January 2019|19,307|6,087|5,389|1,054|56|220|33|39|67|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_012019.pdf)
 December 2018|14,867|4,434|3,730|692|104|100|20|33|38|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_122018.pdf)
 November 2018|20,899|6,079|4,934|1,018|240|155|28|39|53|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_112018.pdf)
 October 2018|21,839|6,549|5,278|915|166|141|43|35|53|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_102018.pdf)
-FY 2018 Totals|135,963|32,144|24,739|3,435|1,881|834|328|308|374| 
+**FY 2018 Totals**|**135,963**|**32,144**|**24,739**|**3,435**|**1,881**|**834**|**328**|**308**|**374**| 
 September 2018|15,774|4,690|3,962|662|169|107|29|44|36|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_092018.pdf)
 August 2018|12,452|3,158|2,482|270|177|63|34|29|34| 
 July 2018|14,187|2,768|1,910|95|199|30|33|49|28| 
