@@ -127,6 +127,10 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 | October 2018 | **Chrome (53.29%)** <br> Safari (5.13%) <br> Internet Explorer (4.81%) <br> Firefox (3.01%) <br> Edge (2.80%) <br> Opera (0.11%) <br> Maxthon (0.02%) | **Safari (14.02%)** <br> Chrome (8.94%) <br> Samsung Internet (0.61%) <br> Safari (in-app) (0.36%) <br> Android Webview (0.27%) <br> Firefox (0.06%) <br> Opera (0.06%) <br> Internet Explorer (0.02%) <br> YaBrowser (0.02%)  | Safari (4.79%) <br> Internet Explorer (0.93%) <br> Chrome (0.59%) <br> Amazon Silk (0.11%) <br> Safari (in-app) (0.08%) <br> Android Webview (0.02%) <br> Puffin (0.02%) <br> Samsung Internet (0.02%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Browsers_102018.pdf) |
 | **FY 2018 Totals** <br> NRRD portal only | **Chrome (53.37%)** <br> Internet Explorer (8.06%) <br> Safari (5.33%) <br> Firefox (4.64%) <br> Edge (3.10%) <br> Opera (0.14%) <br> SeaMonkey (0.02%) | **Safari (11.22%)** <br> Chrome (6.78%) <br> Samsung Internet (0.74%) <br> Android Webview (0.23%) <br> Safari (in-app) (0.21%) <br> Firefox (0.10%) <br> Android Broswer (0.02%) <br> Internet Explorer (0.01%) | Safari (3.73%) <br> Internet Explorer (1.27%) <br> Chrome (0.8%) <br> Amazon Silk (0.13%) <br> Android Webview (0.04%) <br> Safari (in-app) (0.03%) <br> Samsung Internet (0.02%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Browsers_FY18.pdf) |
 
+# Behavior
+This mockup shows the scroll depth and next pages from the homepage and Explore Data page.
+https://fpdr4c.axshare.com/
+
 # DAP Report
 If you have a DAP account, you can use this link to import our NRRD Portal report.
 https://analytics.google.com/analytics/web/template?uid=FPBNMAKPT86228-jPCF_QA
