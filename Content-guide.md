@@ -79,7 +79,7 @@ For this behavior to work, the numbers cannot be separated by other elements. Th
 - Use sentence case for other titles, headings, and subheadings (`h2`–`h4`).
 - Unless starting a sentence, do not capitalize “the” before a proper noun. For example: the Department of the Interior.
 - Do not capitalize the words _state_, _county_, or _borough_ unless part of a full proper name.
-- Capitalize the titles of taxes (e.g., Coal Severance Tax, Waste Coal Tax).
+- Capitalize the titles of taxes (e.g., Coal Excise Tax).
 
 ### Footnotes
 
