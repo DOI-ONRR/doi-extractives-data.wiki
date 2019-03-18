@@ -12,7 +12,7 @@
     + [Punctuation](#punctuation)
 - [Specific words and phrases](#specific-words-and-phrases)
     + [Company names](#company-names)
-- [Markdown syntax and maintenance notes](#markdown-syntax-and-maintenance-notes) 
+- [Glossary terms in markdown](#glossary-terms) 
 - [Additional resources](#additional-resources) 
 
 ## Introduction 
