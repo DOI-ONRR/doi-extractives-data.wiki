@@ -215,6 +215,25 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 ### Glossary terms
 
+#### Glossary terms in GatsbyJS
+
+Definitions are stored in `src/data/terms.yml`.
+
+To reference a glossary term in markdown, use this format: 
+
+`<glossary-term>term</glossary-term>`
+
+If your referenced term in your markdown file is a variation of the term in `terms.yml` (for example, "bonuses" versus "bonus"), and you still want to reference the glossary definition, you can call the `term.key`:
+
+`<glossary-term term.key="term">variation of term</glossary-term>`
+
+##### Notes on the glossary in GatsbyJS
+`GlossaryTerm` is a React component, located in `src/components/utils/glossary-term.js`. The glossary's state is managed in a separate component, located at `src/components/utils/Glossary.js`.
+
+In order for React components to be used in markdown, they must be included in `hast-react-renderer.js` utility. This utility is located at `src/js/hast-react-renderer.js`.
+
+#### Glossary terms in Jekyll
+
 Definitions are stored in `/_data/terms.yml`.
 
 There are 4 different variations of the markdown syntax that connects a word or phrase to the glossary:
