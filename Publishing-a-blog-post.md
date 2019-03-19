@@ -183,6 +183,6 @@ You've done it! Now you can relax, pet a dog, go for a walk, or start another bl
 
 A few notes:
 
-- To make it easier to start your blog post in markdown, you can copy and paste and existing post directory and edit the name and contents.
+- To make it easier to start your blog post in markdown, you can copy and paste an existing post directory and edit the name and contents.
 - A previous version of this documentation assumed the blog workflow would be managed in a different repository. This documentation (12/3/18) updates that workflow.
 - The blog is a work in progress. We will continue to tweak the styling and layout as we go along.
