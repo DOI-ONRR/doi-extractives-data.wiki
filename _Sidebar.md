@@ -15,6 +15,7 @@
 #### Measurement and evaluation
 * [Goals and metrics](Goals-and-metrics)
 * [Analytics](Analytics)
+* [Research plans & findings](https://github.com/ONRR/doi-extractives-data/tree/research/research)
 
 #### Writing & content management
 * [Content guide](Content-guide)
@@ -22,17 +23,15 @@
 * [Information architecture](Sitemap)
 * [Publishing a blog post](Publishing-a-blog-post)
 
-#### Design & user research
-* [Research plans & findings](https://github.com/ONRR/doi-extractives-data/tree/research/research)
-##### Processes
+#### Design & user research processes
 * [User centered design process](User-Centered-Design-Process)
 * [Research norms and processes](Research-norms-and-processes) 
 * [Usability testing process](Usability-Testing-Process)
 * [Observing user research](Observing-user-research)
-* [Little rules for designing with data](Little-rules-for-designing-with-data)
 * [Design and research in the federal government](What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)
 
-##### Resources
+#### Design resources
+* [Little rules for designing with data](Little-rules-for-designing-with-data)
 * [Design learning resources](Design-learning-resources)
 * [Data visualization examples](Data-Visualization-Examples)
 
