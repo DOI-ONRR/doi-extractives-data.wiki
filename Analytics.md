@@ -75,6 +75,7 @@ October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|16|
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ | 
+| March 2019| 71.46% | 6.01% | 22.53% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Devices_032019.pdf) |
 | February 2019| 71.62% | 7.55% | 20.84% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Devices_022019.pdf) |
 | January 2019| 70.72% | 7.39% | 21.90% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Devices_012019.pdf) |
 | December 2018| 72.47% | 5.92% | 21.60% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Devices_122018.pdf) |
