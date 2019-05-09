@@ -44,6 +44,9 @@
 
 #### Data
 * [Data overview](Data-Types)
+* [Updating the data](Updating-the-Data)
+
+#### Archive
 * [Data catalog](Data-Catalog)
   * [Federal revenue by location](Data-Catalog#federal-revenue)
   * [Federal revenue by company](Data-Catalog#company-revenue)
@@ -55,9 +58,6 @@
   * [Wage & Salary Employment](Data-Catalog#salary-employment)
   * [Self-Employment](Data-Catalog#self-employment)
   * [Other information](Data-Catalog#other)
-* [Updating the data](Updating-the-Data)
-
-#### Archive
 * [Problem statement (2016)](Problem-statement)
 * [Hypotheses (2016)](Hypotheses)
 * [Outcomes workshop (2017)](Outcomes-workshop)
