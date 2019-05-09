@@ -1,4 +1,4 @@
-This is where we're organizing information about the data. When we're done, there will be a section for each data set that lists:
+Note that this content has been archived and was last updated November 1, 2018. This is where we're organizing information about the data. When we're done, there will be a section for each data set that lists:
 
 1. What the data is: a brief description, units, etc.;
 1. Its source (either one or more URLs or the name and email address of whoever sent it to us);
