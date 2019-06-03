@@ -34,8 +34,8 @@ GitHub is a platform for collaborative web development.
 - [ ] `Buddy`: **Ask the 18F team PM to invite `NewPerson` to the #nrrd-partners slack channel**
   - [ ] `NewPerson`: Accept the slack invitation via email,  and set up your Slack account with 2-factor authentication. Set up your profile with your name, location, and any other information you wish to provide.
 
-- [ ] **Log in to [Waffle](https://waffle.io/) with your GitHub account so that you can view the project planning board**  
-Select the “Public Repos Only” option when prompted to log in. We use Waffle as a project management tool to track tasks. Waffle connects to GitHub and displays the issues from the the project’s repository in columns that show its progress—Icebox, Product Backlog, Sprint Backlog, In Progress, Awaiting Review, or Done.
+- [ ] **Log in to [ZenHub](https://app.zenhub.com/workspaces/nrrd-portal-5464fa79c3cc8d7f4c384eaf/board?repos=21627244&showPRs=false&showPipelineDescriptions=false) with your GitHub account so that you can view the project planning board**  
+Select the “Public Repos Only” option when prompted to log in. We use ZenHub as a project management tool to track tasks. ZenHub connects to GitHub and displays the issues from the the project’s repository in columns that show its progress—Unprioritized, Product Backlog, Sprint Backlog, In Progress, Awaiting Review, or Done.
 
 ## Learn about the project background and how the team works
 
@@ -85,7 +85,8 @@ GitHub is traditionally a development tool, not a design tool. It may take some 
      * Try this [Markdown tutorial](https://www.markdowntutorial.com/)
 
 - [ ] **Get access to Adobe design tools so that you can access the design files if you need them**  
-The visual assets and layouts for the site were originally designed by the 18F team using a tool called Sketch, which is only compatible with Mac operating systems. The NRRD team uses Windows operating systems, and Adobe design products. Over the course of the  product’s transition from 18F to NRRD, we’ve been converting files to Adobe Illustrator as needed. For now, the native design files live in [Google Drive](https://drive.google.com/open?id=10-NddNUSmWZz8NEymAXj6kgZknMMOMmG), until a better approach can be identified.
+
+- [ ] Get access to the [NRRD Portal Google Drive](https://drive.google.com/drive/folders/1vkJJJjTFPrk-H_U8ch87eruDcqyiglj9)  @mcharg is the owner of the folder, but anyone on the team should be able to add you.
 
 - [ ] **Join the [UX Community of Practice](https://digital.gov/communities/user-experience/#) email listserv** (optional)  
 A mailing list of fellow UX designers across government. Useful for sharing resources and learning about challenges shared by other practitioners. 
