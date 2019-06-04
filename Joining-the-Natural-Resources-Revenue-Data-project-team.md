@@ -22,6 +22,7 @@ We're in the process of migrating the style guide from Fractal to a React-based 
 * Jeff Keene, DC — front-end developer (joined Feb 2018)
 * Shannon McHarg, Maine — UX Designer (joined April 2018)
 * Chris Mentasti, DC — subject matter expert, data liaison  
+* Edward Chang, DC — intern
 * Judy Wilson, DC — executive sponsor, advocate (the site’s original product owner)
 
 ## Meetings
