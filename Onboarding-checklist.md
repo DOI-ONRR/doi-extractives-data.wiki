@@ -11,13 +11,13 @@ When someone new joins the team:
 * Assign the issue to the person who volunteered to be the new person's Onboarding Buddy.
 
 ___
-In order to get `[NewPerson]` productively contributing to the NRRD website team, `[Buddy]` should help `[NewPerson]` complete a prescribed set of tasks that will bring them up to speed.
+In order to get `NewPerson` productively contributing to the NRRD website team, `Buddy` should help `NewPerson` complete a prescribed set of tasks that will bring them up to speed.
 
 # Directions
 
-**Buddy:** If you can’t complete any of the items on your checklist personally, you are responsible for ensuring that someone with the correct access completes that item.
+**`Buddy`:** If you can’t complete any of the items on your checklist personally, you are responsible for ensuring that someone with the correct access completes that item.
 
-**NewPerson:** Take judicious notes on what about this onboarding process or the NRRD website is confusing or frustrating. If you notice a problem (especially with things like documentation), you are more than welcome to fix it! At the very least, please share this information with your buddy so we can make the team/platform better. You can also file issues and pull requests as soon as you feel comfortable doing so.
+**`NewPerson`:** Take judicious notes on what about this onboarding process or the NRRD website is confusing or frustrating. If you notice a problem (especially with things like documentation), you are more than welcome to fix it! At the very least, please share this information with your buddy so we can make the team/platform better. You can also file issues and pull requests as soon as you feel comfortable doing so.
 
 ## Get access to GitHub so that you can complete this checklist
 - [ ] **Create a GitHub account that you can use for government work**  
@@ -25,14 +25,16 @@ GitHub is a platform for collaborative web development.
 
   - [ ] Follow [18F’s setup instructions](https://handbook.18f.gov/github/#setup) to create a GitHub account, or link an existing account to your government work. 
 
-  - [ ] Let the Product Manager know when your account has been created, and what your username is. Ask them to add you as a contributor to the project repository so that you can make contributions, and to add you to the ONRR GitHub organization.
+  - [ ] Let the Product Manager know when your account has been created, and what your username is. Ask them to add you as a member or contributor to the project repository so that you can make contributions, and to add you to the ONRR GitHub organization.
 
   - [ ] Subscribe to the [doi-extractives-data repository](https://github.com/ONRR/doi-extractives-data) (through the [GitHub watch feature](https://help.github.com/articles/watching-and-unwatching-repositories/)) to get notifications of project activity.
+
+  - [ ] Ask the product manager to request you be given access for federalist.
 
 ## Get access to other project tools and services that the team uses to communicate
 
 - [ ] `Buddy`: **Ask the 18F team PM to invite `NewPerson` to the #nrrd-partners slack channel**
-  - [ ] `NewPerson`: Accept the slack invitation via email,  and set up your Slack account with 2-factor authentication. Set up your profile with your name, location, and any other information you wish to provide.
+  - [ ] `NewPerson`: Accept the slack invitation via email, and set up your Slack account with 2-factor authentication. Set up your profile with your name, location, and any other information you wish to provide.
 
 - [ ] **Log in to [ZenHub](https://app.zenhub.com/workspaces/nrrd-portal-5464fa79c3cc8d7f4c384eaf/board?repos=21627244&showPRs=false&showPipelineDescriptions=false) with your GitHub account so that you can view the project planning board**  
 Select the “Public Repos Only” option when prompted to log in. We use ZenHub as a project management tool to track tasks. ZenHub connects to GitHub and displays the issues from the the project’s repository in columns that show its progress—Unprioritized, Product Backlog, Sprint Backlog, In Progress, Awaiting Review, or Done.
@@ -49,7 +51,7 @@ Select the “Public Repos Only” option when prompted to log in. We use ZenHub
 
 - [ ] Meet with the Product Manager for an introduction to project routines, expectations, and rituals
   - [ ] Discuss [NRRD project meetings](https://github.com/ONRR/doi-extractives-data/wiki/Joining-the-Natural-Resources-Revenue-Data-project-team#meetings): what they are, how they are run, and how the new person is expected to participate at each
-  - [ ] Review the most recent [NRRD project roadmap](https://app.mural.co/t/onrr3044/m/onrr3044/1537814677217/4374c1348c74cb6ea6c6fecb0703fa53bcf9ff58
+  - [ ] Review the most recent [NRRD project roadmap](https://app.zenhub.com/workspaces/nrrd-portal-5464fa79c3cc8d7f4c384eaf/reports/release?release=5cf68acf8d690c7080bd3b2b)
 
 
 ## Design checklist
@@ -61,18 +63,18 @@ Our research plans and findings are documented in the open as part of our GitHub
   - [ ] Read about our NRRD's [Research norms and processes](https://github.com/ONRR/doi-extractives-data/wiki/Research-norms-and-processes)
   - [ ] Learn about our [user types](https://github.com/ONRR/doi-extractives-data/blob/research/research/00_UserTypes/00_UserTypes.md)
   - [ ] Read through the research work from a few recent sprints. Each sprint has its own folder that contains a plan and the results:
-    * [Research and findings from Obilvious Orangutan](https://github.com/ONRR/doi-extractives-data/tree/research/research/21_obliviousorangutan)
-    * [Research and findings from Fledgling Fox](https://github.com/ONRR/doi-extractives-data/tree/research/research/20_fledglingfox)
+    * [Research and findings from BodaciousBaboon](https://github.com/ONRR/doi-extractives-data/tree/research/research/25_bodaciousbaboon_leases_filterabletables)
+ 
     * Read through the rest at your own pace  
 
-  You can find everything together in the branch index: https://github.com/18F/doi-extractives-data/tree/research  
+  You can find everything together in the branch index: https://github.com/ONRR/doi-extractives-data/tree/research  
 
 - [ ] **Read the design principles for the NRRD site**  
 The design principles are on the front page of the [styleguide](https://revenuedata.doi.gov/patterns). The styleguide is a collection of interaction and design patterns used across the site and the style rules that determine the site’s visual identity. 
 
-- [ ] **Review the [content guide](https://github.com/18F/doi-extractives-data/wiki/Content-guide)** to get a sense of how to write and talk about NRRD content
+- [ ] **Review the [content guide](https://github.com/ONRR/doi-extractives-data/wiki/Content-guide)** to get a sense of how to write and talk about NRRD content
 
-- [ ] **Read about [how to design with NRRD data](https://github.com/18F/doi-extractives-data/wiki/Little-rules-for-designing-with-data)**  
+- [ ] **Read about [how to design with NRRD data](https://github.com/ONRR/doi-extractives-data/wiki/Little-rules-for-designing-with-data)**  
 
 - [ ] **If you are new to GitHub, learn about how it works, and how to make it work for you**  
 GitHub is traditionally a development tool, not a design tool. It may take some time and experimenting to figure out how to work within its framework as a designer. Some places to start:
