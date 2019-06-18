@@ -1,8 +1,11 @@
 This page is to track site analytics.
 # Monthly Reports
 ## Page Views & Users
+![Users by type on a bar graph](https://github.com/ONRR/doi-extractives-data/blob/research/research/00_UserTypes/UsersByType_Metrics.PNG)
+
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Academics**|**DOI Users**|**State and County**|**Other Fed Gov**|**Congressional**|**Companies**|**Report**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+May 2019|30,773|9,814|8,474|1,911|224|218|178|72|130|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_052019.pdf)
 April 2019|29,237|8,497|6,935|1,463|246|254|101|76|133|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_042019.pdf)
 March 2019|26,107|7,753|6,396|1,174|208|477|172|56|112|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_032019.pdf)
 February 2019|22,090|6,344|5,273|1,006|204|153|77|37|69|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_022019.pdf)
