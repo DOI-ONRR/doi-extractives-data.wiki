@@ -148,26 +148,27 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 | **FY 2018 Totals** <br> NRRD portal only | **Chrome (53.37%)** <br> Internet Explorer (8.06%) <br> Safari (5.33%) <br> Firefox (4.64%) <br> Edge (3.10%) <br> Opera (0.14%) <br> SeaMonkey (0.02%) | **Safari (11.22%)** <br> Chrome (6.78%) <br> Samsung Internet (0.74%) <br> Android Webview (0.23%) <br> Safari (in-app) (0.21%) <br> Firefox (0.10%) <br> Android Broswer (0.02%) <br> Internet Explorer (0.01%) | Safari (3.73%) <br> Internet Explorer (1.27%) <br> Chrome (0.8%) <br> Amazon Silk (0.13%) <br> Android Webview (0.04%) <br> Safari (in-app) (0.03%) <br> Samsung Internet (0.02%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Browsers_FY18.pdf) |
 
 ## Downloads
-**Data**|**Oct 2018**|**Nov 2018**|**Dec 2018**|**Jan 2019**|**Feb 2019**|**Mar 2019**|**Apr 2019**
-:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-Disbursements (FY)|117|67|33|37|68|104|73
-Disbursements (monthly)|||||||11
-Revenue (monthly)|0|8|12|5|16|9|11
-Revenue (FY)| | | | |42|65|34
-Revenue (Onshore, CY)|57|40|26|25|58|52|22
-Revenue (Onshore, FY)|40|49|17|19|6| |
-Revenue (Offshore, CY)|50|29|9|19|30|26|28
-Revenue (Offshore, FY)|59|28|10|9|6| |
-Revenue (Other, CY)|16|4|7|4|4|8|10
-Revenue (Other, FY)|6|6|5|4| | |
-Revenue by Company (CY)|12|27|11|13|23|21|45
-Revenue, Native American (CY)|||||||7
-Revenue, Native American (FY)|||||||5
-Production (monthly)|0|0|10|4|14|19|19
-Production (CY)|56|31|25|22|47|42|31
-Production (FY)|31|19|11|7|32|42|28
-Misc (LWCF, HPF, Reconciliation)|13|3|2|0|4|2|
-
+**Data**|**Oct 2018**|**Nov 2018**|**Dec 2018**|**Jan 2019**|**Feb 2019**|**Mar 2019**|**Apr 2019**|**May 2019**
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+Disbursements (FY)|117|67|33|37|68|104|73|88
+Disbursements (monthly)|||||||11|30
+Revenue (CY)| | | | ||||13
+Revenue (FY)| | | | |42|65|34|62
+Revenue (monthly)|0|8|12|5|16|9|11|20
+Revenue (Onshore, CY)|57|40|26|25|58|52|22|32
+Revenue (Onshore, FY)|40|49|17|19|6| ||
+Revenue (Offshore, CY)|50|29|9|19|30|26|28|36
+Revenue (Offshore, FY)|59|28|10|9|6| ||
+Revenue (Other, CY)|16|4|7|4|4|8|10|8
+Revenue (Other, FY)|6|6|5|4| | ||
+Revenue by Company (CY)|12|27|11|13|23|21|45|39
+Revenue, Native American (CY)|||||||7|7
+Revenue, Native American (FY)|||||||5|9
+Production (monthly)|0|0|10|4|14|19|19|30
+Production (CY)|56|31|25|22|47|42|31|66
+Production (FY)|31|19|11|7|32|42|28|35
+Misc (LWCF, HPF, Reconciliation)|13|3|2|0|4|2||51
+Blog| | | | ||||113
 # Behavior
 This mockup shows the scroll depth and next pages from the homepage, Explore Data page, and How It Works page.
 https://fpdr4c.axshare.com/
