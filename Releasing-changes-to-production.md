@@ -5,19 +5,21 @@ We aim to release changes to the [live site](https://revenuedata.doi.gov/) once 
 For our regular releases, we follow this process:
 
 1. Before starting the release process, make sure any PRs that should be part of the release are merged into `dev`.
-2. Under the ‘dev’ branch, change the version number in `_config.yml`. Refer to the current version and the [Semantic Versioning Site](https://semver.org/) to determine which version number to use. Here are some examples from our site that relate to the semantic versioning:
+2. Create a branch for release-releated changes by updating the version in the `gatsby-config.js` file and updating the what's new section in the `WhatsNew.js` file.
+Refer to the current version and the [Semantic Versioning Site](https://semver.org/) to determine which version number to use. Here are some examples from our site that relate to the semantic versioning:
      - A bug with icon presentation in IE 11 would be a patch. 
      - A routine data update would be a minor version.
      - Re-branding the website from USEITI to NRRD was a major version.
-3. Open a PR from `dev` to `master`(usually done by the product manager or someone acting in that role).
+3. Open a PR with the release changes branch and assign a team member to review it. Once it has been reviewed, merge this PR to `dev`.
+4. Open a PR from `dev` to `master`(usually done by the product manager or someone acting in that role).
 
 ![interface to select a release from dev into master](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/pr-dev-master.PNG)
 
-4. Fill in the PR description with a list of major changes in that release as well as a preview link. 
+5. Fill in the PR description with a list of major changes in that release as well as a preview link. 
 
 ![Template for release description in pull request](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/pr-release-description.PNG)
 
-5. Draft [a new release](https://github.com/onrr/doi-extractives-data/releases), drawing heavily from your list of changes/issues in your release PR.
+6. Draft [a new release](https://github.com/onrr/doi-extractives-data/releases), drawing heavily from your list of changes/issues in your release PR.
      - Fill in the box for tag version with a “v” and your release number (no spaces). 
      - Select master for the target branch. This is the branch where the release will be published.
      - Fill in the version number (with a “v”) and the date for the release title.
@@ -25,24 +27,24 @@ For our regular releases, we follow this process:
 
 ![Tab layout showing placement and number of releases](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/release-tab.PNG)
 
-6. Use the [Federalist preview link for the dev branch](https://federalist-proxy.app.cloud.gov/preview/onrr/doi-extractives-data/dev/) to carefully review the site and make sure only the expected things have changed.
+7. Use the [Federalist preview link for the dev branch](https://federalist-proxy.app.cloud.gov/preview/onrr/doi-extractives-data/dev/) to carefully review the site and make sure only the expected things have changed.
      - It can be helpful to have the live site open in another window for visual regression testing.
      - Check different layouts and interactions, including the homepage, [explore data pages](https://federalist-proxy.app.cloud.gov/preview/onrr/doi-extractives-data/dev/explore/), and a [range](https://federalist-proxy.app.cloud.gov/preview/onrr/doi-extractives-data/dev/how-it-works/offshore-oil-gas/) of [other](https://federalist-proxy.app.cloud.gov/preview/onrr/doi-extractives-data/staging/how-it-works/federal-revenue-by-company/2016/) [templates](https://federalist-proxy.app.cloud.gov/preview/onrr/doi-extractives-data/staging/case-studies/).
      - Make sure data is still present and unchanged (or changed only in expected ways).
 
-7. Based on their knowledge and skill sets, assign at least two other team members to review the PR.
+8. Based on their knowledge and skill sets, assign at least two other team members to review the PR.
 
-8. The assigned team members should [review changes](https://github.com/onrr/doi-extractives-data/wiki/Releasing-changes-to-production#appendix-things-to-check-while-reviewing-changes), commits, and the preview to make sure everything looks as expected.
+9. The assigned team members should [review changes](https://github.com/onrr/doi-extractives-data/wiki/Releasing-changes-to-production#appendix-things-to-check-while-reviewing-changes), commits, and the preview to make sure everything looks as expected.
 
-9. Once the assigned team members have reviewed and approved the PR, the product manager – or the team member acting in that capacity – will review and merge the PRs to the live site.
+10. Once the assigned team members have reviewed and approved the PR, the product manager – or the team member acting in that capacity – will review and merge the PRs to the live site.
 
 ![Pull request merge button](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/merge-button.PNG)
 
-10. Publish the draft GitHub release that you set up in step 5.
+11. Publish the draft GitHub release that you set up in step 5.
 
 ![Release interface to describe this release](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/release.PNG)
 
-11. Make sure Federalist successfully built the site and verify that the changes are live as expected (can take 5-10 minutes).
+12. Make sure Federalist successfully built the site and verify that the changes are live as expected (can take 5-10 minutes).
 
 ![Federalist build confirmation panel](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/federalist-build.PNG)
 
@@ -52,8 +54,8 @@ For our regular releases, we follow this process:
 
 ## Ad Hoc or Emergency Releases
 
-Occasionally, we may have a situation, such as an urgent bug fix or data update, that necessitates an ad hoc release. If we have an urgent PR that needs to be released directly into production without going through the process of reviewing and merging all commits in dev, the product manager or a person acting in that capacity can decide to do an ad hoc release. In this case, we will follow the procedures for a release, with these key changes:
-1. Change the version number in `_config.yml` and **select your current branch** for this change. 
+Occasionally, we may have a situation, such as an urgent bug fix or data update, that necessitates an ad hoc release. If we have an urgent PR that needs to be released directly into production without going through the process of reviewing and merging all commits in dev, the product manager or a person acting in that capacity will decide to do an ad hoc release. In this case, we will follow the procedures for a release, with these key changes:
+1. Change the version number in `gatsby-config.js` and **use the branch that needs to be released** for this change. 
 2. Set the PR up to go from your current branch directly into `master`.
 3. Use the Federalist preview link for your branch to carefully review the site and make sure only the expected things have changed.
 4. Assign at least two other team members to review the PR:
