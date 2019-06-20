@@ -15,6 +15,7 @@
 #### Measurement and evaluation
 * [Goals and metrics](Goals-and-metrics)
 * [Analytics](Analytics)
+* [DAP user segments](Analytics-Segments-and-Reports)
 * [User research plans & findings](https://github.com/ONRR/doi-extractives-data/tree/research/research)
 
 #### Writing & content management
