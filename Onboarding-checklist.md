@@ -104,11 +104,12 @@ A mailing list of fellow UX designers across government. Useful for sharing reso
               
 - [ ]  Git application running locally in develop mode. 
   - [ ] install dependencies: npm install
-  - [ ] work through any dependency installation issues. Hint if dependency fails install individually track down any issues.
-       Example sharp fails to compile, try compiling individually, research see it depends on libvis, install libvis and libvis-dev.  Note warning  sharp doesn't have prebuilt binaries in latest branch of  node.  Solution downgrade node to LTS. 
+  - [ ] ** work through any dependency installation issues. **
+ Hint: if dependency fails install individually track down any issues.
+ Example: sharp fails to compile, try compiling individually, research see it depends on libvis, install libvis and libvis-dev.  Note warning  sharp doesn't have prebuilt binaries in latest branch of  node.  Solution downgrade node to LTS. 
   - [ ] start application:  gatsby develop
 
-- [ ]  Create new branch for developing on.
+- [ ]  ** Create new branch for developing on **.
                - get issue from issue zenhub.
                - create branch with name that starts with issue number
                - push branch remotely for senior developer to review. 
