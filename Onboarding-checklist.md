@@ -95,6 +95,11 @@ A mailing list of fellow UX designers across government. Useful for sharing reso
 
 ## Development checklist
 
+- [ ] Install required developers tools
+           * - node 
+           * - visual studio
+           * - docker
+           * - git
 
 
 
