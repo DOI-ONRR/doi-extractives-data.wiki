@@ -153,27 +153,53 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 | **FY 2018 Totals** <br> NRRD portal only | **Chrome (53.37%)** <br> Internet Explorer (8.06%) <br> Safari (5.33%) <br> Firefox (4.64%) <br> Edge (3.10%) <br> Opera (0.14%) <br> SeaMonkey (0.02%) | **Safari (11.22%)** <br> Chrome (6.78%) <br> Samsung Internet (0.74%) <br> Android Webview (0.23%) <br> Safari (in-app) (0.21%) <br> Firefox (0.10%) <br> Android Broswer (0.02%) <br> Internet Explorer (0.01%) | Safari (3.73%) <br> Internet Explorer (1.27%) <br> Chrome (0.8%) <br> Amazon Silk (0.13%) <br> Android Webview (0.04%) <br> Safari (in-app) (0.03%) <br> Samsung Internet (0.02%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Browsers_FY18.pdf) |
 
 ## Downloads
-**Data**|**Oct 2018**|**Nov 2018**|**Dec 2018**|**Jan 2019**|**Feb 2019**|**Mar 2019**|**Apr 2019**|**May 2019**
-:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-Disbursements (FY)|117|67|33|37|68|104|73|88
-Disbursements (monthly)|||||||11|30
-Revenue (CY)| | | | ||||13
-Revenue (FY)| | | | |42|65|34|62
-Revenue (monthly)|0|8|12|5|16|9|11|20
-Revenue (Onshore, CY)|57|40|26|25|58|52|22|32
-Revenue (Onshore, FY)|40|49|17|19|6| ||
-Revenue (Offshore, CY)|50|29|9|19|30|26|28|36
-Revenue (Offshore, FY)|59|28|10|9|6| ||
-Revenue (Other, CY)|16|4|7|4|4|8|10|8
-Revenue (Other, FY)|6|6|5|4| | ||
-Revenue by Company (CY)|12|27|11|13|23|21|45|39
-Revenue, Native American (CY)|||||||7|7
-Revenue, Native American (FY)|||||||5|9
-Production (monthly)|0|0|10|4|14|19|19|30
-Production (CY)|56|31|25|22|47|42|31|66
-Production (FY)|31|19|11|7|32|42|28|35
-Misc (LWCF, HPF, Reconciliation)|13|3|2|0|4|2||51
-Blog| | | | ||||113
+
+## Disbursements
+
+**Month**|**Fiscal Year**|**Monthly**|
+:-----:|:-----:|:-----:|
+|Jun 2019|xls:80, csv:8|xls:20, csv:3|
+|May 2019|88|30|
+|Apr 2019|73|11|
+|Mar 2019|104||
+|Feb 2019|68||
+|Jan 2019|37||
+|Dec 2018|33||
+|Nov 2018|67||
+|Oct 2018|117||
+
+### Revenue
+**Month**|**CY**|**FY**|**Monthly**|**By Company**|**Native American, CY**|**Native American, FY**|**Onshore, CY**|**Onshore, FY**|**Offshore, CY**|**Offshore, FY**|**Other, CY**|**Other, FY**|
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+|Jun 2019|xls:80, csv:3|xls:58, csv:5|xls:50, csv:4|xls:21, csv:2|xls:11, csv:2|xls:10, csv:2|||||||
+|May 2019|13|62|20|39|7|5|32||36||8||
+|Apr 2019||34|11|45|7|9|22||28||10||
+|Mar 2019||65|9|21|||52||26||8||
+|Feb 2019||42|16|23|||58|6|30|6|4||
+|Jan 2019|||5|13|||25|19|19|9|4|4|
+|Dec 2018|||12|11|||26|17|9|10|7|5|
+|Nov 2018|||8|27|||40|49|29|28|4|6|
+|Oct 2018||||12|||57|40|50|59|16|6|
+
+### Production
+**Month**|**Calendar Year**|**Fiscal Year**|**Monthly**|
+:-----:|:-----:|:-----:|:-----:|
+|Jun 2019|xls:70, csv:5|xls:46, csv:5|xls:30, csv:3|
+|May 2019|66|35|30|
+|Apr 2019|31|28|19|
+|Mar 2019|42|42|19|
+|Feb 2019|47|32|14|
+|Jan 2019|22|7|4|
+|Dec 2018|25|11|10|
+|Nov 2018|31|19||
+|Oct 2018|56|31||
+
+### Other
+**Data**|**Oct 2018**|**Nov 2018**|**Dec 2018**|**Jan 2019**|**Feb 2019**|**Mar 2019**|**Apr 2019**|**May 2019**|**Jun 2019**
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+Misc (LWCF, HPF, Reconciliation)|13|3|2|0|4|2||51|44
+Blog| | | | ||||113|14
+
 # Behavior
 This mockup shows the scroll depth and next pages from the homepage, Explore Data page, and How It Works page.
 https://fpdr4c.axshare.com/
