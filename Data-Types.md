@@ -6,4 +6,4 @@ Type | Source | Commodities | Geography | Years
 [Revenue by Fiscal & Calendar Year](https://revenuedata.doi.gov/downloads/federal-revenue-by-location/) | ONRR | _all_ | Federal (states & counties), Native American (without geography) | 2003-2018
 [Federal Revenue by Company](https://revenuedata.doi.gov/downloads/federal-revenue-by-company/) | ONRR | _all_ | _N/A_ | 2013-2018
 [Disbursements by Month](https://revenuedata.doi.gov/downloads/federal-disbursements-by-month/) | ONRR | _all_ | States, counties (for geothermal)| October 2018-Most recent month
-[Disbursements by Fiscal Year](https://revenuedata.doi.gov/downloads/disbursements/) |ONRR |_N/A_ | states | 2003-2018
+[Disbursements by Fiscal Year](https://revenuedata.doi.gov/downloads/disbursements/) |ONRR |_N/A_ | States | 2003-2018
