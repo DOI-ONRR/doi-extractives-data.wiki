@@ -33,6 +33,7 @@ October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|16|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| July 2019| 63 | gomesa (7), texas (3) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Searches_072019.pdf) | 
 Note: The site search broke when converting to Gatsby, so it went down on 4/15/19 and went back up on 7/11/2019.
 | April 2019| 67 | gomesa (4), oil (4), energy (3) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Searches_042019.pdf) | 
 | March 2019| 135 | energy (4), gomesa (4), coal (3), native american (3), natural resources (3), oil (3), production (3) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Searches_032019.pdf) | 
@@ -59,6 +60,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Referring Pages
 | Month | Top Landing Pages | Sessions | Sources | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| July 2019| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Homepage](https://revenuedata.doi.gov/) <br> [Homepage](https://revenuedata.doi.gov/)  | 523 <br> 270 <br> 217 | Google <br> Direct <br> Google | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/ReferringPages_072019.pdf) |
 | June 2019| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Explore Data](https://revenuedata.doi.gov/explore/) <br> [Homepage](https://revenuedata.doi.gov/)  | 453 <br> 207 <br> 189 | Google <br> onrr.gov <br> Google | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/ReferringPages_062019.pdf) |
 | May 2019| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Texas](https://revenuedata.doi.gov/explore/TX/) <br> [Wyoming](https://revenuedata.doi.gov/explore/WY/)  | 607 <br> 514 <br> 334 | Google <br> Google <br> Google | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/ReferringPages_052019.pdf) |
 | April 2019| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Texas](https://revenuedata.doi.gov/explore/TX/) <br> [AML](https://revenuedata.doi.gov/how-it-works/aml-reclamation-program/)  | 549 <br> 311 <br> 267 | Google <br> Google <br> Google | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/ReferringPages_042019.pdf) |
@@ -86,6 +88,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ | 
+| July 2019| 66.48% | 4.94% | 28.58% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Devices_072019.pdf) |
 | June 2019| 66.73% | 4.94% | 22.33% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Devices_062019.pdf) |
 | May 2019| 72.65% | 7.10% | 20.25% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Devices_052019.pdf) |
 | April 2019| 74.36% | 6.31% | 19.33% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Devices_042019.pdf) |
@@ -113,6 +116,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Locations
 | Month | Top U.S. Locations | Top Countries (page views) | Report |
 | :----- | :------------------ | :------------- | :------ | 
+| July 2019| Washington (12.90%), Herndon (6.91%), New York (5.55%) | India (216), Canada (144), United Kingdom (86)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Locations_072019.pdf) |
 | June 2019| Washington (8.79%), Herndon (8.49%), New York (5.40%) | India (176), Australia (140), Canada (126)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Locations_062019.pdf) |
 | May 2019| Washington (5.18%), Herndon (3.89%), New York (3.35%) | India (321), Canada (192), Australia (186)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Locations_052019.pdf) |
 | April 2019| Herndon (6.14%), Lakewood (5.43%), Washington (4.49%) | Canada (266), India (216), United Kingdom (138)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Locations_042019.pdf) |
@@ -142,6 +146,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| July 2019 | **Chrome (45.29%)** <br> Internet Explorer (7.35%) <br> Firefox (4.67%) <br> Edge (3.63%) <br> Safari (2.85%)  <br> Opera (0.12%)| **Chrome (14.38%)** <br> **Safari (13.90%)** <br> Samsung Internet (1.00%) <br> Safari (in-app) (0.78%) <br> Android Webview (0.56%) <br> UC Browser (0.41%) <br> Firefox (0.22%) <br> Opera Mini (0.17%) <br> Opera (0.10%) <br> Blackberry (0.02%) | Safari (2.34%) <br> Internet Explorer (1.41%) <br> Chrome (0.58%) <br> Safari (in-app) (0.12%) <br> Amazon Silk (0.05%) <br> Android Webview (0.02%) <br> Samsung Internet (0.02%)  | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Browsers_072019.pdf) |
 | June 2019 | **Chrome (47.86%)** <br> Internet Explorer (6.01%) <br> Safari (3.69%) <br> Firefox (3.48%) <br> Edge (3.17%) <br> Opera (0.14%) <br> YaBroswer (0.02%) | **Safari (14.94%)** <br> **Chrome (14.13%)** <br> Samsung Internet (1.10%) <br> Android Webview (0.21%) <br> Opera Mini (0.14%) <br> Firefox (0.12%) <br> Safari (in-app) (0.12%) <br> UC Browser (0.10%)  <br> Opera (0.05%) <br> Internet Explorer (0.02%) | Safari (2.62%) <br> Internet Explorer (1.26%) <br> Chrome (0.69%)  <br> Amazon Silk (0.07%) <br> Safari (in-app) (0.02%) <br> Samsung Internet (0.02%)  | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Browsers_062019.pdf) |
 | May 2019 | **Chrome (57.75%)** <br> Safari (4.28%) <br> Internet Explorer (3.90%) <br> Firefox (2.98%) <br> Edge (2.05%) <br> Opera (0.14%) <br> Coc Coc (0.02%) <br> Playstation 4 (0.01%) <br> YaBroswer (0.01%) | **Safari (11.27%)** <br> Chrome (8.94%) <br> Samsung Internet (0.86%) <br> Safari (in-app) (0.36%) <br> Opera Mini (0.28%) <br> Android Webview (0.12%) <br> UC Browser (0.09%) <br> Firefox (0.06%) <br> Opera (0.04%) <br> Internet Explorer (0.03%) <br> Android Browser (0.01%) <br> Puffin (0.01%)| Safari (4.92%) <br> Chrome (0.89%) <br> Internet Explorer (0.79%) <br> Amazon Silk (0.11%) <br> Android Web View (0.04%)<br> Safari (in-app) (0.02%) <br> Samsung Internet (0.01%)  | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Browsers_052019.pdf) |
 | April 2019 | **Chrome (59.54%)** <br> Safari (5.17%) <br> Internet Explorer (4.10%) <br> Firefox (2.82%) <br> Edge (2.63%) <br> Opera (0.10%) | **Safari (11.67%)** <br> Chrome (6.42%) <br> Samsung Internet (0.80%) <br> Safari (in-app) (0.20%) <br> Android Webview (0.11%) <br> Firefox (0.09%) <br> Internet Explorer (0.03%) | Safari (4.90%) <br> Internet Explorer (0.63%) <br> Chrome (0.61%) <br> Amazon Silk (0.09%) <br> Samsung Internet (0.06%) <br> Android Web View (0.01%)<br> Safari (in-app) (0.01%)  | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Browsers_042019.pdf) |
