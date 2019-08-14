@@ -164,6 +164,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 **Month**|**Fiscal Year**|**Monthly**|
 :-----:|:-----:|:-----:|
+|Jul 2019|xls:83, csv:7|xls:7, csv:2|
 |Jun 2019|xls:80, csv:8|xls:20, csv:3|
 |May 2019|88|30|
 |Apr 2019|73|11|
@@ -177,6 +178,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Revenue
 **Month**|**CY**|**FY**|**Monthly**|**By Company**|**Native American, CY**|**Native American, FY**|**Onshore, CY**|**Onshore, FY**|**Offshore, CY**|**Offshore, FY**|**Other, CY**|**Other, FY**|
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+|Jul 2019|xls:69, csv:10|xls:50, csv:2|xls:25, csv:3|xls:16, csv:2|xls:6, csv:1|xls:5, csv:1|||||||
 |Jun 2019|xls:80, csv:3|xls:58, csv:5|xls:50, csv:4|xls:21, csv:2|xls:11, csv:2|xls:10, csv:2|||||||
 |May 2019|13|62|20|39|7|5|32||36||8||
 |Apr 2019||34|11|45|7|9|22||28||10||
@@ -190,6 +192,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Production
 **Month**|**Calendar Year**|**Fiscal Year**|**Monthly**|
 :-----:|:-----:|:-----:|:-----:|
+|Jul 2019|xls:61, csv:7|xls:37, csv:7|xls:26, csv:3|
 |Jun 2019|xls:70, csv:5|xls:46, csv:5|xls:30, csv:3|
 |May 2019|66|35|30|
 |Apr 2019|31|28|19|
@@ -201,10 +204,10 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 |Oct 2018|56|31||
 
 ### Other
-**Data**|**Oct 2018**|**Nov 2018**|**Dec 2018**|**Jan 2019**|**Feb 2019**|**Mar 2019**|**Apr 2019**|**May 2019**|**Jun 2019**
+**Data**|**Oct 2018**|**Nov 2018**|**Dec 2018**|**Jan 2019**|**Feb 2019**|**Mar 2019**|**Apr 2019**|**May 2019**|**Jun 2019**|**Jul 2019**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-Misc (LWCF, HPF, Reconciliation)|13|3|2|0|4|2||51|44
-Blog| | | | ||||113|14
+Misc (LWCF, HPF, Reconciliation)|13|3|2|0|4|2||51|44|54
+Blog| | | | ||||113|14|2
 
 # Behavior
 This mockup shows the scroll depth and next pages from the homepage, Explore Data page, and How It Works page.
