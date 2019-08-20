@@ -9,6 +9,7 @@ If you have a DAP account, you can use these links to import our user segments.
 
 | Segment | Notes | Link |
 | :------- | :----- | :---- |
+| All NRRD Users | Anyone who used our site. | https://analytics.google.com/analytics/web/template?uid=-W5xHZVNSZav4HM1xBw1xQ |
 | Academic Users | Used keywords like "university," "college," "school," and "education" instead of exact service providers and capped at 20 parameters | https://analytics.google.com/analytics/web/template?uid=qb2UyaffTMSmy0As4xv_7g |
 | DOI Users | | https://analytics.google.com/analytics/web/template?uid=GC7jD23pQV2-bD3-TotRAA |
 | Congressional Users | | https://analytics.google.com/analytics/web/template?uid=QQ3HkiX7Scen1QLuN3BWFg |
