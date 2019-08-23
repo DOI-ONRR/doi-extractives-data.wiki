@@ -23,13 +23,11 @@ In order to get `NewPerson` productively contributing to the NRRD website team, 
 - [ ] **Create a GitHub account that you can use for government work**  
 GitHub is a platform for collaborative web development. 
 
-  - [ ] Follow [18F’s setup instructions](https://handbook.18f.gov/github/#setup) to create a GitHub account, or link an existing account to your government work. 
+  - [ ] Follow [18F’s setup instructions](https://handbook.18f.gov/github/#setup) to create a GitHub account, or link an existing account to your government work. (Skip step #4)
 
   - [ ] Let the Product Manager know when your account has been created, and what your username is. Ask them to add you as a member or contributor to the project repository so that you can make contributions, and to add you to the ONRR GitHub organization.
 
   - [ ] Subscribe to the [doi-extractives-data repository](https://github.com/ONRR/doi-extractives-data) (through the [GitHub watch feature](https://help.github.com/articles/watching-and-unwatching-repositories/)) to get notifications of project activity.
-
-  - [ ] Ask the product manager to request you be given access for federalist.
 
 ## Get access to other project tools and services that the team uses to communicate
 
