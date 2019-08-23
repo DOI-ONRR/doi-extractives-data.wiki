@@ -21,9 +21,11 @@ We're in the process of migrating the style guide from Fractal to a React-based 
 * Ryan Johnson, Portland, OR — content strategist (joined October 2017)
 * Jeff Keene, DC — front-end developer (joined Feb 2018)
 * Mojo Nichols, DC — front-end developer (joined Jul 2019)
-* Shannon McHarg, Maine — UX Designer (joined April 2018)
+* Shannon McHarg, Maine — UX designer (joined April 2018)
 * Chris Mentasti, DC — subject matter expert, data liaison  
-* Edward Chang, DC — intern
+* Christine Brydges - UX intern (joined September 2019)
+* Alena Huang — UX intern (joined September 2019)
+* Annie Persson - UX intern (joined September 2019)
 * Judy Wilson, DC — executive sponsor, advocate (the site’s original product owner)
 
 ## Meetings
