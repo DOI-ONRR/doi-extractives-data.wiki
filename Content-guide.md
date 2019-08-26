@@ -97,8 +97,8 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 ### Links
 
-- Keep links as content rich as possible. Use descriptive links (see the [accessibility](#accessibility) section).
-- When a term with an acronym is hyperlinked (e.g., `Multi-Stakeholder Group (MSG)`), only the main term should be part of the hyperlink.
+- Keep links as content-rich as possible. Use descriptive links (see the [accessibility](#accessibility) section).
+- When a term with an acronym is linked (e.g., `Multi-Stakeholder Group (MSG)`), only the main term should be part of the link.
 
 ### Numbers
 
