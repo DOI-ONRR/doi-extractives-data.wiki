@@ -43,7 +43,7 @@ Select the “Public Repos Only” option when prompted to log in. We use ZenHub
 
 - [ ] Read about the current status of the project on the [homepage of the wiki](https://github.com/ONRR/doi-extractives-data/wiki/home)
 
-- [ ] `Buddy`: Add `NewPerson` to the [project team](https://github.com/ONRR/doi-extractives-data/wiki/Joining-the-Natural-Resources-Revenue-Data-project-team#current-project-team) list
+- [ ] `Buddy`: Add `NewPerson` to the [project team](https://github.com/ONRR/doi-extractives-data/wiki/Joining-the-Natural-Resources-Revenue-Data-project-team#current-project-team) and [humans.txt](https://github.com/ONRR/doi-extractives-data/blob/dev/humans.txt) lists.
 
 - [ ] Read the [Basics for making distributed work work](https://github.com/ONRR/doi-extractives-data/wiki/Basics-for-making-distributed-work-work)
 
@@ -84,7 +84,7 @@ GitHub is traditionally a development tool, not a design tool. It may take some 
     Markdown is a lightweight way of creating formatting for text. Using certain characters tells the text to render as headlines, bullets, etc. It will be helpful to know the basics of Markdown because GitHub uses it as the default syntax for writing issues (although they have recently implemented a WYSIWYG toolbar that helps!)
      * Try this [Markdown tutorial](https://www.markdowntutorial.com/)
 
-- [ ] **Get access to Adobe design tools so that you can access the design files if you need them**  
+- [ ] **Get access to Adobe and Axure design tools so that you can access the design files if you need them**  
 
 - [ ] Get access to the [NRRD Portal Google Drive](https://drive.google.com/drive/folders/1vkJJJjTFPrk-H_U8ch87eruDcqyiglj9)  @mcharg is the owner of the folder, but anyone on the team should be able to add you.
 
