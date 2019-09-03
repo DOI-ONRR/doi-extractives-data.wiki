@@ -34,6 +34,7 @@ October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|16|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| August 2019| 57 | case studies (3), blm (2), coal excise (2), reconciliation(2) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Searches_082019.pdf) | 
 | July 2019| 63 | gomesa (7), texas (3) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Searches_072019.pdf) | 
 Note: The site search broke when converting to Gatsby, so it went down on 4/15/19 and went back up on 7/11/2019.
 | April 2019| 67 | gomesa (4), oil (4), energy (3) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Searches_042019.pdf) | 
