@@ -45,7 +45,6 @@
 
 #### Data
 * [Data overview](Data-Types)
-* [Checklist for updating data files]
 * [Updating the data](Updating-the-Data)
 
 #### Archive
