@@ -14,5 +14,8 @@ If you have a DAP account, you can use these links to import our user segments.
 | DOI Users | | https://analytics.google.com/analytics/web/template?uid=GC7jD23pQV2-bD3-TotRAA |
 | Congressional Users | | https://analytics.google.com/analytics/web/template?uid=QQ3HkiX7Scen1QLuN3BWFg |
 | Other federal gov't agency users | | https://analytics.google.com/analytics/web/template?uid=TR19E6foQ-ajUntIRRYd2g |
-| Companies & NGOs | limited to the 20 companies with the largest number of users since we switched urls | https://analytics.google.com/analytics/web/template?uid=WI_LXwSuTn27Z_HGznI8iQ |
 | State & County Governments | used keywords like "state of," "county of," and "city of" instead of exact service providers and capped at 20 parameters | https://analytics.google.com/analytics/web/template?uid=Ix8Noco5R_O6XecRlc6yTw |
+| Industry companies | oil, gas, and other industry companies | https://analytics.google.com/analytics/web/template?uid=cWZRXbQMTGe-WDVg1Az17w |
+| Media companies | Companies that publish media | https://analytics.google.com/analytics/web/template?uid=qiZPW8k0SouXUR0A0ZeSBw |
+| NGOs | non-governmental organizations | https://analytics.google.com/analytics/web/template?uid=a21UaIlISiK5LZzj1cbvIw |
+| Other companies | Companies not classified in one of the above segments | https://analytics.google.com/analytics/web/template?uid=StHGCsMRRgCbfYQJC0jrgg |
