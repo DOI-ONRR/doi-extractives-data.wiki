@@ -1,10 +1,13 @@
-_Teams from 18F and the Office of Natural Resources Revenue drafted this new product framing document during January and February, 2018._
+_Teams from 18F and the Office of Natural Resources Revenue drafted this new product framing document during January and February, 2018. This has been further revised by ONRR in September 2019 to reflect user research findings._
 
 ## Problem statement
 
-The American people collectively own federal lands, waters, and the minerals beneath them. Transparency about how these resources are managed is crucial to public discourse and government accountability. However, data about public resources is underutilized because it often lacks contextual information or is presented in ways that aren't readily accessible or understandable to users.
+The people of the United States of America collectively own federal lands, waters, and the minerals beneath them. Those lands are administered by U.S. government agencies. The federal government is also the trustee for natural resource revenue from Native American and Alaska Native lands. 
 
-Given that federal land-use data and policy declarations often assume in-depth background knowledge and can be confusing for people who don't work in a related industry, the public relies on intermediaries, such as NGOs, journalists, and elected representatives to contextualize, interpret, and communicate the implications of land-use data. It’s critical these intermediaries are well-informed with reliable and properly contextualized data. 
+Transparency about how these resources are managed is crucial to public discourse and government accountability. However, data about public resources is underutilized because it’s often difficult to find, lacks contextual information, or is presented in ways that aren't readily accessible or understandable to users. 
+
+Because natural resources data can require specialized knowledge to interpret and understand, the public relies on intermediaries, such as NGOs, journalists, and elected representatives to contextualize, interpret, and communicate its meaning and implications. It’s critical these intermediaries are well informed with reliable and properly contextualized data.
+
 
 ## Our vision
 
@@ -14,6 +17,24 @@ We are informing policy debates and raising public awareness by building the def
 
 ## Key scenarios
 For more about what we know about our users from user research see our [user types](https://github.com/ONRR/doi-extractives-data/blob/research/research/00_UserTypes/00_UserTypes.md).
+
+### Question answerers
+1. A **congressional staffer** needs specific, accurate data on oil royalties and disbursements because they need to provide support for a proposed bill. They’re able to quickly and easily find data about how much oil was produced on federal land in their state, how much royalty revenue was generated, and how much their state got.
+2. An **external liaison** for ONRR frequently fields questions from the public and congress for things that could be answered on the site, such as how much money the Gulf of Mexico generated from GOMESA. They look in databases for the answer to the question first, but use the site to verify the answer or for things to which they can point the question asker on the site.
+3. A **BLM economist** uses our site to look up how much calendar year and monthly royalties and sales volume companies had to project future revenues and determine fair market values. 
+
+### Domain learners
+4. A **new county commissioner** in a western state with significant oil and gas production on federal land ran for office largely on a platform of government transparency and accountability and wants to know how extractive revenues from federal land are disbursed at the state and county level. Using the site, they are able to find out how much was disbursed to their county and state each month, which allows them to hold the state accountable, advocate for their constituents, and inform public debate about extractive industry in their county.
+5. A **tribal leader** is concerned about the layers of bureaucracy involved in tribal land governance and is working with the federal government to simplify the process for land-use authorization. They are able to find information on the tribal leasing process to inform their efforts.
+6. An **intergovernmental affairs analyst** in the Office of the Secretary routinely pulls data to inform their interactions with Interior stakeholders. They have only one week to generate a GOMESA disbursements data trend analysis to present to Gulf state elected officials. They are able to find detailed, up-to-date GOMESA raw data to use as the basis of the analysis.
+7. A **public affairs officer** from an oil company uses our website to get numbers to use in press releases about their company’s extractive activities and to do comparisons against other companies. They know the numbers are good to use because they come from a government site.
+
+### Agenda supporters
+8. An **analyst** for an NGO is concerned about  how public energy resources are used. They want to determine how much federal gas is vented and flared and whether the government is collecting revenues for that production. The analyst can easily find data that they trust for gas production on federal lands and how the gas produced was used. They also want to be able to pinpoint specific companies that have high flaring and venting volumes, so they can be held accountable.
+
+### Storytellers
+9. A **student of public policy** at a major university is writing an academic paper focusing on how public land management balances recreation, energy production, and conservation priorities. They are able to locate federal production volumes and locations on the NRRD site and are able to use that data to inform their points in the article about federal government land-use policy.
+10. A **journalist** at a major regional news outlet is writing a story about policy claims about energy production on public land. They’re able to find data about production trends and land use for extractive activities both at the national and state level and how those numbers tie to policy, which helps them back up their story with accurate numbers that haven’t been influenced by personal or political objectives.
 
 _Priority works this way: 1 = mission critical, 2 = valuable, 3 = nice to have_
 
