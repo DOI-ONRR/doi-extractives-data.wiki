@@ -3,33 +3,33 @@ This page is to track site analytics.
 ## Page Views & Users
 ![Users by type on a bar graph](https://github.com/ONRR/doi-extractives-data/blob/research/research/00_UserTypes/UsersByType_Metrics.PNG)
 
-**Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Academics**|**DOI Users**|**State and County**|**Other Fed Gov**|**Congressional**|**Companies**|**Report**
-:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-August 2019|18,489|5,016|4,130|407|243|106|73|36|81|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_082019.pdf)
-July 2019|16,977|4,387|3,502|148|195|78|101|100|89|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_072019.pdf)
-June 2019|17,938|4,519|3,565|290|201|84|77|74|86|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_062019.pdf)
-May 2019|30,773|9,814|8,474|1,911|224|218|178|72|130|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_052019.pdf)
-April 2019|29,237|8,497|6,935|1,463|246|254|101|76|133|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_042019.pdf)
-March 2019|26,107|7,753|6,396|1,174|208|477|172|56|112|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_032019.pdf)
-February 2019|22,090|6,344|5,273|1,006|204|153|77|37|69|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_022019.pdf)
-January 2019|19,307|6,087|5,389|1,077|49|220|43|39|95|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_012019.pdf)
-December 2018|14,867|4,434|3,730|714|98|89|36|36|55|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_122018.pdf)
-November 2018|20,899|6,079|4,934|1,031|236|135|35|47|88|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_112018.pdf)
-October 2018|21,839|6,549|5,278|945|166|148|59|43|95|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_102018.pdf)
-**FY 2018 Totals**|**135,963**|**32,144**|**24,739**|**3,519**|**1,776**|**700**|**452**|**369**|**484**| 
-September 2018|15,774|4,690|3,962|671|163|90|48|54|53|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_092018.pdf)
-August 2018|12,452|3,158|2,482|281|168|64|46|35|53| 
-July 2018|14,187|2,768|1,910|102|195|32|40|59|44| 
-June 2018|12,211|2,693|2,078|188|141|63|44|38|39| 
-May 2018|17,029|4,286|3,571|776|175|94|26|19|43| 
-April 2018|15,260|3,303|2,503|443|122|77|20|35|50| 
-March 2018|14,108|2,882|2,163|370|185|46|53|35|47| 
-February 2018|12,864|2,387|1,773|239|142|64|46|32|41| 
-January 2018|8,786|1,620|1,182|97|129|70|32|16|29| 
-December 2017|4,864|1,397|961|63|122|28|36|8|28| 
-November 2017 (NRRD)|4,201|1,191|870|44|45|39|27|20|21| 
-November 2017 (useiti)|1,276|656|482|43|58|12|13|5|20| 
-October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|16| 
+**Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Academics**|**DOI Users**|**State and County**|**Other Fed Gov**|**Congressional**|**Industry**|**NGOs**|**Media Companies**|**Other Companies**|**Report**
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+August 2019|18,489|5,016|4,130|407|243|106|73|36|21|12|3|84|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_082019.pdf)
+July 2019|16,977|4,387|3,502|148|195|78|101|100|32|10|13|79|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_072019.pdf)
+June 2019|17,938|4,519|3,565|290|201|84|77|74|29|10|6|73|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_062019.pdf)
+May 2019|30,773|9,814|8,474|1,911|224|218|178|72|49|19|13|130|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_052019.pdf)
+April 2019|29,237|8,497|6,935|1,463|246|254|101|76|36|13|7|136|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_042019.pdf)
+March 2019|26,107|7,753|6,396|1,174|208|477|172|56|46|19|12|90|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_032019.pdf)
+February 2019|22,090|6,344|5,273|1,006|204|153|77|37|50|14|8|83|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_022019.pdf)
+January 2019|19,307|6,087|5,389|1,077|49|220|43|39|45|15|11|93|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_012019.pdf)
+December 2018|14,867|4,434|3,730|714|98|89|36|36|31|11|7|57|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_122018.pdf)
+November 2018|20,899|6,079|4,934|1,031|236|135|35|47|26|24|9|78|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_112018.pdf)
+October 2018|21,839|6,549|5,278|945|166|148|59|43|51|10|6|77|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_102018.pdf)
+**FY 2018 Totals**|**135,963**|**32,144**|**24,739**|**3,519**|**1,776**|**700**|**452**|**369**|**270**|**98**|**61**|**313**| 
+September 2018|15,774|4,690|3,962|671|163|90|48|54|30|12|7|35|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_092018.pdf)
+August 2018|12,452|3,158|2,482|281|168|64|46|35|28|10|5|40| 
+July 2018|14,187|2,768|1,910|102|195|32|40|59|12|4|3|25| 
+June 2018|12,211|2,693|2,078|188|141|63|44|38|23|13|4|29| 
+May 2018|17,029|4,286|3,571|776|175|94|26|19|22|4|7|46| 
+April 2018|15,260|3,303|2,503|443|122|77|20|35|26|11|10|38| 
+March 2018|14,108|2,882|2,163|370|185|46|53|35|23|7|7|26| 
+February 2018|12,864|2,387|1,773|239|142|64|46|32|22|9|7|18| 
+January 2018|8,786|1,620|1,182|97|129|70|32|16|19|6|1|14| 
+December 2017|4,864|1,397|961|63|122|28|36|8|18|7|3|9| 
+November 2017 (NRRD)|4,201|1,191|870|44|45|39|27|20|14|8|2|11| 
+November 2017 (useiti)|1,276|656|482|43|58|12|13|5|20|5|2|11| 
+October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|13|2|3|11| 
 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
