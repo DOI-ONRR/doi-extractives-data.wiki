@@ -36,6 +36,8 @@ October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|13|2|3|11|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| **FY 2019 Totals**| **1,087** | **gomesa (47), oil (26), energy (19), coal (14), natural resources (13)** | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Searches_FY2019.pdf) | 
+| September 2019| 88 | royalties (2), texas (2), utah (2), washakie wyoming (2) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Searches_092019.pdf) | 
 | August 2019| 57 | case studies (3), blm (2), coal excise (2), reconciliation(2) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Searches_082019.pdf) | 
 | July 2019| 63 | gomesa (7), texas (3) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Searches_072019.pdf) | 
 Note: The site search broke when converting to Gatsby, so it went down on 4/15/19 and went back up on 7/11/2019.
