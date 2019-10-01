@@ -9,7 +9,7 @@ production | [master](https://github.com/onrr/doi-extractives-data/tree/master/)
 
 
 ## Other branches
-Generally speaking, you can preview any branch on Federalist by replacing `branch-name` with your branch in this URL:
+Generally speaking, you can preview any branch on Federalist by replacing `BRANCH_NAME` with your branch in this URL:
 
 ```
 https://federalist-proxy.app.cloud.gov/preview/onrr/doi-extractives-data/BRANCH_NAME/
