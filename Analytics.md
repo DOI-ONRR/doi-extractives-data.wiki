@@ -63,8 +63,13 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 | November 2017 (useiti)| 1 | rins (1) |  |
 | October 2017 (useiti)| 52 | "other revenues" (2), disbursement (2), drilling permits (2), EIA (2) |  |
 
+## Landing Pages 
+| Month | Top Landing Pages | Sessions | Report |
+| :----- | :---------------- | :-------- | :------ |
+| **FY 2019 Totals**| [Homepage](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br> [Explore data](https://revenuedata.doi.gov/explore/)  | 9,965 (11.63%) <br> 6.374 (7.44%)<br> 3,798 (4.43%) |[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/LandingPages_FY2019.pdf) |
+
 ## Referring Pages
-| Month | Top Landing Pages | Sessions | Sources | Report |
+| Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
 | **FY 2019 Totals**| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Texas](https://revenuedata.doi.gov/explore/tx) <br> [Explore data](https://revenuedata.doi.gov/explore/)   | 4,964 <br> 2,789 <br> 2,512| Google <br> Google <br> onrr.gov| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/ReferringPages_FY2019.pdf) |
 | September 2019| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Texas](https://revenuedata.doi.gov/explore/tx) <br> [Homepage](https://revenuedata.doi.gov/)   | 954 <br> 548 <br> 211 | Google <br> Google <br> Google| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/ReferringPages_092019.pdf) |
