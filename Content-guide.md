@@ -10,6 +10,7 @@
     + [Hyperlinks](#hyperlinks)
     + [Numbers](#numbers)
     + [Punctuation](#punctuation)
+    + [Subscript and superscript](#subscript-and-superscript)
 - [Specific words and phrases](#specific-words-and-phrases)
     + [Company names](#company-names)
 - [Glossary terms in markdown](#glossary-terms) 
