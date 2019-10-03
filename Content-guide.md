@@ -89,6 +89,9 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 - Use p. for page numbers, not pg.
 - Use Ibid. to indicate that a reference is the same as the prior note.
 
+### Subscript and superscript
+- Use `<sub>` and `<sup>` tags for subscript and superscript when possible (e.g., **CO<sub>2</sub>**) _except_ when writing data documentation. In that case, represent the format the same way it's presented in the data (e.g., CO2).
+
 ### Glossary items
 
 - Balance the user benefit of using multiple glossary terms with the overall readability of the text. In other words, multiple glossary terms in a paragraph may make that paragraph more difficult to read, as the pattern adds an underline and icon for each instance.
