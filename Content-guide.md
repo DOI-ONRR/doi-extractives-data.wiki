@@ -54,7 +54,7 @@
   - oil
   - natural gas
 
-### About ordered lists
+#### About ordered lists
 Much of the content on the site is in [markdown](https://www.markdownguide.org/). Markdown will auto-generate your ordered list (1, 2, 3...) when you list them each starting with 1. For example:
 
 ```
@@ -89,9 +89,6 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 - Use p. for page numbers, not pg.
 - Use Ibid. to indicate that a reference is the same as the prior note.
 
-### Subscript and superscript
-- Use `<sub>` and `<sup>` tags for subscript and superscript when possible (e.g., **CO<sub>2</sub>**) _except_ when writing data documentation. In that case, represent the format the same way it's presented in the data (e.g., CO2).
-
 ### Glossary items
 
 - Balance the user benefit of using multiple glossary terms with the overall readability of the text. In other words, multiple glossary terms in a paragraph may make that paragraph more difficult to read, as the pattern adds an underline and icon for each instance.
@@ -118,6 +115,10 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 - Avoid using ampersands and slashes. Only use an ampersand when it is part of a proper noun or official name.  
 - Add a single space after each period.
 - Punctuate imperative sentences (e.g., 'Help us improve this website.'), _unless_ the imperative sentence is a call-to-action link ('Learn more about this thing →'). Punctuation on imperative links can appear stylistically messy and be [perceived as unnecessarily demanding or rude](https://newrepublic.com/article/115726/period-our-simplest-punctuation-mark-has-become-sign-anger) by users.
+
+### Subscript and superscript
+
+- Use `<sub>` and `<sup>` tags for subscript and superscript when possible (e.g., **CO<sub>2</sub>**) _except_ when writing data documentation. In that case, represent the format the same way it's presented in the data (e.g., CO2).
 
 ## Specific words and phrases
 
