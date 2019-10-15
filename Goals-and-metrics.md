@@ -1,3 +1,6 @@
+- [Goals and metrics for Natural Resources Revenue Data](#what-does-success-look-like-for-nrrd)
+- [Goals and metrics for our team's blog](#what-does-success-look-like-for-our-blog)
+
 ## What does success look like for NRRD?
 _Goals and metrics_
 
