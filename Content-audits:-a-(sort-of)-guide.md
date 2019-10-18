@@ -8,7 +8,7 @@ _However_, routine content audits are crucial to a successful content strategy. 
 
 ### Your content is a _process_
 
-It may help to think of your content as a _process_, not as a series of static words and objects. In his book _The Tyranny of Words_, Stuart Chase illustrates this with the word “apple”:
+It may help to think of your content as a _process_, not as a series of static words and objects. In his book _The Tyranny of Words_, Stuart Chase illustrates this idea with the word “apple”:
 
 > At the verbal level, it is labeled “apple,” and may be described by various characteristics—round, red, juicy, containing seeds, and so on. At a higher level of abstraction, we may class it as a fruit, higher still as a food. At this point, we are a long way from the event. The objective apple in December may be an appetizing thing. Not so in the following May, when it has become a brown and rotted splash. The “apple,” then, is obviously a process, not a static object.
 
