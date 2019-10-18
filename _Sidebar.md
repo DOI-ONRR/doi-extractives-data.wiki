@@ -23,7 +23,7 @@
 * [NRRD-flavored Markdown](NRRD-flavored-markdown)
 * [Information architecture](Sitemap)
 * [Publishing a blog post](Publishing-a-blog-post)
-* [Content audits: a (sort-of) guide](Content-audits:-a-(sort-of)-guide)
+* [Content audits: a (sort-of) guide](Content-audits%3A-a-%28sort-of%29-guide)
 
 #### Design & user research processes
 * [User centered design process](User-Centered-Design-Process)
