@@ -69,7 +69,7 @@ You’ll want to consider audit categories that enable you to (1) measure or oth
 
 Generally, content audits are time-intensive exercises, so you’ll want to try to anticipate what might be useful to capture. For instance, are you soon going to be migrating your site to a new content management system? Try to think about what you might want to capture about the current state of the content that might make that transition easier or better. Sometimes it’s useful to consult with developers, product managers, and other team members to get their input.
 
-### Row and columns
+### Rows and columns
 
 You’ve probably guessed it by now, but most content audits are in the form of a spread sheet. There are several advantages to the format, including the aforementioned sorting capability. Pick a format that works for you, but keep in mind that others may need to access and interpret the results of your audit. Pick a format that can be shared with and understood by others.
 
