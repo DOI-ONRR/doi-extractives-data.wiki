@@ -166,5 +166,5 @@ Disbursements Monthly (monthly_disbursements)
 Disbursements Fiscal Year (disbursements)	
 - [ ] Homepage: FY bar chart
 - [ ] Explore data: by recipient table
-- [ ] State and offshore pages disbursements
+- [ ] State pages disbursements
 - [ ] Download: xls and csv files updated with correct dates and file size"
