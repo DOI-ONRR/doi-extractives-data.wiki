@@ -19,7 +19,7 @@
 * [User research plans & findings](https://github.com/ONRR/doi-extractives-data/tree/research/research)
 
 #### Writing & content management
-* [Content guide](Content-guide)
+* [Content style guide](Content-guide)
 * [NRRD-flavored Markdown](NRRD-flavored-markdown)
 * [Information architecture](Sitemap)
 * [Publishing a blog post](Publishing-a-blog-post)
