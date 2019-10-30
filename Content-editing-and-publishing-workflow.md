@@ -104,9 +104,9 @@ Oof.
 
 JSX is cool because it allows you to add logic to your content. **Your content is smart now.** It's a powerful tool for content designers 💪.
 
-I'm not going to lie: it can be difficult to find the content you need to edit in JSX. I advise you simply search for part of the string of content you need to edit. For example, if you needed to edit something in the above JSX block, you could open the codebase in your text editor and search for it. In this case, I would search for a string that doesn't contain a data point, since that's likely plugged in with a variable ("Revenue from federal land resulted in"). If you have a decent text editor, it should narrow your search.
+I'm not going to lie: it can be difficult to find the content you need to edit in JSX. I advise you to simply search for part of the string of content you need to edit. For example, if you needed to edit something in the above JSX block, you could open the codebase in your text editor and search for it. In this case, I would search for a string that doesn't contain a data point, since that's likely plugged in with a variable ("Revenue from federal land resulted in"). If you have a decent text editor, it should narrow your search.
 
-If you feel like unnecessarily ~~torturing~~ entertaining yourself, you can look through `src-->components` and track down your relevant JSX among the React components.
+If you feel like unnecessarily ~~torturing~~ entertaining yourself, you can [read this intro to JSX](https://reactjs.org/docs/introducing-jsx.html) and look through `src-->components` in our repo to track down the relevant JSX among the React components.
 
 <details>
 <summary>Gotcha</summary>
