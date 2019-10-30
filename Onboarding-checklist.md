@@ -31,8 +31,10 @@ GitHub is a platform for collaborative web development.
 
 ## Get access to other project tools and services that the team uses to communicate
 
-- [ ] `Buddy`: **Ask the 18F team PM to invite `NewPerson` to the #nrrd-partners slack channel**
-  - [ ] `NewPerson`: Accept the slack invitation via email, and set up your Slack account with 2-factor authentication. Set up your profile with your name, location, and any other information you wish to provide.
+- [ ] <strike>`Buddy`: **Ask the 18F team PM to invite `NewPerson` to the #nrrd-partners slack channel**</strike>
+  - [ ] <strike>`NewPerson`: Accept the slack invitation via email, and set up your Slack account with 2-factor authentication. Set up your profile with your name, location, and any other information you wish to provide.</strike>
+
+_We're losing access to the 18F Slack channel._
 
 - [ ] **Log in to [ZenHub](https://app.zenhub.com/workspaces/nrrd-portal-5464fa79c3cc8d7f4c384eaf/board?repos=21627244&showPRs=false&showPipelineDescriptions=false) with your GitHub account so that you can view the project planning board**  
 Select the “Public Repos Only” option when prompted to log in. We use ZenHub as a project management tool to track tasks. ZenHub connects to GitHub and displays the issues from the the project’s repository in columns that show its progress—Unprioritized, Product Backlog, Sprint Backlog, In Progress, Awaiting Review, or Done.
