@@ -67,8 +67,8 @@ Simple, right? Which probably means there's a gotcha...
 <summary>Gotcha</summary>
 <p>The syntax assumes:</p>
 <ol>
-<li>The term is in the glossary data file (we'll talk more about that in a minute)</li>
-<li>The form and tense of the word in your markdown matches the form and tense of the word in the glossary terms data file</li>
+<li>The term is in the glossary data file (we'll talk more about that in a minute).</li>
+<li>The form and tense of the word in your markdown matches the form and tense of the word in the glossary terms data file.</li>
 </ol>
 
 <p>If your using a variant of the word in your content (it doesn't match the term in the glossary data file), you can pass the term in with the attribute `termKey`:</p>
