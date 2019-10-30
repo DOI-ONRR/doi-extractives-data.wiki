@@ -12,7 +12,9 @@ The United States withdrew from EITI in November 2017, but DOI & ONRR remain str
 
 ### Current status
 
-We're constantly working to improve the site, based on feedback from users and contributors. We have a small team dedicated to the work, and we're always seeking input from current and potential users.
+Our [product framing](https://github.com/ONRR/doi-extractives-data/wiki/Product-framing) and [user-centered design process](https://github.com/ONRR/doi-extractives-data/wiki/User-Centered-Design-Process) guide our work.
+
+We're constantly working to improve the site, based on feedback from users and contributors. We have a [small team dedicated to the work](https://github.com/ONRR/doi-extractives-data/blob/dev/humans.txt), and we're always seeking input from current and potential users.
 
 You can track our overall development and design progress by viewing [open issues](https://github.com/ONRR/doi-extractives-data/issues). We archive what we learn from each usability sprint in the [research branch of this repo](https://github.com/ONRR/doi-extractives-data/tree/research/research). Any memos on broader user experience research will be in that research folder as well.
 
