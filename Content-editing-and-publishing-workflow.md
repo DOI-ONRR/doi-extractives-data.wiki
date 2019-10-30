@@ -1,0 +1,62 @@
+# Content editing and publishing workflow
+
+So you’re helping out with some content on [Natural Resources Revenue Data](https://revenuedata.doi.gov/) (yep, that’s NRRD for short 🤓). Awesome! We’re grateful for your contributions.
+
+Let’s get into it. Our team has two primary content leaders: our content strategist, and our product manager. These two team members make the final decisions about content changes or additions. But don’t worry; they’re really nice and super collaborative.
+
+Content on NRRD is managed (mostly) in 3 formats in our [GitHub repository](https://github.com/ONRR/doi-extractives-data):
+
+- Markdown (may include HTML and CSS)
+- JSX
+- YAML
+
+I tried to warn you! We aren’t called NRRD for nuthin’. But don’t worry; it’s no big deal. Before we get into the details about _how_ to manage content in these formats, let’s talk about _when_ to manage content.
+
+## When to add or change content
+
+I feel for you. You just completed a [content audit](https://github.com/ONRR/doi-extractives-data/wiki/Content-audits%3A-a-%28sort-of%29-guide), and now you have a bunch of stuff to update, augment, or otherwise edit. 
+
+Or perhaps someone in leadership called and told you to add a photo of their cat to their bio.
+
+Or maybe you just completed a usability testing session, and you found out the way you phrase something is completely different than the way your users phrase it.
+
+Or maybe you’re building a new feature, and you simply need to draft new copy for it.
+
+The point is, there are many, many reasons for changing and adding content (not the least of which is that [content is a process](https://github.com/ONRR/doi-extractives-data/wiki/Content-audits%3A-a-%28sort-of%29-guide#your-content-is-a-process)). But you do need to find a way to manage how you approach content updates, so you don’t get overwhelmed.
+
+I like to do an annual content audit (see above) to evaluate our stuff and make decisions about what to tackle first. If you’re super lucky, you’ll have nothing to update. But I’ll bet you’re not lucky.
+
+It’s important to remember that your content is _alive_. Or rather, the perception of your content is alive. To understand this idea more fully, I suggest you read Stuart Chase’s _The Tyranny of Words_ and Abby Covert’s _How to Make Sense of Any Mess_. I’ll wait. JK.
+
+The point is, if you’re paying attention to current events, your users, and (especially) your content, you’ll know when to dig in.
+
+## How to add or change content
+
+Now for the fun part. As I mentioned, our content lives in big, beautiful, _coded_ houses. Or apartments. Or components. Whatever.
+
+We manage content this way for no particular reason, other than we haven’t had time to build a proper content management system. But you know what: content management systems are a cheat. You’re a true content person. Someone who likes to build their content sculpture out of the raw material of the web. You’re a digital pioneer, and a brave one at that.
+
+And now, the materials we work with...
+
+### Markdown
+
+It’s the best. Markdown is very cool. You get to structure your content with the simplified, almost-raw-material of the web. It’s very exciting. Plus, it’s super portable. You can migrate content in markdown easily, and then build a new site around it (if you want).
+
+I’m not going to teach you how to write in markdown…[you can learn markdown here](https://www.markdowntutorial.com).
+
+Much of our supporting content, such as that found in [How it works](https://revenuedata.doi.gov/how-it-works/) and [Downloads](https://revenuedata.doi.gov/downloads/), is in markdown format. In the repo directory, you’ll find it at `src-->markdown`. 
+
+Most of the markdown filenames should be self-explanatory, and the landing pages for each section are (usually) named `default.md`. For example, if you want to edit the [How it works landing page](https://revenuedata.doi.gov/how-it-works/), you’ll find it at `src-->markdown-->how-it-works-->default.md`.
+
+<details>
+<summary>Gotcha</summary>
+<p>Markdown can accept HTML, so some pages, mostly those that have special styling or functional requirements, may be formatted with a hybrid of markdown and HTML. This is a useful approach to extend markdown, or if you have special requirements for your content layout that markdown can’t support.</p>
+
+<p>Don’t be scared if you open a markdown file and see HTML. It’s going to be okay! You’ve got this! <a href=" https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML"> Just brush up for a minute.</a></p>
+</details>
+
+#### React components in markdownlandia
+
+You'll probably want include a [React component](https://www.gatsbyjs.org/docs/building-with-components/) in your markdown from time to time. The most 
+
+### JSX
