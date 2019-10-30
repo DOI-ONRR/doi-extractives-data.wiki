@@ -144,7 +144,7 @@ This is how we add metadata to markdown files, and it allows you to do some cool
 
 #### Glossary data file
 
-We also use YAML for some data files, including our glossary terms and definitions. Excavate it at `src-->data-->terms.yml` (at present, you'll see loads of other `yml` files here from previous versions of the site. Just ignore them.)
+We also use YAML for some data files, including our glossary terms and definitions. Excavate it at `src-->data-->terms.yml` (at present, you'll see loads of other `yml` files here from previous versions of the site. Just ignore them.).
 
 Here's a sample from the glossary terms data file:
 
