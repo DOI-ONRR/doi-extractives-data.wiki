@@ -1,5 +1,3 @@
-# Content editing and publishing workflow
-
 So you’re helping out with some content on [Natural Resources Revenue Data](https://revenuedata.doi.gov/) (yep, that’s NRRD for short 🤓). Awesome! We’re grateful for your contributions.
 
 Let’s get into it. Our team has two primary content leaders: our content strategist, and our product manager. These two team members make the final decisions about content changes or additions. But don’t worry; they’re really nice and super collaborative.
@@ -79,7 +77,41 @@ Simple, right? Which probably means there's a gotcha...
 
 </details>
 
-
-
-
 ### JSX
+
+Developers seem to love JSX. Content managers...not so much.
+
+Let's find out why...
+
+```
+const StateDisbursementsSummary = props => {
+    const usStateDisbursements = FederalDisbursements(props.stateId,props.data);
+    const stateName=props.stateName;
+    const maxYear=usStateDisbursements.All.MaxYear
+    const allDisbursements = (usStateDisbursements && usStateDisbursements.All.All) ? usStateDisbursements.All.All[maxYear] : 0
+    
+    return (
+	    <div>
+	    { allDisbursements > 0 && <p>Revenue from federal land resulted in <strong> {utils.formatToDollarInt(allDisbursements)}</strong> disbursed from the federal government to {stateName} in {maxYear}.</p> }
+
+      { (allDisbursements == null || allDisbursements == 0 ) && <p>No disbursements were reported for {stateName} in {maxYear}, probably because there was no revenue from production on federal land.</p> }
+	    </div>
+  )
+}
+```
+
+Oof.
+
+JSX is cool because it allows you to add logic to your content. **Your content is smart now.** It's a powerful tool for content designers 💪.
+
+I'm not going to lie: it can be difficult to find the content you need to edit in JSX. I advise you simply search for part of the string of content you need to edit. For example, if you needed to edit something in the above JSX block, you could open the codebase in your text editor and search for it. In this case, I would search for a string that doesn't contain a data point, since that's likely plugged in with a variable ("Revenue from federal land resulted in"). If you have a decent text editor, it should narrow your search.
+
+If you feel like unnecessarily ~~torturing~~ entertaining yourself, you can look through `src-->components` and track down your relevant JSX among the React components.
+
+<details>
+<summary>Gotcha</summary>
+<p>If you're not a developer, and if you're reading this I assume you're not, you can do some damage in these `.js` files. Always flag a developer to review your pull request before merging and edit to a React component.</p>
+</details>
+
+
+
