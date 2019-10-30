@@ -113,5 +113,61 @@ If you feel like unnecessarily ~~torturing~~ entertaining yourself, you can look
 <p>If you're not a developer, and if you're reading this I assume you're not, you can do some damage in these `.js` files. Always flag a developer to review your pull request before merging and edit to a React component.</p>
 </details>
 
+### YAML
+
+YAML is silly. No, really! YAML stands for "YAML Ain't Markup Language." See?
+
+But it's powerful silly stuff. You'll see it in the [front matter of markdown files](https://www.gatsbyjs.org/docs/adding-markdown-pages/#frontmatter-for-metadata-in-markdown-files). It looks like this:
+
+```
+---
+title: Gulf of Mexico Energy Security Act (GOMESA) | How It Works
+layout: content
+permalink: /how-it-works/gomesa/
+tag:
+- How it works
+- Gulf of Mexico
+- Federal laws
+- Regulations
+- GOMESA
+- Land and Water Conservation Fund
+- Revenue
+- Disbursements
+- Alabama
+- Louisiana
+- Mississippi
+- Texas
+---
+```
+
+This is how we add metadata to markdown files, and it allows you to do some cool stuff. For instance, we could use the tags to generate a page listing everything related to a particular subject, such as "GOMESA".
+
+#### Glossary data file
+
+We also use YAML for some data files, including our glossary terms and definitions. Excavate it at `src-->data-->terms.yml` (at present, you'll see loads of other `yml` files here from previous versions of the site. Just ignore them.)
+
+Here's a sample from the glossary terms data file:
+
+```
+- name: "8(g)"
+  definition: "The 8(g) zone is the offshore region within three miles of a state shoreline. A portion (27%) of revenue from production in the 8(g) zone is distributed to the respective states that border the zone. The 8(g) zone is named for the section within the Outer Continental Shelf Lands Act that designates it."
+- name: "Abandoned mine land fee"
+  definition: "A fee for current day coal production that funds reclamation of mines abandoned before 1977."
+- name: "Accounting year"
+  definition: "This data is based on transactions that were reported to and accepted into ONRR’s financial system in a given a year. Since companies are allowed to adjust and correct data up to seven years after a transaction takes place, accounting year data can include corrections for sales that took place in previous years. This data is most useful when analyzing dollars ONRR collected and disbursed in a given year."
+```
+
+I think YAML is cool because it focuses on _human readable_ serialized data. It's quite lovely, if you care about content, but you're also a nerd.
+
+Just as with markdown and JSX, I'm not going to teach you how to format YAML here. You can [learn about YAML on this nerdy website](https://yaml.org/). Spoiler: pay attention to your indents and [quotes](https://practicaltypography.com/straight-and-curly-quotes.html). For instance, since key-value data pairs in YAML are separated by a colon, you'll need to wrap your value in quotes if it contains a colon. Lost? Here's an example:
+
+```
+- name: A thing I'm defining
+  definition: "This definition has a colon introducing more stuff: so I need to use quotes around it so YAML doesn't get 
+  angry."
+```
+
+
+
 
 
