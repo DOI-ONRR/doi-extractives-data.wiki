@@ -52,11 +52,34 @@ Most of the markdown filenames should be self-explanatory, and the landing pages
 <summary>Gotcha</summary>
 <p>Markdown can accept HTML, so some pages, mostly those that have special styling or functional requirements, may be formatted with a hybrid of markdown and HTML. This is a useful approach to extend markdown, or if you have special requirements for your content layout that markdown can’t support.</p>
 
-<p>Don’t be scared if you open a markdown file and see HTML. It’s going to be okay! You’ve got this! <a href=" https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML"> Just brush up for a minute.</a></p>
+<p>Don’t be scared if you open a markdown file and see HTML. It’s going to be okay! You’ve got this! <a href=" https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML"> Just brush up for a minute.</a> 😉</p>
 </details>
 
 #### React components in markdownlandia
 
-You'll probably want include a [React component](https://www.gatsbyjs.org/docs/building-with-components/) in your markdown from time to time. The most 
+You'll probably want include a [React component](https://www.gatsbyjs.org/docs/building-with-components/) in your markdown from time to time. For example, you may want to define terms with NRRD's glossary feature.
+
+The way we do this now is imperfect (but don't worry about that). [We're looking at an alternative using MDX](https://www.gatsbyjs.org/docs/mdx/), but in the meantime, here's the format:
+
+`<glossary-term>bonus</glossary-term>`
+
+Simple, right? Which probably means there's a gotcha...
+
+<details>
+<summary>Gotcha</summary>
+<p>The syntax assumes:</p>
+<ol>
+<li>The term is in the glossary data file (we'll talk more about that in a minute)</li>
+<li>The form and tense of the word in your markdown matches the form and tense of the word in the glossary terms data file</li>
+</ol>
+
+<p>If your using a variant of the word in your content (it doesn't match the term in the glossary data file), you can pass the term in with the attribute `termKey`:</p>
+
+`<glossary-term termKey="bonus">bonuses</glossary-term>`
+
+</details>
+
+
+
 
 ### JSX
