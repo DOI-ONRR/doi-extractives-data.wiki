@@ -21,7 +21,6 @@
 #### Writing & content management
 * [Content style guide](Content-guide)
 * [NRRD-flavored Markdown](NRRD-flavored-markdown)
-* [Information architecture](Sitemap)
 * [Publishing a blog post](Publishing-a-blog-post)
 * [Content audits: a (sort-of) guide](Content-audits%3A-a-%28sort-of%29-guide)
 
@@ -65,3 +64,4 @@
 * [Outcomes workshop (2017)](Outcomes-workshop)
 * [Transition goals (2018)](Transition-goals)
 * [Product management training (2018)](Product-management-training)
+* [Information architecture](Sitemap)
