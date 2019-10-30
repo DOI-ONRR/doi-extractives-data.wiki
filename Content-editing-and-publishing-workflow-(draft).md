@@ -1,6 +1,6 @@
 So you’re helping out with some content on [Natural Resources Revenue Data](https://revenuedata.doi.gov/) (yep, that’s NRRD for short 🤓). Awesome! We’re grateful for your contributions.
 
-Let’s get into it. Our team has two primary content leaders: our content strategist, and our product manager. These two team members make the final decisions about content changes or additions. But don’t worry; they’re really nice and super collaborative.
+Let’s get into it. Our team has two primary content leaders: our content strategist and our product manager. These two team members make the final decisions about content changes or additions. But don’t worry; they’re really nice and super collaborative.
 
 Content on NRRD is managed (mostly) in 3 formats in our [GitHub repository](https://github.com/ONRR/doi-extractives-data):
 
