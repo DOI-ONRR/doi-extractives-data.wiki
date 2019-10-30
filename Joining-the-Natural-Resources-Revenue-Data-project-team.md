@@ -12,22 +12,9 @@ Contains design documentation and components for the website. The design buildin
 
 We're in the process of migrating the style guide from Fractal to a React-based pattern library.
 
-## Current project team
+## Project team
 
-### ONRR
-* Jennifer Malcolm, DC — product manager
-* Maroya Faied, Denver, CO — subject matter expert, data liaison
-* Lindsay Goldstein, Palm Springs, CA – subject matter expert, program analyst
-* Ryan Johnson, Portland, OR — content strategist (joined October 2017)
-* Jeff Keene, DC — front-end developer (joined February 2018)
-* Mojo Nichols, DC — front-end developer (joined July 2019)
-* Jerome Louis, Denver, CO — front-end developer (joined September 2019)
-* Shannon McHarg, Maine — UX designer (joined April 2018)
-* Chris Mentasti, DC — subject matter expert, data liaison  
-* Christine Brydges, Boston, MA — UX intern (joined September 2019)
-* Alena Huang, South Bend, IN — UX intern (joined September 2019)
-* Annie Persson, Denver, CO - UX intern (joined September 2019)
-* Judy Wilson, DC — executive sponsor, advocate (the site’s original product owner)
+- [Current and past team members and contributors](https://github.com/ONRR/doi-extractives-data/blob/dev/humans.txt).
 
 ## Meetings
 The regular cadence of sprint activities. Each meeting has a video call link in the calendar event. The product manager will invite you to each.
