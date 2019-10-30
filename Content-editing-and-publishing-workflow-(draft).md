@@ -110,7 +110,7 @@ If you feel like unnecessarily ~~torturing~~ entertaining yourself, you can [rea
 
 <details>
 <summary>Gotcha</summary>
-If you're not a developer, and if you're reading this I assume you're not, you can do some damage in these `.js` files. Always flag a developer to review your pull request before merging and edit to a React component.
+If you're not a developer, and if you're reading this I assume you're not, you can do some damage in these .js files. Always flag a developer to review your pull request before merging an edit to a React component.
 </details>
 
 ### YAML
