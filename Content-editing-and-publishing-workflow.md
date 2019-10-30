@@ -157,7 +157,7 @@ Here's a sample from the glossary terms data file:
   definition: "This data is based on transactions that were reported to and accepted into ONRR’s financial system in a given a year. Since companies are allowed to adjust and correct data up to seven years after a transaction takes place, accounting year data can include corrections for sales that took place in previous years. This data is most useful when analyzing dollars ONRR collected and disbursed in a given year."
 ```
 
-I think YAML is cool because it focuses on _human readable_ serialized data. It's quite lovely, if you care about content, but you're also a nerd.
+I think YAML is cool because it focuses on _human readable_ serialized data. It's quite lovely, if you're a word nerd, but you're also...just a nerd.
 
 Just as with markdown and JSX, I'm not going to teach you how to format YAML here. You can [learn about YAML on this nerdy website](https://yaml.org/). Spoiler: pay attention to your indents and [quotes](https://practicaltypography.com/straight-and-curly-quotes.html). For instance, since key-value data pairs in YAML are separated by a colon, you'll need to wrap your value in quotes if it contains a colon. Lost? Here's an example:
 
@@ -167,7 +167,26 @@ Just as with markdown and JSX, I'm not going to teach you how to format YAML her
   angry."
 ```
 
+## Publishing your content changes
 
+Git and GitHub are the foundation of our content publishing workflow, but I'm not going to go into detail about it here. Take a look at these guides:
 
+- [GitHub Guide](https://guides.github.com/activities/hello-world/)
+- [Cloning a repository](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository)
+- [How to prepare and review pull requests](https://github.com/ONRR/doi-extractives-data/wiki/How-to-prepare-and-review-pull-requests)
 
+I'm going to focus on the review process here. Let's assume you're opening a pull request under the following circumstances.
 
+Scenario 1: Let's say you've made content changes in markdown and they're relatively trivial. What do you do?
+  - Check the build status in CircleCI and Federalist (at the bottom of each pull request).
+  - Flag the content strategist and product manager for review, along with another subject matter expert (if you so choose).
+
+Scenario 2: You've made changes to a section heading in JSX, and you're kinda 😱.
+  - Check the build status in CircleCI and Federalist (at the bottom of each pull request).
+  - Flag both the product manager and a developer for review. Remind the developer after a couple days.
+
+Scenario 3: You've added a glossary term, and you feel 💪 but also a little 😳.
+  - Check the build status in CircleCI and Federalist (at the bottom of each pull request).
+  - Flag the product manager or content strategist for review.
+
+It's all going to be okay. Because you're a content champion, and that makes you special. Keep at it 🙌.
