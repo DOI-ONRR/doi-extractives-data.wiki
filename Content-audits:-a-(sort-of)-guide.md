@@ -63,7 +63,7 @@ Have you discovered that your information architecture is limiting the flexibili
 
 Is your content accessible? Well-structured? 
 
-What about format? Do you have some critical content trapped in PDFs or other formats disadvantageous to users. 
+What about format? Do you have some critical content trapped in PDFs or other formats disadvantageous to users? 
 
 You’ll want to consider audit categories that enable you to (1) measure or otherwise evaluate the things that matter most to your users and organization and (2) allow you to sort your content assets according to the most significant editorial or content design needs. In other words, if your main objective is to eliminate jargon and introduce plain language, you may want to sort your content by reading grade level, word county, or your inventory of jargon. That way, you and your team can begin to prioritize your next steps.
 
