@@ -71,7 +71,7 @@ Generally, content audits are time-intensive exercises, so you’ll want to try 
 
 ### Rows and columns
 
-You’ve probably guessed it by now, but most content audits are in the form of a spread sheet. There are several advantages to the format, including the aforementioned sorting capability. Pick a format that works for you, but keep in mind that others may need to access and interpret the results of your audit. Pick a format that can be shared with and understood by others.
+You’ve probably guessed it by now, but most content audits are in the form of a spreadsheet. There are several advantages to the format, including the aforementioned sorting capability. Pick a format that works for you, but keep in mind that others may need to access and interpret the results of your audit. Pick a format that can be shared with and understood by others.
 
 ### Your content inventory
 
