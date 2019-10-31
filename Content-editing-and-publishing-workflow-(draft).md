@@ -24,7 +24,7 @@ The point is, there are many, many reasons for changing and adding content (not 
 
 I like to do an annual content audit (see above) to evaluate our stuff and make decisions about what to tackle first. If you’re super lucky, you’ll have nothing to update. But I’ll bet you’re not lucky.
 
-It’s important to remember that your content is _alive_. Or rather, the perception of your content is alive. To understand this idea more fully, I suggest you read Stuart Chase’s _The Tyranny of Words_ and Abby Covert’s _How to Make Sense of Any Mess_. I’ll wait. JK.
+It’s important to remember that your content is _alive_. Or rather, the perception of your content is alive. To understand this idea more fully, I suggest you read Stuart Chase’s [_The Tyranny of Words_](https://www.goodreads.com/book/show/2343374.The_Tyranny_of_Words) and Abby Covert’s [_How to Make Sense of Any Mess_](http://www.howtomakesenseofanymess.com/). I’ll wait. JK.
 
 The point is, if you’re paying attention to current events, your users, and (especially) your content, you’ll know when to dig in.
 
