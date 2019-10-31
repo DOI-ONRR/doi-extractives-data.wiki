@@ -27,6 +27,7 @@ Content audits can be motivated by multiple needs:
 - The content contains footnotes or other references that need to be maintained.
 - The audience for the content has changed, and we need to evaluate the content for that new audience.
 - Content has accumulated over time, and we haven’t evaluated the aging content for relevance and accuracy.
+- You've developed a [content style guide](https://github.com/ONRR/doi-extractives-data/wiki/Content-style-guide), and you want to inventory departures from your guidelines.
 - No one knows what we have or how it’s organized.
 
 There are many other reasons to perform a content audit, but these are some of the main drivers.
