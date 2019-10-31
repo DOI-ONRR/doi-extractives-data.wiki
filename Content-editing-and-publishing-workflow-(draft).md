@@ -169,7 +169,7 @@ Just as with markdown and JSX, I'm not going to teach you how to format YAML her
 
 <details>
 <summary>Gotcha</summary>
-Beware of the [tabs versus spaces](https://www.businessinsider.com/tabs-vs-spaces-from-silicon-valley-2016-5) debate! But word has it YAML lands on the "spaces" side of the argument. Two spaces to indent, folks.
+Beware of the <a href="https://www.businessinsider.com/tabs-vs-spaces-from-silicon-valley-2016-5">tabs versus spaces debate</a>! But word has it YAML lands on the "spaces" side of the argument. Two spaces to indent, folks.
 </details>
 
 ## Publishing your content changes
