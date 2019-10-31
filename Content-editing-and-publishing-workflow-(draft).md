@@ -75,7 +75,7 @@ Simple, right? Which probably means there's a gotcha...
 <li>The form and tense of the word in your markdown matches the form and tense of the word in the glossary terms data file.</li>
 </ol>
 
-<p>If your using a variant of the word in your content (it doesn't match the term in the glossary data file), you can pass the term in with the attribute `termKey`:</p>
+<p>If you're using a variant of the word in your content (it doesn't match the term in the glossary data file), you can pass the term in with the attribute `termKey`:</p>
 
 `<glossary-term termKey="bonus">bonuses</glossary-term>`
 
