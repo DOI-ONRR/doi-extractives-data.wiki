@@ -30,7 +30,11 @@ The point is, if you’re paying attention to current events, your users, and (e
 
 ## How to add or change content
 
-Now for the fun part. As I mentioned, our content lives in big, beautiful, _coded_ houses. Or apartments. Or components. Whatever.
+Now for the fun part. 
+
+Before you change anything, be sure to review our [content style guide](https://github.com/ONRR/doi-extractives-data/wiki/Content-style-guide). The guide helps with content consistency, and can also be useful for working with ambiguous words, phrases, and punctuation. 
+
+As I mentioned, our content lives in big, beautiful, _coded_ houses. Or apartments. Or components. Whatever.
 
 We manage content this way for no particular reason, other than we haven’t had time to build a proper content management system. But you know what: content management systems are a cheat. You’re a true content person. Someone who likes to build their content sculpture out of the raw material of the web. You’re a digital pioneer, and a brave one at that.
 
