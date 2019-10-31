@@ -65,7 +65,7 @@ Is your content accessible? Well-structured?
 
 What about format? Do you have some critical content trapped in PDFs or other formats disadvantageous to users? 
 
-You’ll want to consider audit categories that enable you to (1) measure or otherwise evaluate the things that matter most to your users and organization and (2) allow you to sort your content assets according to the most significant editorial or content design needs. In other words, if your main objective is to eliminate jargon and introduce plain language, you may want to sort your content by reading grade level, word county, or your inventory of jargon. That way, you and your team can begin to prioritize your next steps.
+You’ll want to consider audit categories that enable you to (1) measure or otherwise evaluate the things that matter most to your users and organization and (2) allow you to sort your content assets according to the most significant editorial or content design needs. In other words, if your main objective is to eliminate jargon and introduce plain language, you may want to sort your content by reading grade level, word count, or your inventory of jargon. That way, you and your team can begin to prioritize your next steps.
 
 Generally, content audits are time-intensive exercises, so you’ll want to try to anticipate what might be useful to capture. For instance, are you soon going to be migrating your site to a new content management system? Try to think about what you might want to capture about the current state of the content that might make that transition easier or better. Sometimes it’s useful to consult with developers, product managers, and other team members to get their input.
 
