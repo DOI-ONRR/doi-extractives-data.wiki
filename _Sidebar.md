@@ -31,7 +31,7 @@
 * [Usability testing process](Usability-Testing-Process)
 * [Observing user research](Observing-user-research)
 * [Design and research in the federal government](What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)
-* [Shaping process][Shaping-Process]
+* [Shaping process](Shaping-Process)
 
 #### Design resources
 * [Little rules for designing with data](Little-rules-for-designing-with-data)
