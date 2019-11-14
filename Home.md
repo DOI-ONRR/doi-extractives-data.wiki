@@ -22,6 +22,14 @@ We work for the people of the United States, and thus believe [our product and w
 
 ## Team
 
+Our team is comprised of:
+
+- product manager (1)
+- developers (3)
+- user experience designer (1)
+- content strategist (1)
+- program analysts (3)
+
 We maintain a list of [current and past team members and contributors](https://github.com/ONRR/doi-extractives-data/blob/dev/humans.txt).
 
 ## Project background
