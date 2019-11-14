@@ -34,7 +34,7 @@ The United States withdrew from EITI in November 2017, but DOI & ONRR remain str
 
 Our [product framing](https://github.com/ONRR/doi-extractives-data/wiki/Product-framing) and user-centered design process guide our work.
 
-We work in 2-week sprints. You can track what we’re working on now by visiting our [milestones]( https://github.com/ONRR/doi-extractives-data/milestones).
+We work in two-week sprints. You can track what we’re working on now by visiting our [milestones]( https://github.com/ONRR/doi-extractives-data/milestones).
 
 ## Participating in development
 We welcome contributions to the site. You can [add a new issue](https://github.com/ONRR/doi-extractives-data/issues/new) to make a suggestion or let us know about a bug. We also welcome code contributions in the form of pull requests. 
