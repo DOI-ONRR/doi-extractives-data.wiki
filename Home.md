@@ -1,23 +1,40 @@
-This wiki is home to planning and roadmap documents for the [Natural Resources Revenue Data website](https://revenuedata.doi.gov/).
+![Bison between two angle brackets](https://raw.githubusercontent.com/ONRR/doi-extractives-data/research/assets/img/logo/NRRD_blog_mast.png)
 
-### Principles
+This wiki is home to our documentation for the [Natural Resources Revenue Data website](https://revenuedata.doi.gov/).
 
-Our team follows [user-centered development practices](http://en.wikipedia.org/wiki/User-centered_design) as best it can. As such, we follow a [hypothesis-driven design and development cycle](http://www.slideshare.net/jseiden/2012-feb-25-agile-ux-nyc-seiden-requirements-to-hypotheses?from=ss_embed).
+## Principles
 
-### Project background
+Our working principles are based largely on those of [18F]( https://18f.gsa.gov/), with which we partnered on earlier versions of the site between 2014 and 2018.
+
+### User-centered design and development
+
+Our team follows [user-centered design and development practices]( https://github.com/ONRR/doi-extractives-data/wiki/User-Centered-Design-Process) as best we can. We’re always looking for research participants to help us improve the site for users. If you’re interested in participating in a user research interview, please email us at nrrd@onrr.gov.
+
+### Working in the open
+
+We work in the open, with open-source tools. We believe this approach is a good fit for government. [All of our site changes]( https://github.com/ONRR/doi-extractives-data/commits/dev) and [issues]( https://github.com/ONRR/doi-extractives-data/issues) are captured here in our GitHub repository, and anyone can clone our codebase. [Our license is Creative Commons]( https://github.com/ONRR/doi-extractives-data/blob/dev/LICENSE.md) and in the public domain.
+
+### Our duty is to everyone
+
+We work for the people of the United States, and thus believe [our product and work processes must be accessible and inclusive to everyone]( https://revenuedata.doi.gov/blog/our-duty-design-for-accessibility/). As a result, accessibility is among our core success metrics.
+
+## Team
+
+We maintain a list of [current and past team members and contributors](https://github.com/ONRR/doi-extractives-data/blob/dev/humans.txt).
+
+## Project background
 
 In 2011, the U.S. Department of the Interior (DOI) entered into the international [Extractives Industry Transparency Initiative](https://eiti.org/) (EITI). In 2015, with the help of a [Presidential Innovation Fellow](https://presidentialinnovationfellows.gov/) and eventually [18F](https://18f.gsa.gov/), DOI [developed and published](https://github.com/18F/doi-extractives-data/releases/tag/v1.1.0) their annual EITI reports to an interactive website, originally called the U.S. EITI data portal. The content of these annual reports (and therefore of the content on the site) was directed by a Multi-Stakeholder Group representing industry, government, and civil society (NGOs, academia, etc). [More about this site](https://revenuedata.doi.gov/about/). The site served as an interactive annual report for EITI from 2015 to 2017.
 
 The United States withdrew from EITI in November 2017, but DOI & ONRR remain strong supporters of good governance and the principles of transparency represented by the EITI, and are fully committed to keeping this data open and available.
 
-### Current status
+## Current status
 
-Our [product framing](https://github.com/ONRR/doi-extractives-data/wiki/Product-framing) and [user-centered design process](https://github.com/ONRR/doi-extractives-data/wiki/User-Centered-Design-Process) guide our work.
+Our [product framing](https://github.com/ONRR/doi-extractives-data/wiki/Product-framing) and user-centered design process guide our work.
 
-We're constantly working to improve the site, based on feedback from users and contributors. We have a [small team dedicated to the work](https://github.com/ONRR/doi-extractives-data/blob/dev/humans.txt), and we're always seeking input from current and potential users.
+We work in 2-week sprints. You can track what we’re working on now by visiting our [milestones]( https://github.com/ONRR/doi-extractives-data/milestones).
 
-You can track our overall development and design progress by viewing [open issues](https://github.com/ONRR/doi-extractives-data/issues). We archive what we learn from each usability sprint in the [research branch of this repo](https://github.com/ONRR/doi-extractives-data/tree/research/research). Any memos on broader user experience research will be in that research folder as well.
+## Participating in development
+We welcome contributions to the site. You can [add a new issue](https://github.com/ONRR/doi-extractives-data/issues/new) to make a suggestion or let us know about a bug. We also welcome code contributions in the form of pull requests. 
 
-### Participating in development
-
-You can [add a new issue](https://github.com/ONRR/doi-extractives-data/issues/new) to make a suggestion or let us know about a bug.
+![I'm a NRRD with bison between two angle brackets](https://raw.githubusercontent.com/ONRR/doi-extractives-data/research/assets/img/logo/nrrd.png)
