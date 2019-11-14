@@ -30,6 +30,8 @@ Our team is comprised of:
 - content strategist (1)
 - program analysts (3)
 
+Our larger team includes data governance and data management specialists.
+
 We maintain a list of [current and past team members and contributors](https://github.com/ONRR/doi-extractives-data/blob/dev/humans.txt).
 
 ## Project background
