@@ -74,6 +74,7 @@ Generally, content audits are time-intensive exercises, so you’ll want to try 
 
 You’ve probably guessed it by now, but most content audits are in the form of a spreadsheet. There are several advantages to the format, including the aforementioned sorting capability. Pick a format that works for you, but keep in mind that others may need to access and interpret the results of your audit. Pick a format that can be shared with and understood by others.
 
+
 ### Your content inventory
 
 To audit your content, you need a list of that content. Obtaining this inventory will depend on how your site is structured, and the level of detail will depend on the goals for your audit. For instance, do you want to audit your images independently, or in the context of the page on which they appear?
@@ -81,6 +82,8 @@ To audit your content, you need a list of that content. Obtaining this inventory
 Sometimes you can create an inventory from your server or repository. Other times, you may [need a plugin](https://www.gatsbyjs.org/docs/creating-a-sitemap/) to produce an inventory. Depending on the size of your site, you might be able to use an online sitemap generator. Or if you or a member of your team has some programming chops, you can use an [existing generator](https://github.com/topics/sitemap-generator?l=python) or build your own. 
 
 Avoid creating your inventory by clicking around your site and registering what you see. You may (probably do) have content assets that are no longer linked to on the site, but still show up in search results. You need to look at these, too.
+
+![Content audit sample rows with URL, Title, File type, Description, Word count, Reading grade level, Notes, Tags, Maintenance requirements, Manually curated data, Quality](https://raw.githubusercontent.com/ONRR/doi-extractives-data/research/assets/img/content/content-audit.png)
 
 ### What to capture
 
