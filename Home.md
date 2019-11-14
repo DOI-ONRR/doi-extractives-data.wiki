@@ -36,9 +36,11 @@ We maintain a list of [current and past team members and contributors](https://g
 
 ## Project background
 
-In 2011, the U.S. Department of the Interior (DOI) entered into the international [Extractives Industry Transparency Initiative](https://eiti.org/) (EITI). In 2015, with the help of a [Presidential Innovation Fellow](https://presidentialinnovationfellows.gov/) and eventually [18F](https://18f.gsa.gov/), DOI [developed and published](https://github.com/18F/doi-extractives-data/releases/tag/v1.1.0) their annual EITI reports to an interactive website, originally called the U.S. EITI data portal. The content of these annual reports (and therefore of the content on the site) was directed by a Multi-Stakeholder Group representing industry, government, and civil society (NGOs, academia, etc). [More about this site](https://revenuedata.doi.gov/about/). The site served as an interactive annual report for EITI from 2015 to 2017.
+In 2011, the U.S. Department of the Interior (DOI) entered into the international [Extractives Industry Transparency Initiative](https://eiti.org/) (EITI). In 2015, with the help of a [Presidential Innovation Fellow](https://presidentialinnovationfellows.gov/) and eventually [18F](https://18f.gsa.gov/), we [developed and published](https://github.com/18F/doi-extractives-data/releases/tag/v1.1.0) the annual EITI reports on an interactive website, originally called the U.S. EITI data portal. 
 
-The United States withdrew from EITI in November 2017, but DOI & ONRR remain strong supporters of good governance and the principles of transparency represented by the EITI, and are fully committed to keeping this data open and available.
+The content of these annual reports (and therefore of the content on the site) was directed by a Multi-Stakeholder Group representing industry, government, and civil society (non-governmental organizations, academia, etc). [Read more about the history of the USEITI site](https://revenuedata.doi.gov/archive/). The site served as an interactive annual report for EITI from 2015 to 2017.
+
+The United States withdrew from EITI in November 2017, but DOI and the Office of Natural Resources Revenue remain strong supporters of good governance and the principles of transparency represented by the EITI.
 
 ## Current status
 
