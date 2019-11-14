@@ -6,7 +6,7 @@
 
 ## Principles
 
-Our working principles are based largely on those of [18F]( https://18f.gsa.gov/), with which we partnered on earlier versions of the site between 2014 and 2018.
+Our working principles are based largely on those of [18F]( https://18f.gsa.gov/), with whom we partnered on earlier versions of the site between 2014 and 2018.
 
 ### User-centered design and development
 
