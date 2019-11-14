@@ -1,6 +1,8 @@
-![Bison between two angle brackets](https://raw.githubusercontent.com/ONRR/doi-extractives-data/research/assets/img/logo/NRRD_blog_mast.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ONRR/doi-extractives-data/research/assets/img/logo/NRRD_blog_mast.png" alt="Bison between two angle brackets"/>
+</p>
 
-This wiki is home to our documentation for the [Natural Resources Revenue Data website](https://revenuedata.doi.gov/).
+<p align="center"><em>This wiki is home to our documentation for <a href="https://revenuedata.doi.gov/">Natural Resources Revenue Data</a>.</em></p>
 
 ## Principles
 
@@ -36,5 +38,3 @@ We work in 2-week sprints. You can track what we’re working on now by visiting
 
 ## Participating in development
 We welcome contributions to the site. You can [add a new issue](https://github.com/ONRR/doi-extractives-data/issues/new) to make a suggestion or let us know about a bug. We also welcome code contributions in the form of pull requests. 
-
-![I'm a NRRD with bison between two angle brackets](https://raw.githubusercontent.com/ONRR/doi-extractives-data/research/assets/img/logo/nrrd.png)
