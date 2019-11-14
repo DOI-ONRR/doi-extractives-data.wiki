@@ -21,7 +21,6 @@
 #### Writing & content management
 * [Content style guide](Content-style-guide)
 * [Content editing and publishing workflow](Content-editing-and-publishing-workflow)
-* [NRRD-flavored Markdown](NRRD-flavored-markdown)
 * [Publishing a blog post](Publishing-a-blog-post)
 * [Content audits: a (sort-of) guide](Content-audits%3A-a-%28sort-of%29-guide)
 
@@ -67,3 +66,4 @@
 * [Transition goals (2018)](Transition-goals)
 * [Product management training (2018)](Product-management-training)
 * [Information architecture](Sitemap)
+* [NRRD-flavored Markdown (Jekyll site)](NRRD-flavored-markdown)
