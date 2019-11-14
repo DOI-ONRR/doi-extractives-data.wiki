@@ -1,6 +1,6 @@
 Content audits are ubiquitous in content strategy toolkits and are useful for all sorts of purposes. We’ve never written down why and how we use content audits, nor our procedures for conducting an audit, so here goes…
 
-## Why we audit content
+## 1. Why we audit content
 
 Content audits fall in the category of _necessary busy work_. Frankly, they’re often monotonous, tedious, and time-consuming.
 
@@ -54,7 +54,7 @@ In the past year, members of our team have performed partial audits. Here are so
 
 So how do we do this?
 
-## How to conduct (👈 fancy word alert) a content audit
+## 2. How to conduct (👈 fancy word alert) a content audit
 
 How you conduct your audit will depend largely on _why_ you’re conducting the audit. Have you discovered your users are confused by jargon and acronyms? You might want to capture reading grade level and the presence of acronyms.
 
@@ -133,6 +133,6 @@ Finally, you’ll need to figure out how to apportion the work. You may have a m
 
 You may also need help from your team. In that case, it might be useful to summarize and present your findings to them. Just use the right number of gifs when doing so.
 
-## Conclusion
+## 3. Conclusion
 
 This guide isn’t exhaustive, but it is, at this point, exhausting. I hope it’s useful to you when considering and performing your own content audit. And I hope you’re the kind of person who loves a spreadsheet or 10. ;)
