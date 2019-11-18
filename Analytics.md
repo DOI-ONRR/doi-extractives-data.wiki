@@ -6,7 +6,7 @@ This page is to track site analytics.
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Academics**|**DOI Users**|**State and County**|**Other Fed Gov**|**Congressional**|**Industry**|**NGOs**|**Media Companies**|**Other Companies**|**Report**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
 October 2019|20,252|9,395|7,606|1,274|239|187|105|94|31|10|19|90|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY20/PageViews\_102019.pdf)
-**FY 2019 Totals**|**261,207**|**76,517**|**63,596**|**11,280**|**2,230**|**2,107**|**1,016**|**694**|**432**|**103**|**175**|**1,066**|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/PageViews\_FY2019.pdf)
+**FY 2019 Totals**|**261,207**|**76,517**|**63,596**|**11,280**|**2,230**|**2,107**|**1,016**|**694**|**432**|**103**|**175**|**1,066**|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_FY2019.pdf)
 September 2019|22,684|7,038|5,990|1,114|160|145|64|78|16|8|18|86|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_092019.pdf)
 August 2019|18,489|5,016|4,130|407|243|106|73|36|21|12|3|84|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_082019.pdf)
 July 2019|16,977|4,387|3,502|148|195|78|101|100|32|10|13|79|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_072019.pdf)
@@ -37,8 +37,9 @@ October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|13|2|3|11|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| October 2019| 104 | alaska (4), gomesa (4), iowa (3) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY20/Searches_102019.pdf) | 
 | **FY 2019 Totals**| **1,087** | **gomesa (47), oil (26), energy (19), coal (14), natural resources (13)** | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Searches_FY2019.pdf) | 
-| September 2019| 88 | royalties (2), texas (2), utah (2), washakie wyoming (2) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Searches_092019.pdf) | 
+| September 2019| 88 | royalties (2), texas (2), utah (2), washakie wyoming (2) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Searches_092019.pdf) | 
 | August 2019| 57 | case studies (3), blm (2), coal excise (2), reconciliation(2) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Searches_082019.pdf) | 
 | July 2019| 63 | gomesa (7), texas (3) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/Searches_072019.pdf) | 
 Note: The site search broke when converting to Gatsby, so it went down on 4/15/19 and went back up on 7/11/2019.
