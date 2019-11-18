@@ -68,7 +68,8 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
-| **FY 2019 Totals**| [Homepage](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br> [Explore data](https://revenuedata.doi.gov/explore/)  | 9,965 (11.63%) <br> 6.374 (7.44%)<br> 3,798 (4.43%) |[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/LandingPages_FY2019.pdf) |
+| October 2019 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Homepage](https://revenuedata.doi.gov/) <br> [Explore data](https://revenuedata.doi.gov/explore/) | 1,603 (15.01%) <br> 1,547 (14.49%) <br> 880 (8.24%) |[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY20/LandingPages_102019.pdf) |
+| **FY 2019 Totals**| [Homepage](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br> [Explore data](https://revenuedata.doi.gov/explore/)  | 9,965 (11.63%) <br> 6,374 (7.44%)<br> 3,798 (4.43%) |[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/LandingPages_FY2019.pdf) |
 
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
