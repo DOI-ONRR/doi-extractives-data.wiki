@@ -106,6 +106,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ | 
+| October 2019| 74.13% | 4.35% | 21.52% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY20/Devices_102019.pdf) |
 | **FY 2019 Totals**| 70.42% | 6.28% | 23.30% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Devices_082019.pdf) |
 | September 2019| 70.75% | 6.08% | 23.18% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Devices_092019.pdf) |
 | August 2019| 67.31% | 4.96% | 27.72% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Devices_082019.pdf) |
@@ -137,6 +138,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Locations
 | Month | Top U.S. Locations | Top Countries (page views) | Report |
 | :----- | :------------------ | :------------- | :------ | 
+| October 2019| New York (8.04%), Washington (7.69%), Lakewood (5.31%) | Canada (284), India (216), United Kingdom (166)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY20/Locations_102019.pdf) |
 | **FY 2019 Totals**| Washington (6.08%), Herndon (4.26%), Lakewood (4.00%) | India (2,744), Canada (2,213), United Kingdom (1,998) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Locations_FY2019.pdf) |
 | September 2019| Washington (6.00%), New York (5.05%), Herndon (3.72%) | India (321), Canada (172), United Kingdom (139)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Locations_092019.pdf) |
 | August 2019| Lakewood (5.48%), Washington (5.07%), New York (4.62%) | Australia (219), India (196), Canada (136)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Locations_082019.pdf) |
@@ -170,6 +172,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| October 2019 | **Chrome (55.49%)** <br> Safari (5.09%) <br> Internet Explorer (3.51%) <br> Edge (2.76%)<br> Firefox (2.70%)  | **Chrome (12.65%)**<br>**Safari (11.78%)**   | Safari (2.55%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_092019.pdf) |
 | **FY 2019 Totals**| **Chrome (53.89%)** <br> Safari (4.48%) <br> Internet Explorer (4.34%) <br> Firefox (3.42%) <br> Edge (2.59%) | **Safari (12.92%)** <br> **Chrome (10.15%)** | Safari (4.13%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_FY2019.pdf) |
 | September 2019 | **Chrome (53.72%)** <br> Safari (3.96%) <br> Internet Explorer (3.81%) <br> Firefox (3.26%) <br> Edge (2.28%) | **Safari (12.90%)** <br> **Chrome (12.25%)** | Safari (4.17%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_092019.pdf) |
 | August 2019 | **Chrome (48.92%)** <br> Internet Explorer (5.39%) <br> Firefox (3.87%) <br> Safari (3.13%) <br> Edge (2.72%)| **Safari (14.54%)** <br> **Chrome (14.02%)** | Safari (2.55%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_082019.pdf) |
