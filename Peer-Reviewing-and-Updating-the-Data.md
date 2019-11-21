@@ -1,5 +1,5 @@
 
-Please follow these steps when receiving new monthly files and combining the new numbers with the old numbers.
+Please follow these steps for peer reviewing when receiving new monthly files and combining the new numbers with the old numbers.
 
 1. New source file : copy the data and note the number of lines copied 
 
@@ -16,9 +16,6 @@ Please follow these steps when receiving new monthly files and combining the new
 7. Check all the columns were pasted correctly 
 
 8. Save the new combined source file 
-
- 
-
 
 
 Instructions for updating the data are described in each of the dataset-specific subdirectories under [the data directory](/18F/doi-extractives-data/tree/master/data).
