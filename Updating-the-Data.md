@@ -1,3 +1,26 @@
+
+Please follow these steps when receiving new monthly files and combining the new numbers with the old numbers.
+
+1. New source file : copy the data and note the number of lines copied 
+
+2. Combined source file: note the total number of lines before pasting the new data 
+
+3. Paste the new data to the combined source file  
+
+4. After pasting, check the new total number of lines is adding up to the previous total number of lines (step 2)  plus the new number of lines added (step 1). 
+
+5. Check the dates format is consistent  
+
+6. Check the non-date cells to make sure that they are formatted correctly.  
+
+7. Check all the columns were pasted correctly 
+
+8. Save the new combined source file 
+
+ 
+
+
+
 Instructions for updating the data are described in each of the dataset-specific subdirectories under [the data directory](/18F/doi-extractives-data/tree/master/data).
 
 Data file names:
