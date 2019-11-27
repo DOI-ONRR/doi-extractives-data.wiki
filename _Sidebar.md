@@ -46,7 +46,7 @@
 
 #### Data
 * [Data overview](Data-Types)
-* [Peer Reviewing and Updating the data](Updating-the-Data)
+* [Peer Reviewing and Updating the data](Peer-Reviewing-and-Updating-the-Data)
 
 #### Archive
 * [Data catalog](Data-Catalog)
