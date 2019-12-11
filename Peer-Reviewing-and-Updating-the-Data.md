@@ -1,7 +1,7 @@
 
 Please follow these steps for peer reviewing when receiving new monthly files and combining the new numbers with the old numbers.
 
-1. New source file (file comes from DORC team) : copy the data and note the number of lines copied. 
+1. New source file (file comes from DORC team) : copy the data and note the number of lines copied. For the production monthly file, copy all the months. For the revenue monthly file, copy most recent month. 
 
 2. Combined source file (file comes from DORC and NRRD download): note the total number of lines before pasting the new data. 
 
