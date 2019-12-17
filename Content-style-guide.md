@@ -18,7 +18,6 @@
 
 ## Introduction 
 - This content guide builds on the [18F Content Guide](https://content-guide.18f.gov/).
-- When in doubt, follow the [AP Stylebook](http://www.apstylebook.com/online/) unless specified here.
 
 ## General rules 
 - Avoid duplication. If another government agency or part of the NRRD site already has the information, link to it directly.
@@ -77,9 +76,12 @@ For this behavior to work, the numbers cannot be separated by other elements. Th
 ### Capitalization
 
 - Use title case for page titles and brief `h1`s (use sentence case if the title of a page is a full-length sentences with punctuation).
+  - Generally follow the [Chicago Manual of Style](https://www.chicagomanualofstyle.org/book/ed17/frontmatter/toc.html) for its [title case guidance](https://www.chicagomanualofstyle.org/qanda/data/faq/topics/CapitalizationTitles/faq0007.html)
+  - Use the [Title Case Converter](https://titlecaseconverter.com/) with "Chicago" selected to output the correct format
+  - Tricky cases include "Revenue from Natural Resources on Native American Land." (← This is Chicago style, while AP style would capitalize "From" in the title.)
 - Use sentence case for other titles, headings, and subheadings (`h2`–`h4`).
 - Unless starting a sentence, do not capitalize “the” before a proper noun. For example: the Department of the Interior.
-- Do not capitalize the words _state_, _county_, or _borough_ unless part of a full proper name.
+- Do not capitalize the words _federal_, _state_, _county_, or _borough_ unless part of a full proper name.
 - Capitalize the titles of taxes (e.g., Coal Excise Tax).
 
 ### Footnotes
