@@ -1,4 +1,4 @@
-This page is use to help explain how to use the labels in our github to assist in sprint planning. 
+This page explains how to use the labels in our github to assist in sprint planning. 
 
 When using the filter on Waffle, these labels can be used to view the related issues. We tried to define a faux hierarchy by using "text:subtext" format. By typing "bug:" into the filter search box you can see all the bug issues vs just seeing the "bug:visual" issues.
 
