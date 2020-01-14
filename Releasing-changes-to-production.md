@@ -121,10 +121,10 @@ Use the following checklist to check features on the website when updating data 
 
 Production Monthly (monthly_production)	
 - [ ] Homepage: monthly bar charts
+- [ ] Homepage: CY bar charts
 - [ ] Download: xls and csv files updated with correct dates and file size
 
 Production Calendar Year (calendar_year_production)	
-- [ ] Homepage: CY bar charts
 - [ ] State pages ( check a state with a lot of production ex: WY or NM, one with a lot of withelds ex: WY or UT, and one with no production ex: Maine): commodities bar charts and by county maps & table 
 - [ ] Offshore pages: commodities bar charts and by offshore area maps & table 
 - [ ] Explore data:  Federal bar charts trends by resources 
@@ -136,11 +136,11 @@ Production Fiscal Year (fiscal_year_production)
 
 Revenue Monthly (monthly_revenue)	
 - [ ] Homepage: revenue trends charts
+- [ ] Homepage: CY bar charts
 - [ ] Hompage: monthly bar charts
 - [ ] Download: xls and csv files updated with correct dates and file size
 
 Revenue Calendar Year (calendar_year_revenue)	
-- [ ] Homepage: CY bar charts
 - [ ] Explore data: Filterable revenue data table 
 - [ ] Explore data: Revenue detail by phase 
 - [ ] Explore data: bar charts revenue trends by resource 
