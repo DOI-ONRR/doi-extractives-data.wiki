@@ -24,4 +24,5 @@ Meeting             | Description | Regularity | Duration
 **Sprint demo**     | Sprint demos allow the team to present work that was completed in the sprint to other team members and stakeholders. They also create opportunities to others to ask clarifying questions. | Second Thursday of each sprint | 1 hour 
 **Sprint retro**    | Retrospectives allow the team to reflect on the sprint that just finished and discuss what's working and what's not. This allows the team to identify areas to improve. | Second Thursday of each sprint | 30 minutes
 **Standup**         | Daily standup meetings allow team members to share progress on assigned tasks and surface any blockers to their work. | Every day _except_ the first Monday of the sprint and the second Thursday of each sprint (the days with sprint planning and demo/retro meetings) | 30 minutes or less 
-
+**Roadmapping**     | Roadmap check in meetings allow the team to plan work spanning several sprints. | Every 6-8 weeks  | 60 minutes 
+**Backlog grooming**| During backlog grooming, the team goes through open issues to close duplicate or unnecessary issues and to assign remaining issues. | Monthly | 60 minutes 
