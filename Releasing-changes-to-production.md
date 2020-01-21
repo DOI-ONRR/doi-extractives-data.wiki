@@ -122,6 +122,7 @@ Use the following checklist to check features on the website when updating data 
 Production Monthly (monthly_production)	
 - [ ] Homepage: monthly bar charts
 - [ ] Homepage: CY bar charts
+- [ ] Homepage: FY bar charts
 - [ ] Download: xls and csv files updated with correct dates and file size
 
 Production Calendar Year (calendar_year_production)	
@@ -131,17 +132,16 @@ Production Calendar Year (calendar_year_production)
 - [ ] Download: xls and csv files updated with correct dates and file size
 
 Production Fiscal Year (fiscal_year_production)	
-- [ ] Homepage: FY bar charts
 - [ ] Download: xls and csv files updated with correct dates and file size
 
 Revenue Monthly (monthly_revenue)	
 - [ ] Homepage: revenue trends charts
 - [ ] Homepage: CY bar charts
+- [ ] Homepage: FY bar charts
 - [ ] Hompage: monthly bar charts
 - [ ] Download: xls and csv files updated with correct dates and file size
 
 Revenue Calendar Year (calendar_year_revenue)	
-- [ ] Explore data: Filterable revenue data table 
 - [ ] Explore data: Revenue detail by phase 
 - [ ] Explore data: bar charts revenue trends by resource 
 - [ ] State pages: revenue detail by phase 
@@ -150,7 +150,6 @@ Revenue Calendar Year (calendar_year_revenue)
 - [ ] Download: xls and csv files updated with correct dates and file size
 
 Revenue Fiscal Year (fiscal_year_revenue)	
-- [ ] Homepage: FY bar charts
 - [ ] How it works: Native American revenue table 
 - [ ] Explore data: Filterable revenue data table 
 - [ ] Download: xls and csv files updated with correct dates and file size
