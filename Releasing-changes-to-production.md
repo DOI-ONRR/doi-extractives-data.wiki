@@ -138,7 +138,7 @@ Revenue Monthly (monthly_revenue)
 - [ ] Homepage: revenue trends charts
 - [ ] Homepage: CY bar charts
 - [ ] Homepage: FY bar charts
-- [ ] Hompage: monthly bar charts
+- [ ] Homepage: monthly bar charts
 - [ ] Download: xls and csv files updated with correct dates and file size
 
 Revenue Calendar Year (calendar_year_revenue)	
