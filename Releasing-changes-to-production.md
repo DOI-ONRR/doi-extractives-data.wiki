@@ -133,6 +133,7 @@ Production Calendar Year (calendar_year_production)
 
 Production Fiscal Year (fiscal_year_production)	
 - [ ] Download: xls and csv files updated with correct dates and file size
+- [ ] Explore data: Filterable production data table 
 
 Revenue Monthly (monthly_revenue)	
 - [ ] Homepage: revenue trends charts
@@ -167,3 +168,4 @@ Disbursements Fiscal Year (disbursements)
 - [ ] Explore data: by recipient table
 - [ ] State pages disbursements
 - [ ] Download: xls and csv files updated with correct dates and file size"
+- [ ] Explore data: Filterable disbursements data table 
