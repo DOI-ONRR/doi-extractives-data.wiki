@@ -43,6 +43,10 @@ October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|13|2|3|11|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| February 2020| 99 | archive (3), gomesa (3)|  | 
+| January 2020| 53 | gas (2), induvidual treasury funding reimvursments (2), oil (2), tennessee (2)  |  | 
+| December 2019| 88 | accounting year (2), coal (2), fips (2), grant (2), grant (2), native american (2), natural resources (2)|  | 
+| November 2019| 53 | revenue (3), data (2), gomesa (2), wyoming (2)  |  | 
 | October 2019| 104 | alaska (4), gomesa (4), iowa (3) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY20/Searches_102019.pdf) | 
 | **FY 2019 Totals**| **1,087** | **gomesa (47), oil (26), energy (19), coal (14), natural resources (13)** | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Searches_FY2019.pdf) | 
 | September 2019| 88 | royalties (2), texas (2), utah (2), washakie wyoming (2) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Searches_092019.pdf) | 
