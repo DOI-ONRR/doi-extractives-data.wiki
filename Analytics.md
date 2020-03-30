@@ -1,7 +1,7 @@
 This page is to track site analytics.
 # Monthly Reports
 ## Page Views & Users
-![Users by type on a bar graph](https://github.com/ONRR/research/blob/master/nrrd-research/00_UserTypes/UsersByType_Metrics.PNG)
+![Users by type on a bar graph](https://github.com/ONRR/research/blob/master/nrrd-research/00_UserTypes/UsersByType_Metrics.png)
 
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Academics**|**DOI Users**|**State and County**|**Other Fed Gov**|**Congressional**|**Industry**|**NGOs**|**Media Companies**|**Other Companies**|**Report**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
