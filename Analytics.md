@@ -3,8 +3,14 @@ This page is to track site analytics.
 ## Page Views & Users
 ![Users by type on a bar graph](https://github.com/ONRR/research/blob/master/nrrd-research/00_UserTypes/UsersByType_Metrics.png)
 
+Note: Starting in February 2020, Google Analytics dropped the ability to track service provider, so we can no longer track user types.
+
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Academics**|**DOI Users**|**State and County**|**Other Fed Gov**|**Congressional**|**Industry**|**NGOs**|**Media Companies**|**Other Companies**|**Report**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+February 2020|21,555|6,628|5,639|55|13|6|4|4|3|0|1|4|
+January 2020|18,330|5,764|4,825|746|196|122|61|55|24|1|9|59|
+December 2019|18,131|5,431|4,478|684|135|155|78|48|22|3|8|53|
+November 2019|24,834|7,718|6,617|940|158|134|79|81|29|4|15|78|
 October 2019|20,252|9,395|7,606|1,274|239|187|105|94|31|10|19|90|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY20/PageViews\_102019.pdf)
 **FY 2019 Totals**|**261,207**|**76,517**|**63,596**|**11,280**|**2,230**|**2,107**|**1,016**|**694**|**432**|**103**|**175**|**1,066**|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_FY2019.pdf)
 September 2019|22,684|7,038|5,990|1,114|160|145|64|78|16|8|18|86|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_092019.pdf)
