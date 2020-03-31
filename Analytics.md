@@ -124,6 +124,10 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ | 
+| February 2020| 73.61% | 3.26% | 23.12% |  |
+| January 2020| 71.71% | 4.06% | 24.83% |  |
+| December 2019| 70.51% | 4.22% | 25.27% |  |
+| November 2019| 76.84% | 3.54% | 19.62% |  |
 | October 2019| 74.13% | 4.35% | 21.52% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY20/Devices_102019.pdf) |
 | **FY 2019 Totals**| 70.42% | 6.28% | 23.30% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Devices_082019.pdf) |
 | September 2019| 70.75% | 6.08% | 23.18% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Devices_092019.pdf) |
