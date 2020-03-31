@@ -158,8 +158,12 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 | October 2017 (useiti) | 85.35% | 5.66% | 8.98% | |
 
 ## Locations
-| Month | Top U.S. Locations | Top Countries (page views) | Report |
+| Month | Top U.S. Locations (unique page views) | Top Countries (page views) | Report |
 | :----- | :------------------ | :------------- | :------ | 
+| February 2020| Washington (6.31%), New York (4.67%), Denver (4.13%) | Canada (323), India (309), South Africa (191)||
+| January 2020| Washington (7.08%), Lakewood (5.34%), Not Set (4.56%) | India (365), Canada (273), United Kingdom (205)||
+| December 2019| Washington (5.86%), Lakewood (5.53%), New York (4.71%) | India (315), Japan (184), Canada (140)||
+| November 2019| Washington (7.44%), San Antonio (4.59%), Not Set (3.85%) | United Kingdom (343), Canada (258), India (253)||
 | October 2019| New York (8.04%), Washington (7.69%), Lakewood (5.31%) | Canada (284), India (216), United Kingdom (166)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY20/Locations_102019.pdf) |
 | **FY 2019 Totals**| Washington (6.08%), Herndon (4.26%), Lakewood (4.00%) | India (2,744), Canada (2,213), United Kingdom (1,998) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Locations_FY2019.pdf) |
 | September 2019| Washington (6.00%), New York (5.05%), Herndon (3.72%) | India (321), Canada (172), United Kingdom (139)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Locations_092019.pdf) |
