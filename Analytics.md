@@ -198,6 +198,10 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| February 2020 | **Chrome (50.00%)** <br> Safari (6.51%) <br> Internet Explorer (3.83%) <br> Edge (3.37%)<br> Firefox (2.99%)  | **Chrome (16.52%)**<br>**Safari (11.66%)**   | Safari (1.48%) |  |
+| January 2020 | **Chrome (49.10%)** <br> Safari (5.94%) <br> Internet Explorer (4.00%) <br> Edge (3.10%)<br> Firefox (3.07%)  | **Chrome (16.52%)**<br>**Safari (12.47%)**   | Safari (2.10%) |  |
+| December 2019 | **Chrome (49.83%)** <br> Safari (5.76%) <br> Internet Explorer (3.76%) <br> Edge (3.27%)<br> Firefox (2.92%)  | **Chrome (14.67%)**<br>**Safari (13.11%)**   | Safari (2.54%) |  |
+| November 2019 | **Chrome (58.37%)** <br> Safari (5.17%) <br> Internet Explorer (2.94%) <br> Firefox (2.72%)<br> Edge (2.62%)  | **Chrome (12.42%)**<br>**Safari (10.79%)**   | Safari (2.05%) |  |
 | October 2019 | **Chrome (55.49%)** <br> Safari (5.09%) <br> Internet Explorer (3.51%) <br> Edge (2.76%)<br> Firefox (2.70%)  | **Chrome (12.65%)**<br>**Safari (11.78%)**   | Safari (2.55%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_092019.pdf) |
 | **FY 2019 Totals**| **Chrome (53.89%)** <br> Safari (4.48%) <br> Internet Explorer (4.34%) <br> Firefox (3.42%) <br> Edge (2.59%) | **Safari (12.92%)** <br> **Chrome (10.15%)** | Safari (4.13%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_FY2019.pdf) |
 | September 2019 | **Chrome (53.72%)** <br> Safari (3.96%) <br> Internet Explorer (3.81%) <br> Firefox (3.26%) <br> Edge (2.28%) | **Safari (12.90%)** <br> **Chrome (12.25%)** | Safari (4.17%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_092019.pdf) |
