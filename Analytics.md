@@ -224,6 +224,11 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 **Month**|**Fiscal Year**|**Monthly**|
 :-----:|:-----:|:-----:|
+|Mar 2020|xls:103, csv:9|xls:35, csv:3|
+|Feb 2020|xls:71, csv:6|xls:34, csv:2|
+|Jan 2020|xls:63, csv:3|xls:16, csv:0|
+|Dec 2019|xls:59, csv:6|xls:16, csv:1|
+|Nov 2019|xls:76, csv:3|xls:16, csv:3|
 |Oct 2019|xls:144, csv:21|xls:48, csv:4|
 |**FY 2019 Totals** |xls:945, csv:32|xls:74, csv:14|
 |Sep 2019|xls:84, csv:7|xls:24, csv:4|
@@ -242,6 +247,11 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Revenue
 **Month**|**CY**|**FY**|**Monthly**|**By Company**|**Native American, CY**|**Native American, FY**|**Onshore, CY**|**Onshore, FY**|**Offshore, CY**|**Offshore, FY**|**Other, CY**|**Other, FY**|
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+|Mar 2020|xls:71, csv:4|xls:37, csv:1|xls:23, csv:1|xls:28, csv:4|||||||||
+|Feb 2020|xls:55, csv:5|xls:45, csv:5|xls:21, csv:2|xls:28, csv:3||xls:0, csv:1|||||||
+|Jan 2020|xls:44, csv:6|xls:43, csv:15|xls:13, csv:4|xls:27, csv:5|||||||||
+|Dec 2019|xls:43, csv:8|xls:40, csv:6|xls:17, csv:2|xls:19, csv:1||xls:5, csv:3|||||||
+|Nov 2019|xls:54, csv:14|xls:54, csv:13|xls:14, csv:2|xls:17, csv:3|||||||||
 |Oct 2019|xls:126, csv:11|xls:89, csv:16|xls:34, csv:4|xls:80, csv:4|xls:1, csv:1||||||||
 |**FY 2019 Totals**|xls:318, csv:38|xls:418, csv:23|xls:196, csv:14|xls:277, csv:11|xls:33, csv:4|x;s:34, csv:6|x;s:312|xls:131|xls:227|xls:112|xls:61|x;s:21|
 |Sep 2019|xls:84, csv:17|xls:50, csv:5|xls:26, csv:3|xls:31, csv:4|||||||||
@@ -260,6 +270,11 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Production
 **Month**|**Calendar Year**|**Fiscal Year**|**Monthly**|
 :-----:|:-----:|:-----:|:-----:|
+|Mar 2020|xls:43, csv:11|xls:21, csv:5|xls:19, csv:1|
+|Feb 2020|xls:47, csv:5|xls:18, csv:3|xls:19, csv:3|
+|Jan 2020|xls:49, csv:11|xls:37, csv:5|xls:24, csv:8|
+|Dec 2019|xls:36, csv:12|xls:16, csv:3|xls:17, csv:6|
+|Nov 2019|xls:47, csv:4|xls:25, csv:4|xls:22, csv:6|
 |Oct 2019|xls:115, csv:15|xls:70, csv:8|xls:46, csv:4|
 |**FY 2019 Totals**|xls:578, csv:31|xls:346, csv:21|xls:197, csv:17|
 |Sep 2019|xls:67, csv:7|xls:25, csv:1|xls:30, csv:4|
