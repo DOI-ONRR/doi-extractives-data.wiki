@@ -7,7 +7,7 @@ Note: Starting in February 2020, Google Analytics dropped the ability to track s
 
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Academics**|**DOI Users**|**State and County**|**Other Fed Gov**|**Congressional**|**Industry**|**NGOs**|**Media Companies**|**Other Companies**|**Report**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-MArch 2020|19,487|6,335|5,322||||||||||
+March 2020|19,487|6,335|5,322||||||||||
 February 2020|21,555|6,628|5,639|55|13|6|4|4|3|0|1|4|
 January 2020|18,330|5,764|4,825|746|196|122|61|55|24|1|9|59|
 December 2019|18,131|5,431|4,478|684|135|155|78|48|22|3|8|53|
@@ -44,6 +44,7 @@ October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|13|2|3|11|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| March 2020| 65| gomesa (6), galveston (3)|  | 
 | February 2020| 99 | archive (3), gomesa (3)|  | 
 | January 2020| 53 | gas (2), induvidual treasury funding reimvursments (2), oil (2), tennessee (2)  |  | 
 | December 2019| 88 | accounting year (2), coal (2), fips (2), grant (2), grant (2), native american (2), natural resources (2)|  | 
@@ -79,6 +80,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
+| March 2020| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Homepage](https://revenuedata.doi.gov/) <br> [Explore data](https://revenuedata.doi.gov/explore/) | 1,161 (15.39%) <br> 797 (10.56%) <br> 405 (5.37%) | |
 | February 2020| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Homepage](https://revenuedata.doi.gov/) <br> [Explore data](https://revenuedata.doi.gov/explore/) | 1,197 (15.10%) <br> 928 (11.71%) <br> 390 (4.92%) | |
 | January 2020| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Homepage](https://revenuedata.doi.gov/) <br> [Explore data](https://revenuedata.doi.gov/explore/) | 908 (13.31%) <br> 669 (9.81%) <br> 376 (5.51%) | |
 | December 2019 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Homepage](https://revenuedata.doi.gov/) <br> [AML](https://revenuedata.doi.gov/how-it-works/aml-reclamation-program/) | 1,136 (17.90%) <br> 680 (10.71%) <br> 345 (5.44%) | |
@@ -89,6 +91,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| March 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Explore Data](https://revenuedata.doi.gov/explore/)<br> [Texas](https://revenuedata.doi.gov/explore/tx/)     | 820<br> 250<br> 200| Google<br> onrr.gov<br> Google| |
 | February 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Texas](https://revenuedata.doi.gov/explore/tx/)<br> [AML](https://revenuedata.doi.gov/aml-reclamation-program/)     | 861<br> 309<br> 274| Google<br> Google <br> Google| |
 | January 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Texas](https://revenuedata.doi.gov/explore/tx/)<br> [Explore data](https://revenuedata.doi.gov/explore)     | 670<br> 287<br> 264| Google<br> Google <br> onrr.gov| |
 | December 2019| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [AML](https://revenuedata.doi.gov/aml-reclamation-program/) <br> [Texas](https://revenuedata.doi.gov/explore/tx/)    | 881 <br> 269<br> 259| Google<br> Google <br> Google| |
@@ -125,6 +128,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ | 
+| March 2020| 72.50% | 2.80% | 24.70% |  |
 | February 2020| 73.61% | 3.26% | 23.12% |  |
 | January 2020| 71.71% | 4.06% | 24.83% |  |
 | December 2019| 70.51% | 4.22% | 25.27% |  |
@@ -158,9 +162,36 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 | November 2017 (useiti) | 88.26% | 3.96% | 7.77% | |
 | October 2017 (useiti) | 85.35% | 5.66% | 8.98% | |
 
+# Browsers
+Percentages are percentages of total users.  Browsers used by 10% or more of users are bold. Browsers with less than 1% of users are omitted.
+
+| Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
+| :---- | :--------------- | :-------------- | :-------------- | :----- |
+| March 2020 | **Chrome (47.34%)** <br> Safari (6.70%) <br> Internet Explorer (5.02%) <br> Firefox (4.25%)<br> Edge (3.78%)  | **Chrome (15.61%)**<br>**Safari (12.58%)**   | Safari (1.12%) |  |
+| February 2020 | **Chrome (50.00%)** <br> Safari (6.51%) <br> Internet Explorer (3.83%) <br> Edge (3.37%)<br> Firefox (2.99%)  | **Chrome (16.52%)**<br>**Safari (11.66%)**   | Safari (1.48%) |  |
+| January 2020 | **Chrome (49.10%)** <br> Safari (5.94%) <br> Internet Explorer (4.00%) <br> Edge (3.10%)<br> Firefox (3.07%)  | **Chrome (16.52%)**<br>**Safari (12.47%)**   | Safari (2.10%) |  |
+| December 2019 | **Chrome (49.83%)** <br> Safari (5.76%) <br> Internet Explorer (3.76%) <br> Edge (3.27%)<br> Firefox (2.92%)  | **Chrome (14.67%)**<br>**Safari (13.11%)**   | Safari (2.54%) |  |
+| November 2019 | **Chrome (58.37%)** <br> Safari (5.17%) <br> Internet Explorer (2.94%) <br> Firefox (2.72%)<br> Edge (2.62%)  | **Chrome (12.42%)**<br>**Safari (10.79%)**   | Safari (2.05%) |  |
+| October 2019 | **Chrome (55.49%)** <br> Safari (5.09%) <br> Internet Explorer (3.51%) <br> Edge (2.76%)<br> Firefox (2.70%)  | **Chrome (12.65%)**<br>**Safari (11.78%)**   | Safari (2.55%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_092019.pdf) |
+| **FY 2019 Totals**| **Chrome (53.89%)** <br> Safari (4.48%) <br> Internet Explorer (4.34%) <br> Firefox (3.42%) <br> Edge (2.59%) | **Safari (12.92%)** <br> **Chrome (10.15%)** | Safari (4.13%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_FY2019.pdf) |
+| September 2019 | **Chrome (53.72%)** <br> Safari (3.96%) <br> Internet Explorer (3.81%) <br> Firefox (3.26%) <br> Edge (2.28%) | **Safari (12.90%)** <br> **Chrome (12.25%)** | Safari (4.17%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_092019.pdf) |
+| August 2019 | **Chrome (48.92%)** <br> Internet Explorer (5.39%) <br> Firefox (3.87%) <br> Safari (3.13%) <br> Edge (2.72%)| **Safari (14.54%)** <br> **Chrome (14.02%)** | Safari (2.55%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_082019.pdf) |
+| July 2019 | **Chrome (45.29%)** <br> Internet Explorer (7.35%) <br> Firefox (4.67%) <br> Edge (3.63%) <br> Safari (2.85%)| **Chrome (14.38%)** <br> **Safari (13.90%)** <br> Samsung Internet (1.00%) | Safari (2.34%) <br> Internet Explorer (1.41%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_072019.pdf) |
+| June 2019 | **Chrome (47.86%)** <br> Internet Explorer (6.01%) <br> Safari (3.69%) <br> Firefox (3.48%) <br> Edge (3.17%) | **Safari (14.94%)** <br> **Chrome (14.13%)** <br> Samsung Internet (1.10%) | Safari (2.62%) <br> Internet Explorer (1.26%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_062019.pdf) |
+| May 2019 | **Chrome (57.75%)** <br> Safari (4.28%) <br> Internet Explorer (3.90%) <br> Firefox (2.98%) <br> Edge (2.05%) | **Safari (11.27%)** <br> Chrome (8.94%) | Safari (4.92%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_052019.pdf) |
+| April 2019 | **Chrome (59.54%)** <br> Safari (5.17%) <br> Internet Explorer (4.10%) <br> Firefox (2.82%) <br> Edge (2.63%) | **Safari (11.67%)** <br> Chrome (6.42%) | Safari (4.90%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_042019.pdf) |
+| March 2019 | **Chrome (55.95%)** <br> Safari (5.06%) <br> Internet Explorer (4.93%) <br> Firefox (2.98%) <br> Edge (2.34%) | **Safari (13.18%)** <br> Chrome (7.80%) | Safari (3.92%) <br> Internet Explorer (1.14%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_032019.pdf) |
+| February 2019 | **Chrome (55.85%)** <br> Internet Explorer (4.80%) <br> Safari (4.66%) <br> Firefox (3.37%) <br> Edge (2.77%) | **Safari (12.45%)** <br> Chrome (6.90%) | Safari (4.95%) <br> Internet Explorer (1.10%) <br> Chrome (1.04%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_022019.pdf) |
+| January 2019 | **Chrome (56.84%)** <br> Internet Explorer (4.10%) <br> Safari (3.92%) <br> Firefox (3.19%) <br> Edge (2.41%) | **Safari (12.73%)** <br> Chrome (7.90%) | Safari (5.57%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_012019.pdf) |
+| December 2018 | **Chrome (55.35%)** <br> Safari (5.60%) <br> Internet Explorer (5.23%) <br> Firefox (3.24%) <br> Edge (2.81%) | **Safari (12.87%)** <br> Chrome (7.5%) | Safari (3.73%) <br> Internet Explorer (1.07%)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_122018.pdf) |
+| November 2018 | **Chrome (54.97%)** <br> Internet Explorer (6.04%) <br> Safari (5.25%)  <br> Firefox (3.81%) <br> Edge (3.20%) | **Safari (12.03%)** <br> Chrome (7.39%) | Safari (3.97%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_112018.pdf) |
+| October 2018 | **Chrome (53.29%)** <br> Safari (5.13%) <br> Internet Explorer (4.81%) <br> Firefox (3.01%) <br> Edge (2.80%)| **Safari (14.02%)** <br> Chrome (8.94%) | Safari (4.79%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_102018.pdf) |
+| **FY 2018 Totals** <br> NRRD portal only | **Chrome (53.37%)** <br> Internet Explorer (8.06%) <br> Safari (5.33%) <br> Firefox (4.64%) <br> Edge (3.10%)| **Safari (11.22%)** <br> Chrome (6.78%) | Safari (3.73%) <br> Internet Explorer (1.27%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_FY18.pdf) |
+
 ## Locations
 | Month | Top U.S. Locations (unique page views) | Top Countries (page views) | Report |
 | :----- | :------------------ | :------------- | :------ | 
+| March 2020| Washington (3.94%), Not Set (3.54%), Lakewood (3.43%) | United Kingdom (199), Canada (164), South Africa (164)||
 | February 2020| Washington (6.31%), New York (4.67%), Denver (4.13%) | Canada (323), India (309), South Africa (191)||
 | January 2020| Washington (7.08%), Lakewood (5.34%), Not Set (4.56%) | India (365), Canada (273), United Kingdom (205)||
 | December 2019| Washington (5.86%), Lakewood (5.53%), New York (4.71%) | India (315), Japan (184), Canada (140)||
@@ -193,31 +224,6 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 | November 2017 (NRRD)| Washington (13.96%), Portland (9.28%), Lakewood (9.14%) | Germany (32), United Kingdom (26), Canada (24) | |
 | November 2017 (useiti) | Washington (21.78%), Houston (5.17%), Lakewood (4.95%) | United Kingdom (26), Norway (23), Colombia (22) | |
 | October 2017 (useiti) | Washington (12.91%), San Francisco (6.46%), Lakewood (6.27%) | Colombia (59), United Kingdom (55), Germany (51) | |
-
-# Browsers
-Percentages are percentages of total users.  Browsers used by 10% or more of users are bold. Browsers with less than 1% of users are omitted.
-
-| Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
-| :---- | :--------------- | :-------------- | :-------------- | :----- |
-| February 2020 | **Chrome (50.00%)** <br> Safari (6.51%) <br> Internet Explorer (3.83%) <br> Edge (3.37%)<br> Firefox (2.99%)  | **Chrome (16.52%)**<br>**Safari (11.66%)**   | Safari (1.48%) |  |
-| January 2020 | **Chrome (49.10%)** <br> Safari (5.94%) <br> Internet Explorer (4.00%) <br> Edge (3.10%)<br> Firefox (3.07%)  | **Chrome (16.52%)**<br>**Safari (12.47%)**   | Safari (2.10%) |  |
-| December 2019 | **Chrome (49.83%)** <br> Safari (5.76%) <br> Internet Explorer (3.76%) <br> Edge (3.27%)<br> Firefox (2.92%)  | **Chrome (14.67%)**<br>**Safari (13.11%)**   | Safari (2.54%) |  |
-| November 2019 | **Chrome (58.37%)** <br> Safari (5.17%) <br> Internet Explorer (2.94%) <br> Firefox (2.72%)<br> Edge (2.62%)  | **Chrome (12.42%)**<br>**Safari (10.79%)**   | Safari (2.05%) |  |
-| October 2019 | **Chrome (55.49%)** <br> Safari (5.09%) <br> Internet Explorer (3.51%) <br> Edge (2.76%)<br> Firefox (2.70%)  | **Chrome (12.65%)**<br>**Safari (11.78%)**   | Safari (2.55%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_092019.pdf) |
-| **FY 2019 Totals**| **Chrome (53.89%)** <br> Safari (4.48%) <br> Internet Explorer (4.34%) <br> Firefox (3.42%) <br> Edge (2.59%) | **Safari (12.92%)** <br> **Chrome (10.15%)** | Safari (4.13%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_FY2019.pdf) |
-| September 2019 | **Chrome (53.72%)** <br> Safari (3.96%) <br> Internet Explorer (3.81%) <br> Firefox (3.26%) <br> Edge (2.28%) | **Safari (12.90%)** <br> **Chrome (12.25%)** | Safari (4.17%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_092019.pdf) |
-| August 2019 | **Chrome (48.92%)** <br> Internet Explorer (5.39%) <br> Firefox (3.87%) <br> Safari (3.13%) <br> Edge (2.72%)| **Safari (14.54%)** <br> **Chrome (14.02%)** | Safari (2.55%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_082019.pdf) |
-| July 2019 | **Chrome (45.29%)** <br> Internet Explorer (7.35%) <br> Firefox (4.67%) <br> Edge (3.63%) <br> Safari (2.85%)| **Chrome (14.38%)** <br> **Safari (13.90%)** <br> Samsung Internet (1.00%) | Safari (2.34%) <br> Internet Explorer (1.41%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_072019.pdf) |
-| June 2019 | **Chrome (47.86%)** <br> Internet Explorer (6.01%) <br> Safari (3.69%) <br> Firefox (3.48%) <br> Edge (3.17%) | **Safari (14.94%)** <br> **Chrome (14.13%)** <br> Samsung Internet (1.10%) | Safari (2.62%) <br> Internet Explorer (1.26%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_062019.pdf) |
-| May 2019 | **Chrome (57.75%)** <br> Safari (4.28%) <br> Internet Explorer (3.90%) <br> Firefox (2.98%) <br> Edge (2.05%) | **Safari (11.27%)** <br> Chrome (8.94%) | Safari (4.92%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_052019.pdf) |
-| April 2019 | **Chrome (59.54%)** <br> Safari (5.17%) <br> Internet Explorer (4.10%) <br> Firefox (2.82%) <br> Edge (2.63%) | **Safari (11.67%)** <br> Chrome (6.42%) | Safari (4.90%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_042019.pdf) |
-| March 2019 | **Chrome (55.95%)** <br> Safari (5.06%) <br> Internet Explorer (4.93%) <br> Firefox (2.98%) <br> Edge (2.34%) | **Safari (13.18%)** <br> Chrome (7.80%) | Safari (3.92%) <br> Internet Explorer (1.14%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_032019.pdf) |
-| February 2019 | **Chrome (55.85%)** <br> Internet Explorer (4.80%) <br> Safari (4.66%) <br> Firefox (3.37%) <br> Edge (2.77%) | **Safari (12.45%)** <br> Chrome (6.90%) | Safari (4.95%) <br> Internet Explorer (1.10%) <br> Chrome (1.04%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_022019.pdf) |
-| January 2019 | **Chrome (56.84%)** <br> Internet Explorer (4.10%) <br> Safari (3.92%) <br> Firefox (3.19%) <br> Edge (2.41%) | **Safari (12.73%)** <br> Chrome (7.90%) | Safari (5.57%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_012019.pdf) |
-| December 2018 | **Chrome (55.35%)** <br> Safari (5.60%) <br> Internet Explorer (5.23%) <br> Firefox (3.24%) <br> Edge (2.81%) | **Safari (12.87%)** <br> Chrome (7.5%) | Safari (3.73%) <br> Internet Explorer (1.07%)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_122018.pdf) |
-| November 2018 | **Chrome (54.97%)** <br> Internet Explorer (6.04%) <br> Safari (5.25%)  <br> Firefox (3.81%) <br> Edge (3.20%) | **Safari (12.03%)** <br> Chrome (7.39%) | Safari (3.97%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_112018.pdf) |
-| October 2018 | **Chrome (53.29%)** <br> Safari (5.13%) <br> Internet Explorer (4.81%) <br> Firefox (3.01%) <br> Edge (2.80%)| **Safari (14.02%)** <br> Chrome (8.94%) | Safari (4.79%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_102018.pdf) |
-| **FY 2018 Totals** <br> NRRD portal only | **Chrome (53.37%)** <br> Internet Explorer (8.06%) <br> Safari (5.33%) <br> Firefox (4.64%) <br> Edge (3.10%)| **Safari (11.22%)** <br> Chrome (6.78%) | Safari (3.73%) <br> Internet Explorer (1.27%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_FY18.pdf) |
 
 ## Downloads
 
