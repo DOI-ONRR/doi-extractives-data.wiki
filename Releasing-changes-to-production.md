@@ -160,11 +160,12 @@ Federal Revenue by Company (federal_revenue_by_company_CY2013-CY2018)
 - [ ] Download: xls and csv files updated with correct dates and file size
 
 Disbursements Monthly (monthly_disbursements) 	
-- [ ] Homepage: disbursements trends
+- [ ] Homepage: disbursements trends current year comparison
 - [ ] Download: xls and csv files updated with correct dates and file size
 
 Disbursements Fiscal Year (disbursements)	
 - [ ] Homepage: FY bar chart
+- [ ] Homepage: disbursements trends sparkline
 - [ ] Explore data: by recipient table
 - [ ] State pages disbursements
 - [ ] Download: xls and csv files updated with correct dates and file size"
