@@ -44,19 +44,19 @@ October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|13|2|3|11|
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
-Mar 2020|[Mar 2020 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/analytics/FY20/nrrd_2020_03.pdf)|
-Feb 2020|[Feb 2020 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/analytics/FY20/nrrd_2020_02.pdf)|
-Jan 2020|[Jan 2020 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/analytics/FY20/nrrd_2020_01.pdf)|
-Dec 2019|[Dec 2019 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/analytics/FY20/nrrd_2019_12.pdf)|
-Nov 2019|[Nov 2019 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/analytics/FY20/nrrd_2019_11.pdf)|
-Oct 2019|[Oct 2019 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/analytics/FY20/nrrd_2019_10.pdf)|
-Sep 2019|[Sep 2019 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/analytics/FY19/nrrd_2019_09.pdf)|
-Aug 2019|[Aug 2019 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/analytics/FY19/nrrd_2019_08.pdf)|
-Jul 2019|[Jul 2019 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/analytics/FY19/nrrd_2019_07.pdf)|
-Jun 2019|[Jun 2019 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/analytics/FY19/nrrd_2019_06.pdf)|
-May 2019|[May 2019 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/analytics/FY19/nrrd_2019_05.pdf)|
-Apr 2019|[Apr 2019 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/analytics/FY19/nrrd_2019_04.pdf)|
-Mar 2019|[Mar 2019 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/analytics/FY19/nrrd_2019_03.pdf)|
+Mar 2020|[Mar 2020 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/nrrd_2020_03.pdf)|
+Feb 2020|[Feb 2020 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/nrrd_2020_02.pdf)|
+Jan 2020|[Jan 2020 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/nrrd_2020_01.pdf)|
+Dec 2019|[Dec 2019 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/nrrd_2019_12.pdf)|
+Nov 2019|[Nov 2019 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/nrrd_2019_11.pdf)|
+Oct 2019|[Oct 2019 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/nrrd_2019_10.pdf)|
+Sep 2019|[Sep 2019 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY19/nrrd_2019_09.pdf)|
+Aug 2019|[Aug 2019 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY19/nrrd_2019_08.pdf)|
+Jul 2019|[Jul 2019 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY19/nrrd_2019_07.pdf)|
+Jun 2019|[Jun 2019 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY19/nrrd_2019_06.pdf)|
+May 2019|[May 2019 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY19/nrrd_2019_05.pdf)|
+Apr 2019|[Apr 2019 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY19/nrrd_2019_04.pdf)|
+Mar 2019|[Mar 2019 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY19/nrrd_2019_03.pdf)|
 Feb 2019|Unavailable|
 Jan 2019|Unavailable|
 Dec 2018|Unavailable|
