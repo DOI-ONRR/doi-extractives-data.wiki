@@ -17,7 +17,7 @@
 * [Goals and metrics](Goals-and-metrics)
 * [Analytics](Analytics)
 * [DAP user segments](Analytics-Segments-and-Reports)
-* [User research plans & findings](https://github.com/ONRR/doi-extractives-data/tree/research/research)
+* [User research plans & findings](https://github.com/ONRR/research/tree/master/nrrd-research)
 
 #### Writing & content management
 * [Content style guide](Content-style-guide)
