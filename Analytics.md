@@ -68,7 +68,7 @@ Oct 2018|Unavailable|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
-| April 2020| | |  | 
+| April 2020|66 |colorado (2) |  | 
 | March 2020| 65| gomesa (6), galveston (3)|  | 
 | February 2020| 99 | archive (3), gomesa (3)|  | 
 | January 2020| 53 | gas (2), induvidual treasury funding reimvursments (2), oil (2), tennessee (2)  |  | 
@@ -117,7 +117,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
-| April 2020 |<br> <br> | <br> <br> | <br> <br> Google| |
+| April 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Texas](https://revenuedata.doi.gov/explore/tx/) <br>[Homepage](https://revenuedata.doi.gov/)  | 1,013<br>319 <br>194 | Google<br>Google <br> Google| |
 | March 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Explore Data](https://revenuedata.doi.gov/explore/)<br> [Texas](https://revenuedata.doi.gov/explore/tx/)     | 820<br> 250<br> 200| Google<br> onrr.gov<br> Google| |
 | February 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Texas](https://revenuedata.doi.gov/explore/tx/)<br> [AML](https://revenuedata.doi.gov/aml-reclamation-program/)     | 861<br> 309<br> 274| Google<br> Google <br> Google| |
 | January 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Texas](https://revenuedata.doi.gov/explore/tx/)<br> [Explore data](https://revenuedata.doi.gov/explore)     | 670<br> 287<br> 264| Google<br> Google <br> onrr.gov| |
@@ -155,7 +155,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ | 
-| April 2020| % | % | % |  |
+| April 2020| 65.89% | 3.18% | 30.93% |  |
 | March 2020| 72.50% | 2.80% | 24.70% |  |
 | February 2020| 73.61% | 3.26% | 23.12% |  |
 | January 2020| 71.71% | 4.06% | 24.83% |  |
@@ -195,7 +195,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
-| April 2020 | |  | |  |
+| April 2020 |**Chrome (42.35%)** <br> Safari (7.95%) <br> Edge (4.29%)  <br> Firefox (3.23%)<br> Internet Explorer (2.93%) | **Chrome (18.01%)**<br>**Safari (16.28%)**   | Safari (1.48%) |  |
 | March 2020 | **Chrome (47.34%)** <br> Safari (6.70%) <br> Internet Explorer (5.02%) <br> Firefox (4.25%)<br> Edge (3.78%)  | **Chrome (15.61%)**<br>**Safari (12.58%)**   | Safari (1.12%) |  |
 | February 2020 | **Chrome (50.00%)** <br> Safari (6.51%) <br> Internet Explorer (3.83%) <br> Edge (3.37%)<br> Firefox (2.99%)  | **Chrome (16.52%)**<br>**Safari (11.66%)**   | Safari (1.48%) |  |
 | January 2020 | **Chrome (49.10%)** <br> Safari (5.94%) <br> Internet Explorer (4.00%) <br> Edge (3.10%)<br> Firefox (3.07%)  | **Chrome (16.52%)**<br>**Safari (12.47%)**   | Safari (2.10%) |  |
@@ -220,7 +220,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ## Locations
 | Month | Top U.S. Locations (unique page views) | Top Countries (page views) | Report |
 | :----- | :------------------ | :------------- | :------ | 
-| April 2020| | ||
+| April 2020|Not Set (3.43%), Washington (2.45%), New York (2.44%)|India (265), Nigeria (215), Canada (207) ||
 | March 2020| Washington (3.94%), Not Set (3.54%), Lakewood (3.43%) | United Kingdom (199), Canada (164), South Africa (164)||
 | February 2020| Washington (6.31%), New York (4.67%), Denver (4.13%) | Canada (323), India (309), South Africa (191)||
 | January 2020| Washington (7.08%), Lakewood (5.34%), Not Set (4.56%) | India (365), Canada (273), United Kingdom (205)||
@@ -261,7 +261,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 **Month**|**Fiscal Year**|**Monthly**|
 :-----:|:-----:|:-----:|
-|Apr 2020|xls:, csv:|xls:, csv:|
+|Apr 2020|xls:97, csv:12|xls:17, csv:0|
 |Mar 2020|xls:103, csv:9|xls:35, csv:3|
 |Feb 2020|xls:71, csv:6|xls:34, csv:2|
 |Jan 2020|xls:63, csv:3|xls:16, csv:0|
@@ -285,7 +285,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Revenue
 **Month**|**CY**|**FY**|**Monthly**|**By Company**|**Native American, CY**|**Native American, FY**|**Onshore, CY**|**Onshore, FY**|**Offshore, CY**|**Offshore, FY**|**Other, CY**|**Other, FY**|
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|Apr 2020|xls:, csv:|xls:, csv:|xls:, csv:|xls:, csv:|||||||||
+|Apr 2020|xls:87, csv:13|xls:48, csv:4|xls:39, csv:4|xls:42, csv:6||xls:2, csv:1|||||||
 |Mar 2020|xls:71, csv:4|xls:37, csv:1|xls:23, csv:1|xls:28, csv:4|||||||||
 |Feb 2020|xls:55, csv:5|xls:45, csv:5|xls:21, csv:2|xls:28, csv:3||xls:0, csv:1|||||||
 |Jan 2020|xls:44, csv:6|xls:43, csv:15|xls:13, csv:4|xls:27, csv:5|||||||||
@@ -309,7 +309,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Production
 **Month**|**Calendar Year**|**Fiscal Year**|**Monthly**|
 :-----:|:-----:|:-----:|:-----:|
-|Apr 2020|xls:, csv:|xls:, csv:|xls:, csv:|
+|Apr 2020|xls:29, csv:8|xls:44, csv:6|xls:34, csv:2|
 |Mar 2020|xls:43, csv:11|xls:21, csv:5|xls:19, csv:1|
 |Feb 2020|xls:47, csv:5|xls:18, csv:3|xls:19, csv:3|
 |Jan 2020|xls:49, csv:11|xls:37, csv:5|xls:24, csv:8|
