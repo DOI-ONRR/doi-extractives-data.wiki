@@ -16,7 +16,7 @@ We are informing policy debates and raising public awareness by building the def
 
 
 ## Key scenarios
-For more about what we know about our users from user research see our [user types](https://github.com/ONRR/doi-extractives-data/blob/research/research/00_UserTypes/00_UserTypes.md).
+For more about what we know about our users from user research see our [user types](https://github.com/ONRR/research/blob/master/nrrd-research/00_UserTypes/00_UserTypes.md).
 
 ### Question answerers
 1. A **congressional staffer** needs specific, accurate data on oil royalties and disbursements because they need to provide support for a proposed bill. They’re able to quickly and easily find data about how much oil was produced on federal land in their state, how much royalty revenue was generated, and how much their state got.
