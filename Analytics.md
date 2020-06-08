@@ -7,6 +7,7 @@ Note: Starting in February 2020, Google Analytics dropped the ability to track s
 
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Academics**|**DOI Users**|**State and County**|**Other Fed Gov**|**Congressional**|**Industry**|**NGOs**|**Media Companies**|**Other Companies**|**Report**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+May 2020|22,573|7,696|6,575||||||||||
 April 2020|22,560|7,040|7,937||||||||||
 March 2020|19,487|6,335|5,322||||||||||
 February 2020|21,555|6,628|5,639|55|13|6|4|4|3|0|1|4|
@@ -69,6 +70,7 @@ Oct 2018|Unavailable|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| May 2020|83|gomesa (2), land and water (2), montana (2), navajo (2), navajo nation (2), utah (2), water (2), wyoming (2), yaqui (2)|  | 
 | April 2020|66 |colorado (2) |  | 
 | March 2020| 65| gomesa (6), galveston (3)|  | 
 | February 2020| 99 | archive (3), gomesa (3)|  | 
@@ -106,6 +108,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
+| May 2020| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Texas](https://revenuedata.doi.gov/explore/tx/) | 2,055 (22.81%) <br> 854 (9.48%) <br> 479 (5.32%) | |
 | April 2020| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Homepage](https://revenuedata.doi.gov/) <br> [How It Work](https://revenuedata.doi.gov/how-it-works/) | 1,432 (17.20%) <br> 886 (10.64%) <br> 415 (4.98%) | |
 | March 2020| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Homepage](https://revenuedata.doi.gov/) <br> [Explore data](https://revenuedata.doi.gov/explore/) | 1,161 (15.39%) <br> 797 (10.56%) <br> 405 (5.37%) | |
 | February 2020| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Homepage](https://revenuedata.doi.gov/) <br> [Explore data](https://revenuedata.doi.gov/explore/) | 1,197 (15.10%) <br> 928 (11.71%) <br> 390 (4.92%) | |
@@ -118,6 +121,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| May 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Texas](https://revenuedata.doi.gov/explore/tx/) <br>[AML](https://revenuedata.doi.gov/how-it-works/aml-reclamation-program/)  | 1,577<br>382<br>211| Google<br>Google <br> Google| |
 | April 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Texas](https://revenuedata.doi.gov/explore/tx/) <br>[Homepage](https://revenuedata.doi.gov/)  | 1,013<br>319 <br>194 | Google<br>Google <br> Google| |
 | March 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Explore Data](https://revenuedata.doi.gov/explore/)<br> [Texas](https://revenuedata.doi.gov/explore/tx/)     | 820<br> 250<br> 200| Google<br> onrr.gov<br> Google| |
 | February 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Texas](https://revenuedata.doi.gov/explore/tx/)<br> [AML](https://revenuedata.doi.gov/aml-reclamation-program/)     | 861<br> 309<br> 274| Google<br> Google <br> Google| |
@@ -156,6 +160,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ | 
+| May 2020| 63.35% | 2.83% | 33.81% |  |
 | April 2020| 65.89% | 3.18% | 30.93% |  |
 | March 2020| 72.50% | 2.80% | 24.70% |  |
 | February 2020| 73.61% | 3.26% | 23.12% |  |
@@ -196,6 +201,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| May 2020 |**Chrome (44.05%)** <br> Safari (8.11%) <br> Edge (3.78%)  <br> Firefox (3.20%)<br> Internet Explorer (2.20%) |**Safari (17.76%)**<br> **Chrome (15.17%)**<br>Samsung Internet (1.16%)| Safari (1.24%) |  |
 | April 2020 |**Chrome (42.35%)** <br> Safari (7.95%) <br> Edge (4.29%)  <br> Firefox (3.23%)<br> Internet Explorer (2.93%) | **Chrome (18.01%)**<br>**Safari (16.28%)**   | Safari (1.48%) |  |
 | March 2020 | **Chrome (47.34%)** <br> Safari (6.70%) <br> Internet Explorer (5.02%) <br> Firefox (4.25%)<br> Edge (3.78%)  | **Chrome (15.61%)**<br>**Safari (12.58%)**   | Safari (1.12%) |  |
 | February 2020 | **Chrome (50.00%)** <br> Safari (6.51%) <br> Internet Explorer (3.83%) <br> Edge (3.37%)<br> Firefox (2.99%)  | **Chrome (16.52%)**<br>**Safari (11.66%)**   | Safari (1.48%) |  |
@@ -221,6 +227,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ## Locations
 | Month | Top U.S. Locations (unique page views) | Top Countries (page views) | Report |
 | :----- | :------------------ | :------------- | :------ | 
+| May 2020|Not Set (3.67%), Arlington (2.50%), Columbia (2.10%)|India (313), Canada (221), Australia (199) ||
 | April 2020|Not Set (3.43%), Washington (2.45%), New York (2.44%)|India (265), Nigeria (215), Canada (207) ||
 | March 2020| Washington (3.94%), Not Set (3.54%), Lakewood (3.43%) | United Kingdom (199), Canada (164), South Africa (164)||
 | February 2020| Washington (6.31%), New York (4.67%), Denver (4.13%) | Canada (323), India (309), South Africa (191)||
