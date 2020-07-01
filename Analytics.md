@@ -7,6 +7,8 @@ Note: Starting in February 2020, Google Analytics dropped the ability to track s
 
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Academics**|**DOI Users**|**State and County**|**Other Fed Gov**|**Congressional**|**Industry**|**NGOs**|**Media Companies**|**Other Companies**|**Report**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+Jun 2020 (old)|17,314|5,449|4,531||||||||||
+Jun 2020 (beta)|907|261|122||||||||||
 May 2020|22,573|7,696|6,575||||||||||
 April 2020|22,560|7,040|7,937||||||||||
 March 2020|19,487|6,335|5,322||||||||||
