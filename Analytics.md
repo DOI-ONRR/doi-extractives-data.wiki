@@ -48,6 +48,7 @@ October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|13|2|3|11|
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Jun 2020|[June 2020 Dashboard (old)](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/nrrd_2020_06.pdf)<br>[June 2020 Dashboard (beta)](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/beta_2020_06.pdf)|
 May 2020|[May 2020 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/nrrd_2020_05.pdf)|
 Apr 2020|[Apr 2020 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/nrrd_2020_04.pdf)|
 Mar 2020|[Mar 2020 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/nrrd_2020_03.pdf)|
@@ -72,6 +73,7 @@ Oct 2018|Unavailable|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| June 2020 (old)|44|gomesa (5), indian (2), phillips coal (2)|  | 
 | May 2020|83|gomesa (2), land and water (2), montana (2), navajo (2), navajo nation (2), utah (2), water (2), wyoming (2), yaqui (2)|  | 
 | April 2020|66 |colorado (2) |  | 
 | March 2020| 65| gomesa (6), galveston (3)|  | 
@@ -110,6 +112,8 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
+| June 2020 (old)| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[GOMESA](https://revenuedata.doi.gov/how-it-works/gomesa/) | 1,882 (29.18%) <br> 858 (13.30%) <br> 296 (4.59%) | |
+| June 2020 (beta)| [Home](https://beta-nrrd.app.cloud.gov/) <br> [Explore](https://beta-nrrd.app.cloud.gov/explore/) <br>[Explore (no dash)](https://beta-nrrd.app.cloud.gov/explore) | 252 (90%) <br> 8 (2.86%) <br> 5 (1.79%) | |
 | May 2020| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Texas](https://revenuedata.doi.gov/explore/tx/) | 2,055 (22.81%) <br> 854 (9.48%) <br> 479 (5.32%) | |
 | April 2020| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Homepage](https://revenuedata.doi.gov/) <br> [How It Work](https://revenuedata.doi.gov/how-it-works/) | 1,432 (17.20%) <br> 886 (10.64%) <br> 415 (4.98%) | |
 | March 2020| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Homepage](https://revenuedata.doi.gov/) <br> [Explore data](https://revenuedata.doi.gov/explore/) | 1,161 (15.39%) <br> 797 (10.56%) <br> 405 (5.37%) | |
@@ -123,6 +127,8 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| June 2020 (old) | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[AML](https://revenuedata.doi.gov/how-it-works/aml-reclamation-program/)<br>[Home](https://revenuedata.doi.gov/)| 1,455<br>189<br>183| Google<br>Google <br> Direct| |
+| June 2020 (beta) | [Home](https://beta-nrrd.app.cloud.gov/)<br>[Home](https://beta-nrrd.app.cloud.gov/)<br>[Home](https://beta-nrrd.app.cloud.gov/) | 82<br>24<br>18| Old site <br>Direct<br> Google| |
 | May 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Texas](https://revenuedata.doi.gov/explore/tx/) <br>[AML](https://revenuedata.doi.gov/how-it-works/aml-reclamation-program/)  | 1,577<br>382<br>211| Google<br>Google <br> Google| |
 | April 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Texas](https://revenuedata.doi.gov/explore/tx/) <br>[Homepage](https://revenuedata.doi.gov/)  | 1,013<br>319 <br>194 | Google<br>Google <br> Google| |
 | March 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Explore Data](https://revenuedata.doi.gov/explore/)<br> [Texas](https://revenuedata.doi.gov/explore/tx/)     | 820<br> 250<br> 200| Google<br> onrr.gov<br> Google| |
@@ -162,6 +168,8 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ | 
+| June 2020 (old)| 61.29% | 2.45% | 36.26% |  |
+| June 2020 (beta)| 90.98% | 0.82%% | 8.20% |  |
 | May 2020| 63.35% | 2.83% | 33.81% |  |
 | April 2020| 65.89% | 3.18% | 30.93% |  |
 | March 2020| 72.50% | 2.80% | 24.70% |  |
@@ -203,6 +211,8 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| June 2020 (old) |**Chrome (43.29%)** <br> Safari (6.03%) <br> Firefox (3.91%)<br> Edge (3.88%)  <br> Internet Explorer (2.99%) |**Safari (18.77%)**<br> **Chrome (15.67%)**<br>Samsung Internet (1.06%)|  |  |
+| June 2020 (beta)|**Chrome (65.96%)** <br> Internet Explorer (7.80%)<br> Firefox (4.96%)<br> Edge (4.26%)<br> Safari (3.55%)    |Safari (4.96%)<br> Chrome (3.55%)<br>UC Broswer (3.55%)|  |  |
 | May 2020 |**Chrome (44.05%)** <br> Safari (8.11%) <br> Edge (3.78%)  <br> Firefox (3.20%)<br> Internet Explorer (2.20%) |**Safari (17.76%)**<br> **Chrome (15.17%)**<br>Samsung Internet (1.16%)| Safari (1.24%) |  |
 | April 2020 |**Chrome (42.35%)** <br> Safari (7.95%) <br> Edge (4.29%)  <br> Firefox (3.23%)<br> Internet Explorer (2.93%) | **Chrome (18.01%)**<br>**Safari (16.28%)**   | Safari (1.48%) |  |
 | March 2020 | **Chrome (47.34%)** <br> Safari (6.70%) <br> Internet Explorer (5.02%) <br> Firefox (4.25%)<br> Edge (3.78%)  | **Chrome (15.61%)**<br>**Safari (12.58%)**   | Safari (1.12%) |  |
@@ -229,6 +239,8 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ## Locations
 | Month | Top U.S. Locations (unique page views) | Top Countries (page views) | Report |
 | :----- | :------------------ | :------------- | :------ | 
+| June 2020 (old)|Washington (7.36%), Not Set (2.38%), Lakewood(2.18%)|India (304), Australia (252), Canada (208) ||
+| June 2020 (beta)|Lakewood (21.66%), Brunswick (10.83%), Washington (6.55%)|China (11), United Kingdom (4)||
 | May 2020|Not Set (3.67%), Arlington (2.50%), Columbia (2.10%)|India (313), Canada (221), Australia (199) ||
 | April 2020|Not Set (3.43%), Washington (2.45%), New York (2.44%)|India (265), Nigeria (215), Canada (207) ||
 | March 2020| Washington (3.94%), Not Set (3.54%), Lakewood (3.43%) | United Kingdom (199), Canada (164), South Africa (164)||
