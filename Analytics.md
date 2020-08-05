@@ -76,7 +76,7 @@ Oct 2018|Unavailable|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
-| June 2020 (old)|41|gomesa (3), royalty (2)|  | 
+| July 2020 (old)|41|gomesa (3), royalty (2)|  | 
 | June 2020 (old)|44|gomesa (5), indian (2), phillips coal (2)|  | 
 | May 2020|83|gomesa (2), land and water (2), montana (2), navajo (2), navajo nation (2), utah (2), water (2), wyoming (2), yaqui (2)|  | 
 | April 2020|66 |colorado (2) |  | 
