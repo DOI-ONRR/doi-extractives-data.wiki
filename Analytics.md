@@ -297,6 +297,8 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 **Month**|**Fiscal Year**|**Monthly**|
 :-----:|:-----:|:-----:|
+|Jul 2020 (old)|xls:68, csv:2|xls:18, csv:0|
+|Jul 2020 (beta)|xls:2, csv:0|xls:3, csv:0|
 |Jun 2020 (old)|xls:46, csv:6|xls:24, csv:2|
 |Jun 2020 (beta)|xls:0, csv:0|xls:0, csv:0|
 |May 2020|xls:54, csv:5|xls:24, csv:5|
@@ -324,6 +326,8 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Revenue
 **Month**|**CY**|**FY**|**Monthly**|**By Company**|**Native American, CY**|**Native American, FY**|**Onshore, CY**|**Onshore, FY**|**Offshore, CY**|**Offshore, FY**|**Other, CY**|**Other, FY**|
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+|Jul 2020 (old)|xls:91, csv:12|xls:41, csv:9|xls:41, csv:6|xls:31, csv:3|||||||||
+|Jul 2020 (beta)|xls:1, csv:0|xls:1, csv:0|xls:3, csv:0||||||||||
 |Jun 2020 (old)|xls:66, csv:9|xls:50, csv:6|xls:28, csv:1|xls:27, csv:1|||||||||
 |Jun 2020 (beta)|xls:2, csv:0|xls:1, csv:0|xls:0, csv:0||||||||||
 |May 2020|xls:89, csv:10|xls:38, csv:4|xls:44, csv:7|xls:37, csv:2|||||||||
@@ -351,8 +355,8 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Production
 **Month**|**Calendar Year**|**Fiscal Year**|**Monthly**|
 :-----:|:-----:|:-----:|:-----:|
-|Jun 2020 (old)|xls:24, csv:1|xls:24, csv:2|xls:26, csv:4|
-|Jun 2020 (beta)|xls:3, csv:1|xls:0, csv:0|xls:1, csv:1|
+|Jun 2020 (old)|xls:53, csv:2|xls:25, csv:2|xls:31, csv:9|
+|Jun 2020 (beta)|xls:2, csv:0|xls:0, csv:0|xls:1, csv:1|
 |May 2020|xls:45, csv:11|xls:38, csv:4|xls:32, csv:5|
 |Apr 2020|xls:29, csv:8|xls:44, csv:6|xls:34, csv:2|
 |Mar 2020|xls:43, csv:11|xls:21, csv:5|xls:19, csv:1|
